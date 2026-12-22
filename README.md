@@ -2,11 +2,11 @@
 
 # RunWhere · 全球官方移民与签证开放数据索引
 
-基于各国政府公开来源整理的 32 国/地区官方机构入口、政策变更记录、身份路线图与 890 个跨国紧缺职业索引
+基于各国政府公开来源整理的 32 个国家/地区政府官方入口、政策变更记录、身份路线图与 890 个跨国紧缺职业索引
 
 **中文** | [English](README.en.md)
 
-![Destinations](https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E7%9B%AE%E7%9A%84%E5%9C%B0-32_%E5%9B%BD%2F%E5%9C%B0%E5%8C%BA-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E6%9C%BA%E6%9E%84-254_%E4%B8%AA-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E5%88%B6%E5%BA%A6-1%2C166_%E4%BB%BD-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/%E7%B4%A7%E7%BC%BA%E8%81%8C%E4%B8%9A-890_%E4%B8%AA-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026--12--13-141413?style=for-the-badge)
+![Destinations](https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E7%9B%AE%E7%9A%84%E5%9C%B0-32_%E5%9B%BD%2F%E5%9C%B0%E5%8C%BA-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/%E6%94%BF%E5%BA%9C%E5%AE%98%E6%96%B9%E5%85%A5%E5%8F%A3-254_%E4%B8%AA-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E5%88%B6%E5%BA%A6-1%2C166_%E4%BB%BD-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/%E7%B4%A7%E7%BC%BA%E8%81%8C%E4%B8%9A-890_%E4%B8%AA-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026--12--13-141413?style=for-the-badge)
 
 [主站 runwhere.org](https://runwhere.org/) · [32 国身份路线图](https://runwhere.org/roadmaps/) · [890 紧缺职业反查](https://runwhere.org/occupations/) · [政策动态 RSS](https://runwhere.org/news/rss.xml)
 
@@ -41,11 +41,11 @@
 | **5. 32 国交互身份路线图** | 一屏看清从入境、工签到永居/入籍的衔接条件与计时规则 | [路线图总览](https://runwhere.org/roadmaps/) · [日本](https://runwhere.org/roadmaps/jp/) · [德国](https://runwhere.org/roadmaps/de/) · [加拿大](https://runwhere.org/roadmaps/ca/) · [澳大利亚](https://runwhere.org/roadmaps/au/) · [美国](https://runwhere.org/roadmaps/us/) | [`data/roadmaps-index.csv`](data/roadmaps-index.csv) |
 | **6. 近期新政追踪** | 跟踪各国官方新政发布、生效节点与现行规则影响 | [政策动态页](https://runwhere.org/news/) · [RSS 订阅](https://runwhere.org/news/rss.xml) · [使用指南](https://runwhere.org/start/) | [`changes/README.md`](changes/README.md) · [`CHANGELOG.md`](CHANGELOG.md) |
 
-## 3. 覆盖全景
+## 3. 收录规模一览
 
-### 32 国/地区官方政策与注册机构覆盖
+### 32 个国家/地区政策与政府官网入口一览
 
-![32 国/地区官方政策与机构覆盖](assets/country-coverage.svg)
+![32 个国家/地区收录一览](assets/country-coverage.svg)
 
 ### 跨国紧缺职业与行业优待分布
 
@@ -57,7 +57,7 @@
 
 | 数据集 | JSON | CSV | 记录数 | 核心字段 |
 | --- | --- | --- | --: | --- |
-| **官方移民与劳工机构注册表** | [`official-agencies.json`](data/official-agencies.json) | [`official-agencies.csv`](data/official-agencies.csv) | 254 | `country`, `name_zh`, `name_original`, `base_url`, `source_language`, `policy_categories`, `runwhere_country_url` |
+| **各国政府官方入口清单** | [`official-agencies.json`](data/official-agencies.json) | [`official-agencies.csv`](data/official-agencies.csv) | 254 | `country`, `name_zh`, `name_original`, `base_url`, `source_language`, `policy_categories`, `runwhere_country_url` |
 | **政策变更与动态索引** | [`policy-changes.json`](data/policy-changes.json) | [`policy-changes.csv`](data/policy-changes.csv) | 105 | `record_type`, `country`, `date`, `effective_date`, `status`, `title_zh`, `summary_zh`, `official_urls`, `runwhere_url` |
 | **32 国身份路线图索引** | [`roadmaps-index.json`](data/roadmaps-index.json) | [`roadmaps-index.csv`](data/roadmaps-index.csv) | 32 | `country`, `main_nodes`, `supplementary_paths`, `total_paths`, `published_policies`, `runwhere_roadmap_url` |
 | **跨国紧缺职业索引** | [`occupations-index.json`](data/occupations-index.json) | [`occupations-index.csv`](data/occupations-index.csv) | 890 | `occupation_id`, `title_zh`, `title_en`, `category`, `country_count`, `countries`, `runwhere_url` |
@@ -88,7 +88,7 @@ print(df[df["country_count"] >= 6][["occupation_id", "title_zh", "country_count"
 
 ## 6. 数据范围、免责声明与开源协议
 
-- **数据边界**：本仓库仅公开官方机构注册表、政策变更摘要、路线图与紧缺职业索引等结构化元数据；完整的证据绑定制度条款与交互式路线图请访问 [runwhere.org](https://runwhere.org/)。
+- **数据边界**：本仓库仅公开政府官方入口清单、政策变更摘要、路线图与紧缺职业索引等结构化元数据；完整的证据绑定制度条款与交互式路线图请访问 [runwhere.org](https://runwhere.org/)。
 - **免责声明**：本仓库所有信息仅供参考，不构成法律意见或个案申请建议。签证门槛、审理规则与有效期限可能随时调整，请务必以文中所附各国政府官网原文为准。
 - **开源协议**：开放数据（`data/`）与文档采用 **[CC-BY-4.0](LICENSE)** 协议（欢迎引用、二次开发并保留 RunWhere 来源署名与链接）；辅助脚本与工具代码采用 **[MIT](LICENSE)** 协议。
 - **参与纠错**：发现失效政府链接、新增官方门户或最新政策公告？欢迎参阅 [`CONTRIBUTING.md`](CONTRIBUTING.md) 提交 Issue 或 PR。

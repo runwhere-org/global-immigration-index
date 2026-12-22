@@ -1,11 +1,11 @@
-# 32 国/地区官方移民与劳工机构注册表 · Official Agencies Directory
+# 32 个国家/地区政府官方入口清单 · Official Portals Directory
 
-共收录 **32 个国家/地区**、**254 条**去重后的官方政府门户入口（覆盖 **177** 个政府官方域名）。
+共收录 **32 个国家/地区**、**254 条**去重后的政府移民、劳工与外事官网入口（覆盖 **177** 个政府官方域名）。
 机器可读数据见 [`../data/official-agencies.json`](../data/official-agencies.json) 与 [`../data/official-agencies.csv`](../data/official-agencies.csv)。
 
 ## 亚洲 · Asia
 
-| 国家/地区 | Code | 官方机构入口数 | 已发布制度页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
+| 国家/地区 | Code | 政府官方入口数 | 已整理政策页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
 | --- | :-: | --: | --: | --- | --- | --- |
 | 日本 (Japan) | `JP` | 12 | 64 | [`jp.md`](jp.md) | [日本主页](https://runwhere.org/jp/) | [身份路线图](https://runwhere.org/roadmaps/jp/) |
 | 韩国 (South Korea) | `KR` | 9 | 46 | [`kr.md`](kr.md) | [韩国主页](https://runwhere.org/kr/) | [身份路线图](https://runwhere.org/roadmaps/kr/) |
@@ -20,7 +20,7 @@
 
 ## 欧洲 · Europe
 
-| 国家/地区 | Code | 官方机构入口数 | 已发布制度页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
+| 国家/地区 | Code | 政府官方入口数 | 已整理政策页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
 | --- | :-: | --: | --: | --- | --- | --- |
 | 英国 (United Kingdom) | `GB` | 1 | 41 | [`gb.md`](gb.md) | [英国主页](https://runwhere.org/gb/) | [身份路线图](https://runwhere.org/roadmaps/gb/) |
 | 德国 (Germany) | `DE` | 4 | 28 | [`de.md`](de.md) | [德国主页](https://runwhere.org/de/) | [身份路线图](https://runwhere.org/roadmaps/de/) |
@@ -42,20 +42,20 @@
 
 ## 北美 · North America
 
-| 国家/地区 | Code | 官方机构入口数 | 已发布制度页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
+| 国家/地区 | Code | 政府官方入口数 | 已整理政策页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
 | --- | :-: | --: | --: | --- | --- | --- |
 | 美国 (United States) | `US` | 20 | 55 | [`us.md`](us.md) | [美国主页](https://runwhere.org/us/) | [身份路线图](https://runwhere.org/roadmaps/us/) |
 | 加拿大 (Canada) | `CA` | 5 | 57 | [`ca.md`](ca.md) | [加拿大主页](https://runwhere.org/ca/) | [身份路线图](https://runwhere.org/roadmaps/ca/) |
 
 ## 大洋洲 · Oceania
 
-| 国家/地区 | Code | 官方机构入口数 | 已发布制度页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
+| 国家/地区 | Code | 政府官方入口数 | 已整理政策页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
 | --- | :-: | --: | --: | --- | --- | --- |
 | 澳大利亚 (Australia) | `AU` | 6 | 56 | [`au.md`](au.md) | [澳大利亚主页](https://runwhere.org/au/) | [身份路线图](https://runwhere.org/roadmaps/au/) |
 | 新西兰 (New Zealand) | `NZ` | 8 | 46 | [`nz.md`](nz.md) | [新西兰主页](https://runwhere.org/nz/) | [身份路线图](https://runwhere.org/roadmaps/nz/) |
 
 ## 南美 · South America
 
-| 国家/地区 | Code | 官方机构入口数 | 已发布制度页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
+| 国家/地区 | Code | 政府官方入口数 | 已整理政策页 | 本仓国别表 | RunWhere 国家页 | RunWhere 路线图 |
 | --- | :-: | --: | --: | --- | --- | --- |
 | 阿根廷 (Argentina) | `AR` | 5 | 25 | [`ar.md`](ar.md) | [阿根廷主页](https://runwhere.org/ar/) | [身份路线图](https://runwhere.org/roadmaps/ar/) |

@@ -10,95 +10,75 @@
   <text x="28" y="125" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" fill="#5C5A54">Plus 8 scope-rule destinations (31 jurisdictions total)</text>
   <text x="490" y="108" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="13.5" font-weight="700" fill="#141413">Occupations by Sector Category</text>
   <text x="490" y="125" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" fill="#5C5A54">Top 10 of 12 sectors across 890 occupations</text>
+  <line x1="148" y1="142" x2="148" y2="494" stroke="#E2DDD0" stroke-width="1"/>
   <text x="28" y="156" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">New Zealand</text>
-  <rect x="148" y="146" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="146" width="252" height="13" rx="3" fill="#0D47A1"/>
-  <text x="410" y="156" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">262</text>
+  <text x="408" y="156" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">262</text>
   <text x="28" y="186" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Denmark</text>
-  <rect x="148" y="176" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="176" width="203" height="13" rx="3" fill="#0D47A1"/>
-  <text x="410" y="186" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">211</text>
+  <text x="359" y="186" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">211</text>
   <text x="28" y="216" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">United Kingdom</text>
-  <rect x="148" y="206" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="206" width="196" height="13" rx="3" fill="#0D47A1"/>
-  <text x="410" y="216" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">204</text>
+  <text x="352" y="216" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">204</text>
   <text x="28" y="246" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Singapore</text>
-  <rect x="148" y="236" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="236" width="99" height="13" rx="3" fill="#0D47A1"/>
-  <text x="410" y="246" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">103</text>
+  <text x="255" y="246" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">103</text>
   <text x="28" y="276" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Germany</text>
-  <rect x="148" y="266" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="266" width="95" height="13" rx="3" fill="#0D47A1"/>
-  <text x="410" y="276" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">99</text>
+  <text x="251" y="276" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">99</text>
   <text x="28" y="306" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Canada</text>
-  <rect x="148" y="296" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="296" width="87" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="410" y="306" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">90</text>
+  <text x="243" y="306" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">90</text>
   <text x="28" y="336" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Ireland</text>
-  <rect x="148" y="326" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="326" width="81" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="410" y="336" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">84</text>
+  <text x="237" y="336" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">84</text>
   <text x="28" y="366" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Hong Kong</text>
-  <rect x="148" y="356" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="356" width="74" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="410" y="366" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">77</text>
+  <text x="230" y="366" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">77</text>
   <text x="28" y="396" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Australia</text>
-  <rect x="148" y="386" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="386" width="49" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="410" y="396" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">51</text>
+  <text x="205" y="396" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">51</text>
   <text x="28" y="426" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Austria</text>
-  <rect x="148" y="416" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="416" width="40" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="410" y="426" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">42</text>
+  <text x="196" y="426" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">42</text>
   <text x="28" y="456" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Spain</text>
-  <rect x="148" y="446" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="446" width="21" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="410" y="456" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
+  <text x="177" y="456" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
   <text x="28" y="486" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#141413">Turkey</text>
-  <rect x="148" y="476" width="252" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="148" y="476" width="21" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="410" y="486" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
+  <text x="177" y="486" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
   <line x1="466" y1="96" x2="466" y2="514" stroke="#E2DDD0" stroke-width="1"/>
+  <line x1="666" y1="142" x2="666" y2="386" stroke="#E2DDD0" stroke-width="1"/>
   <text x="490" y="155" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">Healthcare &amp; Care</text>
-  <rect x="666" y="145" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="145" width="238" height="11" rx="3" fill="#C68A1E"/>
-  <text x="914" y="155" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">247</text>
+  <text x="912" y="155" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">247</text>
   <text x="490" y="180" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">Construction &amp; Trades</text>
-  <rect x="666" y="170" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="170" width="136" height="11" rx="3" fill="#C68A1E"/>
-  <text x="914" y="180" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">141</text>
+  <text x="810" y="180" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">141</text>
   <text x="490" y="205" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">Engineering</text>
-  <rect x="666" y="195" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="195" width="96" height="11" rx="3" fill="#C68A1E"/>
-  <text x="914" y="205" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">100</text>
+  <text x="770" y="205" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">100</text>
   <text x="490" y="230" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">Education</text>
-  <rect x="666" y="220" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="220" width="66" height="11" rx="3" fill="#C68A1E"/>
-  <text x="914" y="230" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
+  <text x="740" y="230" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
   <text x="490" y="255" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">IT &amp; Data</text>
-  <rect x="666" y="245" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="245" width="66" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="914" y="255" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
+  <text x="740" y="255" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
   <text x="490" y="280" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">Business &amp; Management</text>
-  <rect x="666" y="270" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="270" width="66" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="914" y="280" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">68</text>
+  <text x="740" y="280" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">68</text>
   <text x="490" y="305" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">Arts, Design &amp; Sports</text>
-  <rect x="666" y="295" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="295" width="55" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="914" y="305" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">57</text>
+  <text x="729" y="305" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">57</text>
   <text x="490" y="330" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">Science &amp; Research</text>
-  <rect x="666" y="320" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="320" width="47" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="914" y="330" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">49</text>
+  <text x="721" y="330" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">49</text>
   <text x="490" y="355" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">Transport &amp; Maritime</text>
-  <rect x="666" y="345" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="345" width="32" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="914" y="355" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">33</text>
+  <text x="706" y="355" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">33</text>
   <text x="490" y="380" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.5" fill="#141413">Law, Languages &amp; Social</text>
-  <rect x="666" y="370" width="238" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="666" y="370" width="29" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="914" y="380" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">30</text>
+  <text x="703" y="380" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" font-weight="600" fill="#141413">30</text>
   <rect x="490" y="406" width="462" height="96" rx="8" fill="#F3F0E6" stroke="#E2DDD0" stroke-width="1"/>
   <text x="506" y="428" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="12" font-weight="700" fill="#141413">Most Cross-Border Shortage Occupations</text>
   <text x="506" y="448" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11" fill="#5C5A54">• Registered Nurse (11)</text>

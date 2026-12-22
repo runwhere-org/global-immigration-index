@@ -10,95 +10,75 @@
   <text x="28" y="125" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" fill="#5C5A54">另含 8 个通用规则覆盖地，共 31 地</text>
   <text x="490" y="108" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="13.5" font-weight="700" fill="#141413">按行业类别分布（前 10 / 共 12 类）</text>
   <text x="490" y="125" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" fill="#5C5A54">覆盖 890 个具名紧缺职业</text>
+  <line x1="112" y1="142" x2="112" y2="494" stroke="#E2DDD0" stroke-width="1"/>
   <text x="28" y="156" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">新西兰</text>
-  <rect x="112" y="146" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="146" width="282" height="13" rx="3" fill="#0D47A1"/>
-  <text x="404" y="156" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">262</text>
+  <text x="402" y="156" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">262</text>
   <text x="28" y="186" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">丹麦</text>
-  <rect x="112" y="176" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="176" width="227" height="13" rx="3" fill="#0D47A1"/>
-  <text x="404" y="186" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">211</text>
+  <text x="347" y="186" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">211</text>
   <text x="28" y="216" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">英国</text>
-  <rect x="112" y="206" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="206" width="220" height="13" rx="3" fill="#0D47A1"/>
-  <text x="404" y="216" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">204</text>
+  <text x="340" y="216" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">204</text>
   <text x="28" y="246" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">新加坡</text>
-  <rect x="112" y="236" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="236" width="111" height="13" rx="3" fill="#0D47A1"/>
-  <text x="404" y="246" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">103</text>
+  <text x="231" y="246" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">103</text>
   <text x="28" y="276" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">德国</text>
-  <rect x="112" y="266" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="266" width="107" height="13" rx="3" fill="#0D47A1"/>
-  <text x="404" y="276" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">99</text>
+  <text x="227" y="276" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">99</text>
   <text x="28" y="306" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">加拿大</text>
-  <rect x="112" y="296" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="296" width="97" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="404" y="306" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">90</text>
+  <text x="217" y="306" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">90</text>
   <text x="28" y="336" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">爱尔兰</text>
-  <rect x="112" y="326" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="326" width="90" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="404" y="336" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">84</text>
+  <text x="210" y="336" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">84</text>
   <text x="28" y="366" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">香港</text>
-  <rect x="112" y="356" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="356" width="83" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="404" y="366" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">77</text>
+  <text x="203" y="366" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">77</text>
   <text x="28" y="396" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">澳大利亚</text>
-  <rect x="112" y="386" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="386" width="55" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="404" y="396" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">51</text>
+  <text x="175" y="396" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">51</text>
   <text x="28" y="426" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">奥地利</text>
-  <rect x="112" y="416" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="416" width="45" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="404" y="426" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">42</text>
+  <text x="165" y="426" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">42</text>
   <text x="28" y="456" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">西班牙</text>
-  <rect x="112" y="446" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="446" width="24" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="404" y="456" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
+  <text x="144" y="456" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
   <text x="28" y="486" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="600" fill="#141413">土耳其</text>
-  <rect x="112" y="476" width="282" height="13" rx="3" fill="#EAE5D8"/>
   <rect x="112" y="476" width="24" height="13" rx="3" fill="#6A9BCC"/>
-  <text x="404" y="486" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
+  <text x="144" y="486" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
   <line x1="466" y1="96" x2="466" y2="514" stroke="#E2DDD0" stroke-width="1"/>
+  <line x1="616" y1="142" x2="616" y2="386" stroke="#E2DDD0" stroke-width="1"/>
   <text x="490" y="155" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">医疗与护理</text>
-  <rect x="616" y="145" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="145" width="270" height="11" rx="3" fill="#C68A1E"/>
-  <text x="896" y="155" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">247</text>
+  <text x="894" y="155" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">247</text>
   <text x="490" y="180" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">建筑与技工</text>
-  <rect x="616" y="170" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="170" width="154" height="11" rx="3" fill="#C68A1E"/>
-  <text x="896" y="180" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">141</text>
+  <text x="778" y="180" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">141</text>
   <text x="490" y="205" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">工程</text>
-  <rect x="616" y="195" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="195" width="109" height="11" rx="3" fill="#C68A1E"/>
-  <text x="896" y="205" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">100</text>
+  <text x="733" y="205" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">100</text>
   <text x="490" y="230" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">教育</text>
-  <rect x="616" y="220" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="220" width="75" height="11" rx="3" fill="#C68A1E"/>
-  <text x="896" y="230" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
+  <text x="699" y="230" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
   <text x="490" y="255" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">信息技术与数据</text>
-  <rect x="616" y="245" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="245" width="75" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="896" y="255" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
+  <text x="699" y="255" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
   <text x="490" y="280" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">商业与管理</text>
-  <rect x="616" y="270" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="270" width="74" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="896" y="280" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">68</text>
+  <text x="698" y="280" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">68</text>
   <text x="490" y="305" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">艺术设计与体育</text>
-  <rect x="616" y="295" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="295" width="62" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="896" y="305" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">57</text>
+  <text x="686" y="305" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">57</text>
   <text x="490" y="330" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">科研</text>
-  <rect x="616" y="320" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="320" width="54" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="896" y="330" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">49</text>
+  <text x="678" y="330" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">49</text>
   <text x="490" y="355" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">交通与海运</text>
-  <rect x="616" y="345" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="345" width="36" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="896" y="355" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">33</text>
+  <text x="660" y="355" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">33</text>
   <text x="490" y="380" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11.5" fill="#141413">法律语言与社服</text>
-  <rect x="616" y="370" width="270" height="11" rx="3" fill="#EAE5D8"/>
   <rect x="616" y="370" width="33" height="11" rx="3" fill="#6A9BCC"/>
-  <text x="896" y="380" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">30</text>
+  <text x="657" y="380" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" font-weight="600" fill="#141413">30</text>
   <rect x="490" y="406" width="442" height="96" rx="8" fill="#F3F0E6" stroke="#E2DDD0" stroke-width="1"/>
   <text x="506" y="428" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="12" font-weight="700" fill="#141413">跨国最常见紧缺职业</text>
   <text x="506" y="448" font-family='-apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif' font-size="11" fill="#5C5A54">• 注册护士（11 国）</text>
