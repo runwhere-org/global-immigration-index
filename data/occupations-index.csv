@@ -1,0 +1,891 @@
+occupation_id,title_zh,title_en,category,country_count,countries,runwhere_url
+registered-nurse,注册护士,Registered nurse,health,11,CA;DE;DK;GB;HK;IE;IT;KR;NZ;SG;US,https://runwhere.org/occupations/registered-nurse/
+occupational-therapist,作业治疗师,Occupational therapists,health,9,AT;CA;DE;DK;GB;HK;IE;NZ;SG,https://runwhere.org/occupations/occupational-therapist/
+physiotherapist,物理治疗师,Physical therapists,health,9,AT;CA;DE;GB;HK;IE;NZ;SG;US,https://runwhere.org/occupations/physiotherapist/
+dentist,牙医,Dentist,health,7,CA;DE;DK;GB;HK;NZ;SE,https://runwhere.org/occupations/dentist/
+general-practitioner,全科医生,General Practitioner,health,7,AT;AU;CA;DE;GB;NZ;US,https://runwhere.org/occupations/general-practitioner/
+midwife,助产士,Midwife,health,7,CA;DE;DK;GB;HK;IE;NZ,https://runwhere.org/occupations/midwife/
+speech-language-therapist,言语语言治疗师,Speech Pathologist / Speech Language Therapist,health,7,AT;CA;DE;DK;GB;IE;NZ,https://runwhere.org/occupations/speech-language-therapist/
+sports-coach,体育教练,Sports coach,arts-sports,7,AT;CA;DK;ES;GR;IE;JP,https://runwhere.org/occupations/sports-coach/
+analyst-programmer,分析程序员,Analyst Programmer,technology,6,AT;DE;HK;NZ;SG;TR,https://runwhere.org/occupations/analyst-programmer/
+audiologist,听力学家,Audiologist,health,6,CA;DE;DK;GB;IE;NZ,https://runwhere.org/occupations/audiologist/
+civil-engineer,土木工程师,Civil Engineer,eng,6,CA;DE;HK;IE;KR;NZ,https://runwhere.org/occupations/civil-engineer/
+optometrist,验光师,Optometrist,health,6,CA;DE;GB;HK;IE;NZ,https://runwhere.org/occupations/optometrist/
+professional-athlete,职业运动员,Professional athlete,arts-sports,6,AT;CA;DK;ES;GR;IS,https://runwhere.org/occupations/professional-athlete/
+software-engineer,软件工程师,Software Engineer,technology,6,AT;DE;MY;NZ;SG;TR,https://runwhere.org/occupations/software-engineer/
+chiropractor,脊椎指压治疗师,Chiropractor,health,5,CA;DE;GB;HK;NZ,https://runwhere.org/occupations/chiropractor/
+developer-programmer,开发程序员,Developer Programmer,technology,5,AT;DE;NZ;SG;TR,https://runwhere.org/occupations/developer-programmer/
+environmental-engineer,环境工程师,Environmental Engineer,eng,5,DE;DK;HK;KR;NZ,https://runwhere.org/occupations/environmental-engineer/
+mechanical-engineer,机械工程师,Mechanical Engineer,eng,5,CA;DE;DK;IE;NZ,https://runwhere.org/occupations/mechanical-engineer/
+paediatrician,儿科医师,Paediatrician,health,5,AU;DE;GB;NZ;US,https://runwhere.org/occupations/paediatrician/
+pharmacist,药剂师,Pharmacists,health,5,CA;DK;GB;HK;IE,https://runwhere.org/occupations/pharmacist/
+podiatrist,足病治疗师,Podiatrist,health,5,DE;GB;IE;NZ;SG,https://runwhere.org/occupations/podiatrist/
+psychiatrist,精神科医师,Psychiatrist,health,5,AU;DE;GB;NZ;US,https://runwhere.org/occupations/psychiatrist/
+radiographer,放射影像技师,Radiographer,health,5,AT;DK;GB;HK;IE,https://runwhere.org/occupations/radiographer/
+secondary-school-teacher,中学教师,Secondary School Teacher,edu,5,CA;DE;DK;GB;NZ,https://runwhere.org/occupations/secondary-school-teacher/
+social-worker,社会工作者,Social Worker,social,5,CA;DK;GB;IE;NZ,https://runwhere.org/occupations/social-worker/
+systems-administrator,系统管理员,Systems Administrator,technology,5,AT;DE;DK;NZ;SE,https://runwhere.org/occupations/systems-administrator/
+university-lecturer,大学讲师,University Lecturer,edu,5,AU;DE;FR;KR;TR,https://runwhere.org/occupations/university-lecturer/
+veterinarian,兽医,Veterinarian,health,5,CA;DE;DK;GB;NZ,https://runwhere.org/occupations/veterinarian/
+anaesthetist,麻醉医师,Anaesthetist,health,4,AU;DE;GB;NZ,https://runwhere.org/occupations/anaesthetist/
+biochemist,生物化学家,Biochemist,science,4,DE;DK;GB;IE,https://runwhere.org/occupations/biochemist/
+cardiologist,心脏科医师,Cardiologist,health,4,AU;DE;GB;NZ,https://runwhere.org/occupations/cardiologist/
+chef,厨师,Restaurant chefs,trades,4,AT;CA;DK;FI,https://runwhere.org/occupations/chef/
+chemical-engineer,化学工程师,Chemical Engineer,eng,4,DE;IE;KR;NZ,https://runwhere.org/occupations/chemical-engineer/
+clinical-psychologist,临床心理学家,Clinical Psychologist,health,4,AT;GB;NZ;SG,https://runwhere.org/occupations/clinical-psychologist/
+database-administrator,数据库管理员,Database Administrator,technology,4,AT;DE;NZ;TR,https://runwhere.org/occupations/database-administrator/
+dental-hygienist,牙科卫生师,Dental hygienist,health,4,CA;DK;GB;HK,https://runwhere.org/occupations/dental-hygienist/
+dermatologist,皮肤科医师,Dermatologist,health,4,AU;DE;GB;NZ,https://runwhere.org/occupations/dermatologist/
+dietitian,营养师,Dietitian,health,4,CA;DE;IE;NZ,https://runwhere.org/occupations/dietitian/
+electrical-engineer,电气工程师,Electrical Engineer,eng,4,DE;DK;IE;NZ,https://runwhere.org/occupations/electrical-engineer/
+electronics-engineer,电子工程师,Electronics Engineer,eng,4,DE;DK;IE;NZ,https://runwhere.org/occupations/electronics-engineer/
+gastroenterologist,胃肠科医师,Gastroenterologist,health,4,AU;DE;GB;NZ,https://runwhere.org/occupations/gastroenterologist/
+ict-project-manager,ICT项目经理,ICT Project Manager,technology,4,AT;DE;IE;NZ,https://runwhere.org/occupations/ict-project-manager/
+neurologist,神经内科医师,Neurologist,health,4,AU;DE;GB;NZ,https://runwhere.org/occupations/neurologist/
+obstetrician-gynaecologist,妇产科医师,Obstetrician and Gynaecologist,health,4,AU;DE;NZ;US,https://runwhere.org/occupations/obstetrician-gynaecologist/
+offline-biologist,生物学家,Biologists,science,4,DE;DK;GB;IE,https://runwhere.org/occupations/offline-biologist/
+orthoptist,视能矫正师,Orthoptist,health,4,AT;DE;IE;NZ,https://runwhere.org/occupations/orthoptist/
+primary-school-teacher,小学教师,Primary School Teacher,edu,4,DE;DK;GB;NZ,https://runwhere.org/occupations/primary-school-teacher/
+quantity-surveyor,工料测量师,Quantity Surveyor,eng,4,DE;HK;IE;NZ,https://runwhere.org/occupations/quantity-surveyor/
+rheumatologist,风湿科医师,Rheumatologist,health,4,AU;DE;GB;NZ,https://runwhere.org/occupations/rheumatologist/
+school-principal,学校校长,School Principal,edu,4,AU;DE;DK;NZ,https://runwhere.org/occupations/school-principal/
+special-needs-teacher,特殊需要教育教师,Special Needs Teacher,edu,4,DE;DK;GB;NZ,https://runwhere.org/occupations/special-needs-teacher/
+specialist-physician-general-medicine,专科内科医师（普通内科）,Specialist Physician (General Medicine),health,4,AU;DE;NZ;US,https://runwhere.org/occupations/specialist-physician-general-medicine/
+structural-engineer,结构工程师,Structural Engineer,eng,4,DE;HK;IE;NZ,https://runwhere.org/occupations/structural-engineer/
+ai-research-scientist,人工智能研究科学家,Artificial Intelligence (AI) researcher,technology,3,FR;MY;SG,https://runwhere.org/occupations/ai-research-scientist/
+ambulance-paramedic,救护车急救医护人员,Intensive Care Ambulance Paramedic (Aus) / Ambulance Paramedic (NZ),health,3,GB;IE;NZ,https://runwhere.org/occupations/ambulance-paramedic/
+architect,建筑师,Architects,eng,3,HK;IE;KR,https://runwhere.org/occupations/architect/
+blockchain-developer,区块链开发人员,Blockchain developer,technology,3,MY;SG;TR,https://runwhere.org/occupations/blockchain-developer/
+bricklayer,砌砖工,Bricklayers,trades,3,CA;DK;GB,https://runwhere.org/occupations/bricklayer/
+cardiothoracic-surgeon,心胸外科医师,Cardiothoracic Surgeon,health,3,AU;DE;NZ,https://runwhere.org/occupations/cardiothoracic-surgeon/
+chief-information-officer,首席信息官,Chief Information Officer,technology,3,AT;DE;NZ,https://runwhere.org/occupations/chief-information-officer/
+clinical-haematologist,临床血液科医师,Clinical Haematologist,health,3,AU;DE;NZ,https://runwhere.org/occupations/clinical-haematologist/
+cloud-specialist,云计算专家,Cloud specialist,technology,3,HK;MY;SG,https://runwhere.org/occupations/cloud-specialist/
+construction-managers,建筑施工经理,Construction managers,eng,3,CA;DK;HK,https://runwhere.org/occupations/construction-managers/
+crane-operator,起重机操作员,Crane operators,trades,3,CA;ES;NZ,https://runwhere.org/occupations/crane-operator/
+cybersecurity-engineer,网络安全工程师,Cybersecurity engineer,technology,3,MY;SG;TR,https://runwhere.org/occupations/cybersecurity-engineer/
+cybersecurity-specialists,网络安全专家,Cybersecurity specialists,technology,3,CA;HK;MY,https://runwhere.org/occupations/cybersecurity-specialists/
+data-scientist,数据科学家,Data scientist,technology,3,HK;MY;SG,https://runwhere.org/occupations/data-scientist/
+diagnostic-interventional-radiologist,诊断与介入放射科医师,Diagnostic and Interventional Radiologist,health,3,AU;DE;NZ,https://runwhere.org/occupations/diagnostic-interventional-radiologist/
+electrician-general,一般电工,Electrician (General),trades,3,AU;ES;NZ,https://runwhere.org/occupations/electrician-general/
+emergency-medicine-specialist,急诊医学专科医师,Emergency Medicine Specialist,health,3,AU;DE;NZ,https://runwhere.org/occupations/emergency-medicine-specialist/
+endocrinologist,内分泌科医师,Endocrinologist,health,3,AU;DE;NZ,https://runwhere.org/occupations/endocrinologist/
+environmental-research-scientist,环境研究科学家,Environmental Research Scientist,science,3,DE;FR;NZ,https://runwhere.org/occupations/environmental-research-scientist/
+geotechnical-engineer,岩土工程师,Geotechnical Engineer,eng,3,DE;HK;NZ,https://runwhere.org/occupations/geotechnical-engineer/
+industrial-pharmacist,工业药师,Industrial Pharmacist,health,3,DE;IE;NZ,https://runwhere.org/occupations/industrial-pharmacist/
+information-systems-security-developer,信息系统安全开发人员,Information systems security developer,technology,3,MY;SG;TR,https://runwhere.org/occupations/information-systems-security-developer/
+intensive-care-specialist,重症监护专科医师,Intensive Care Specialist,health,3,AU;DE;NZ,https://runwhere.org/occupations/intensive-care-specialist/
+land-surveyor,土地测量师,land surveyors,eng,3,DK;HK;IE,https://runwhere.org/occupations/land-surveyor/
+language-teacher,语言培训教师,Language Training Teacher,edu,3,DE;JP;NZ,https://runwhere.org/occupations/language-teacher/
+materials-engineer,材料工程师,Materials Engineer,eng,3,DE;HK;NZ,https://runwhere.org/occupations/materials-engineer/
+medical-oncologist,肿瘤内科医师,Medical Oncologist,health,3,AU;DE;NZ,https://runwhere.org/occupations/medical-oncologist/
+medical-radiation-therapist,医学放射治疗技师,Medical Radiation Therapist,health,3,GB;IE;NZ,https://runwhere.org/occupations/medical-radiation-therapist/
+meteorologist,气象学家,Meteorologist,science,3,DE;GB;IE,https://runwhere.org/occupations/meteorologist/
+multimedia-specialist,多媒体专家,Multimedia Specialist,technology,3,AT;DE;NZ,https://runwhere.org/occupations/multimedia-specialist/
+musician,音乐家,Musician,arts-sports,3,AT;DK;NO,https://runwhere.org/occupations/musician/
+naval-architect-marine-designer,船舶设计工程师,Naval Architect / Marine Designer,eng,3,DE;HK;NZ,https://runwhere.org/occupations/naval-architect-marine-designer/
+neurosurgeon,神经外科医师,Neurosurgeon,health,3,AU;DE;NZ,https://runwhere.org/occupations/neurosurgeon/
+nurse-practitioner,高级执业护士,Nurse Practitioner,health,3,CA;DE;NZ,https://runwhere.org/occupations/nurse-practitioner/
+offline-computer-programmer,计算机程序员,computer programmers,technology,3,CA;SG;TR,https://runwhere.org/occupations/offline-computer-programmer/
+ophthalmologist,眼科医师,Ophthalmologist,health,3,AU;DE;NZ,https://runwhere.org/occupations/ophthalmologist/
+orthopaedic-surgeon,骨科医师,Orthopaedic Surgeon,health,3,AU;DE;NZ,https://runwhere.org/occupations/orthopaedic-surgeon/
+osteopath,整骨治疗师,Osteopath,health,3,DE;GB;NZ,https://runwhere.org/occupations/osteopath/
+otorhinolaryngologist,耳鼻喉科医师,Otorhinolaryngologist,health,3,AU;DE;NZ,https://runwhere.org/occupations/otorhinolaryngologist/
+paediatric-surgeon,小儿外科医师,Paediatric Surgeon,health,3,AU;DE;NZ,https://runwhere.org/occupations/paediatric-surgeon/
+pathologist,病理科医师,Pathologist,health,3,AU;DE;NZ,https://runwhere.org/occupations/pathologist/
+pharmacy-technician,药房技术员,Pharmacy technicians,health,3,CA;DK;GB,https://runwhere.org/occupations/pharmacy-technician/
+plastic-reconstructive-surgeon,整形与重建外科医师,Plastic and Reconstructive Surgeon,health,3,AU;DE;NZ,https://runwhere.org/occupations/plastic-reconstructive-surgeon/
+psychologist,心理学家,Psychologists,health,3,CA;GB;IE,https://runwhere.org/occupations/psychologist/
+radiation-oncologist,放射肿瘤科医师,Radiation Oncologist,health,3,AU;DE;NZ,https://runwhere.org/occupations/radiation-oncologist/
+renal-medicine-specialist,肾脏内科专科医师,Renal Medicine Specialist,health,3,AU;DE;NZ,https://runwhere.org/occupations/renal-medicine-specialist/
+resident-medical-officer,住院医师,Resident Medical Officer,health,3,AU;DE;NZ,https://runwhere.org/occupations/resident-medical-officer/
+sheet-metal-workers,钣金工,Sheet metal workers,trades,3,CA;DK;NZ,https://runwhere.org/occupations/sheet-metal-workers/
+software-backend-developer,软件后端开发工程师,Software Backend Developer,technology,3,DK;MY;TR,https://runwhere.org/occupations/software-backend-developer/
+software-tester,软件测试员,Software Tester,technology,3,AT;DE;NZ,https://runwhere.org/occupations/software-tester/
+sonographer,超声技师,Sonographer,health,3,CA;GB;NZ,https://runwhere.org/occupations/sonographer/
+surgeon-general,普通外科医师,Surgeon (General),health,3,AU;DE;NZ,https://runwhere.org/occupations/surgeon-general/
+surveyor,测量师,Surveyor,eng,3,AU;DE;NZ,https://runwhere.org/occupations/surveyor/
+telecommunications-engineer,电信工程师,Telecommunications Engineer,eng,3,DE;DK;NZ,https://runwhere.org/occupations/telecommunications-engineer/
+thoracic-medicine-specialist,胸科内科专科医师,Thoracic Medicine Specialist,health,3,AU;DE;NZ,https://runwhere.org/occupations/thoracic-medicine-specialist/
+town-planning-officer,城市规划师,Town planners,eng,3,DK;HK;IE,https://runwhere.org/occupations/town-planning-officer/
+urologist,泌尿外科医师,Urologist,health,3,AU;DE;NZ,https://runwhere.org/occupations/urologist/
+vascular-surgeon,血管外科医师,Vascular Surgeon,health,3,AU;DE;NZ,https://runwhere.org/occupations/vascular-surgeon/
+web-developer,Web开发人员,Web developer,technology,3,DK;SG;TR,https://runwhere.org/occupations/web-developer/
+accountant,会计师,Accountants,business,2,HK;IE,https://runwhere.org/occupations/accountant/
+actuary,精算师,Actuaries,business,2,HK;IE,https://runwhere.org/occupations/actuary/
+aeronautical-engineer,航空工程师,Aeronautical Engineer,eng,2,DE;NZ,https://runwhere.org/occupations/aeronautical-engineer/
+aged-or-disabled-carer,老年或残障人士照护员,Aged or Disabled Carer,health,2,AU;NZ,https://runwhere.org/occupations/aged-or-disabled-carer/
+agricultural-research-scientist,农业研究科学家,Agricultural Research Scientist,science,2,FR;GB,https://runwhere.org/occupations/agricultural-research-scientist/
+ai-engineer,人工智能工程师,AI engineer,technology,2,MY;SG,https://runwhere.org/occupations/ai-engineer/
+ambulance-care-assistant,救护转运护理助理,Ambulance care assistant,health,2,GB;SE,https://runwhere.org/occupations/ambulance-care-assistant/
+ambulance-driver,救护车司机,Ambulance driver,health,2,DK;GB,https://runwhere.org/occupations/ambulance-driver/
+applications-developer,应用开发人员,Applications developer,technology,2,SG;TR,https://runwhere.org/occupations/applications-developer/
+applications-programmer,应用程序员,Applications programmer,technology,2,SG;TR,https://runwhere.org/occupations/applications-programmer/
+archaeologist,考古学家,Archaeologist,science,2,DK;GB,https://runwhere.org/occupations/archaeologist/
+art-director,艺术总监,art directors,arts-sports,2,HK;IE,https://runwhere.org/occupations/art-director/
+biotechnologist,生物技术专家,Biotechnologist,science,2,DE;GB,https://runwhere.org/occupations/biotechnologist/
+blacksmith,锻工,Blacksmith,trades,2,DK;NZ,https://runwhere.org/occupations/blacksmith/
+blockchain-architect,区块链架构师,Blockchain architect,technology,2,MY;SG,https://runwhere.org/occupations/blockchain-architect/
+blockchain-engineer,区块链工程师,Blockchain engineer,technology,2,MY;SG,https://runwhere.org/occupations/blockchain-engineer/
+building-information-modelling-manager,建筑信息模型经理,BIM managers,eng,2,HK;IE,https://runwhere.org/occupations/building-information-modelling-manager/
+cabinetmaker,橱柜制作工,Cabinetmakers,trades,2,CA;DK,https://runwhere.org/occupations/cabinetmaker/
+care-worker,照护员,Care worker,health,2,GB;SE,https://runwhere.org/occupations/care-worker/
+carpenter,木工,Carpenters,trades,2,AT;CA,https://runwhere.org/occupations/carpenter/
+chemist,化学家,Chemist,science,2,DE;GB,https://runwhere.org/occupations/chemist/
+clinical-physiologist,临床生理学家,Life Scientists nec,health,2,GB;NZ,https://runwhere.org/occupations/clinical-physiologist/
+cloud-architect,云架构师,Cloud architect,technology,2,MY;SG,https://runwhere.org/occupations/cloud-architect/
+cloud-engineer,云工程师,Cloud engineer,technology,2,MY;SG,https://runwhere.org/occupations/cloud-engineer/
+cloud-operations-engineer,云运维工程师,Cloud operations engineer,technology,2,MY;SG,https://runwhere.org/occupations/cloud-operations-engineer/
+construction-estimators,建筑工程估算师,Construction estimators,eng,2,CA;NZ,https://runwhere.org/occupations/construction-estimators/
+construction-project-manager,建筑项目经理,Construction Project Manager,eng,2,IE;NZ,https://runwhere.org/occupations/construction-project-manager/
+cryptography-developer,密码技术开发人员,Cryptography developer,technology,2,SG;TR,https://runwhere.org/occupations/cryptography-developer/
+cybersecurity-architect,网络安全架构师,Cybersecurity architect,technology,2,MY;SG,https://runwhere.org/occupations/cybersecurity-architect/
+data-engineer,数据工程师,Data engineer,technology,2,MY;SG,https://runwhere.org/occupations/data-engineer/
+deck-officers-water-transport,船舶甲板驾驶员,"Deck officers, water transport",transport,2,CA;ES,https://runwhere.org/occupations/deck-officers-water-transport/
+dental-technician,牙科技工,Dental Technician,health,2,GB;NZ,https://runwhere.org/occupations/dental-technician/
+dental-therapist,牙科治疗师,Dental Therapist,health,2,CA;NZ,https://runwhere.org/occupations/dental-therapist/
+digital-marketing-and-branding-specialists,数字营销与品牌专家,Digital marketing and branding specialists,business,2,HK;MY,https://runwhere.org/occupations/digital-marketing-and-branding-specialists/
+dispensing-optician,配镜师,Optical Dispenser / Dispensing Optician,health,2,CA;NZ,https://runwhere.org/occupations/dispensing-optician/
+e-publishing-programmer,数字出版程序员,e-Publishing programmer,technology,2,HK;TR,https://runwhere.org/occupations/e-publishing-programmer/
+e-publishing-web-ui-designer,数字出版Web/UI设计师,e-Publishing web/UI designer,arts-sports,2,HK;MY,https://runwhere.org/occupations/e-publishing-web-ui-designer/
+early-childhood-teacher,幼儿教师,Early Childhood (Pre-primary School) Teacher,edu,2,DE;NZ,https://runwhere.org/occupations/early-childhood-teacher/
+economist,经济学家,economists,science,2,DK;IE,https://runwhere.org/occupations/economist/
+educational-psychologist,教育心理学家,Educational Psychologist,edu,2,GB;NZ,https://runwhere.org/occupations/educational-psychologist/
+engineer-officers-water-transport,船舶轮机员,"Engineer officers, water transport",transport,2,CA;ES,https://runwhere.org/occupations/engineer-officers-water-transport/
+enrolled-nurse,登记护士,Enrolled Nurse,health,2,HK;NZ,https://runwhere.org/occupations/enrolled-nurse/
+faculty-head,学院院长,Faculty Head,edu,2,AU;DE,https://runwhere.org/occupations/faculty-head/
+fitter-and-turner,钳工及车工,Fitter and Turner,trades,2,AU;NZ,https://runwhere.org/occupations/fitter-and-turner/
+fitter-general,通用钳工,Fitter (General),trades,2,AU;NZ,https://runwhere.org/occupations/fitter-general/
+fitter-welder,钳焊工,Fitter-Welder,trades,2,AU;NZ,https://runwhere.org/occupations/fitter-welder/
+food-technologist,食品技术专家,Food Technologist,science,2,DE;NZ,https://runwhere.org/occupations/food-technologist/
+game-programmer,游戏程序员,game programmers,technology,2,HK;TR,https://runwhere.org/occupations/game-programmer/
+gasfitter,燃气管道安装工,Gasfitter,trades,2,CA;NZ,https://runwhere.org/occupations/gasfitter/
+genetic-counsellor,遗传咨询师,Health Diagnostic and Promotion Professionals nec,health,2,GB;NZ,https://runwhere.org/occupations/genetic-counsellor/
+geologist,地质学家,Geologist,science,2,DE;GB,https://runwhere.org/occupations/geologist/
+geophysicist,地球物理学家,Geophysicist,science,2,DE;GB,https://runwhere.org/occupations/geophysicist/
+glaziers,玻璃安装工,Glaziers,trades,2,CA;NZ,https://runwhere.org/occupations/glaziers/
+hospital-pharmacist,医院药师,Hospital Pharmacist,health,2,DE;NZ,https://runwhere.org/occupations/hospital-pharmacist/
+hydrogeologist,水文地质学家,Hydrogeologist,science,2,DE;GB,https://runwhere.org/occupations/hydrogeologist/
+industrial-engineer,工业工程师,Industrial Engineer,eng,2,DE;NZ,https://runwhere.org/occupations/industrial-engineer/
+landscape-architect,景观建筑师,Landscape architects,eng,2,HK;KR,https://runwhere.org/occupations/landscape-architect/
+locksmith,锁匠,Locksmith,trades,2,DK;NZ,https://runwhere.org/occupations/locksmith/
+management-consultant,管理咨询师,Management consultants,business,2,DK;IE,https://runwhere.org/occupations/management-consultant/
+marine-technical-superintendent,船舶机务主管,Marine/vessel manager,eng,2,HK;SG,https://runwhere.org/occupations/marine-technical-superintendent/
+medical-diagnostic-radiographer,医学诊断放射技师,Medical Diagnostic Radiographer,health,2,NZ;SG,https://runwhere.org/occupations/medical-diagnostic-radiographer/
+medical-laboratory-scientist,医学实验室科学家,Medical Laboratory Scientist,health,2,IE;NZ,https://runwhere.org/occupations/medical-laboratory-scientist/
+mental-health-social-worker,精神健康社工,Mental health social worker,social,2,GB;SG,https://runwhere.org/occupations/mental-health-social-worker/
+metal-machinist-first-class,一级金属机械加工工,Metal Machinist (First Class),trades,2,AU;NZ,https://runwhere.org/occupations/metal-machinist-first-class/
+microbiologist,微生物学家,Microbiologist,science,2,DE;GB,https://runwhere.org/occupations/microbiologist/
+middle-school-teacher,中间学校教师,Middle School Teacher / Intermediate School Teacher,edu,2,DE;NZ,https://runwhere.org/occupations/middle-school-teacher/
+mobile-applications-developer,移动应用开发人员,Mobile applications developer,technology,2,SG;TR,https://runwhere.org/occupations/mobile-applications-developer/
+multimedia-programmer,多媒体程序员,Multimedia programmer,technology,2,SG;TR,https://runwhere.org/occupations/multimedia-programmer/
+network-security-tester,网络安全测试员,Network security tester,technology,2,SG;TR,https://runwhere.org/occupations/network-security-tester/
+nurse-educator,护理教育师,Nurse educator,health,2,GB;SG,https://runwhere.org/occupations/nurse-educator/
+nursing-support-worker,护理支持人员,Nursing Support Worker,health,2,AU;NZ,https://runwhere.org/occupations/nursing-support-worker/
+nutritionist,营养顾问,Nutritionist,health,2,CA;GB,https://runwhere.org/occupations/nutritionist/
+occupational-health-nurse,职业健康护士,Occupational health nurse,health,2,GB;SG,https://runwhere.org/occupations/occupational-health-nurse/
+occupational-therapist-researcher,作业治疗研究人员,Occupational therapist researcher,health,2,FR;SG,https://runwhere.org/occupations/occupational-therapist-researcher/
+offline-actor,演员,actor,arts-sports,2,DK;HK,https://runwhere.org/occupations/offline-actor/
+offline-biomedical-scientist,生物医学科学人员,biomedical scientists,health,2,DK;GB,https://runwhere.org/occupations/offline-biomedical-scientist/
+offline-bus-driver,公交司机,Bus Driver,transport,2,FI;NZ,https://runwhere.org/occupations/offline-bus-driver/
+offline-clinical-perfusionist,临床灌注师,clinical perfusionists,health,2,CA;IE,https://runwhere.org/occupations/offline-clinical-perfusionist/
+offline-costume-designer,服装设计师（艺术制作）,costume designer,arts-sports,2,DK;HK,https://runwhere.org/occupations/offline-costume-designer/
+offline-deck-hand,甲板工,Deck Hand,transport,2,ES;NZ,https://runwhere.org/occupations/offline-deck-hand/
+offline-family-physician,家庭医师,family physician,health,2,CA;US,https://runwhere.org/occupations/offline-family-physician/
+offline-medical-laboratory-technologist,医学实验室技师（technologist）,Medical laboratory technologists,health,2,CA;HK,https://runwhere.org/occupations/offline-medical-laboratory-technologist/
+offline-orchestral-musician,乐团乐手,musician in an orchestra,arts-sports,2,DK;GB,https://runwhere.org/occupations/offline-orchestral-musician/
+offline-pharmacologist,药理学家,Pharmacologists,science,2,DK;GB,https://runwhere.org/occupations/offline-pharmacologist/
+offline-political-scientist,政治学家,Political scientists,science,2,DK;GB,https://runwhere.org/occupations/offline-political-scientist/
+offline-research-pathologist,病理学科学研究人员,Pathologists,science,2,FR;GB,https://runwhere.org/occupations/offline-research-pathologist/
+orthodontist,正畸专科医师,Dental Specialist,health,2,GB;NZ,https://runwhere.org/occupations/orthodontist/
+paediatric-nurse,儿科护士,Paediatric nurse,health,2,GB;SG,https://runwhere.org/occupations/paediatric-nurse/
+periodontist,牙周病专科医师,Dental Specialist,health,2,GB;NZ,https://runwhere.org/occupations/periodontist/
+personal-care-assistant,个人照护助理,Personal Care Assistant,health,2,AU;NZ,https://runwhere.org/occupations/personal-care-assistant/
+physiotherapist-researcher,物理治疗研究人员,Physiotherapist researcher,health,2,FR;SG,https://runwhere.org/occupations/physiotherapist-researcher/
+plastics-technician,塑料技术员,Plastics Technicians,eng,2,AT;NZ,https://runwhere.org/occupations/plastics-technician/
+plumber-general,水管工（通用）,Plumber (General),trades,2,CA;NZ,https://runwhere.org/occupations/plumber-general/
+priest,牧师,Priest,social,2,DK;NO,https://runwhere.org/occupations/priest/
+production-plant-engineer,生产或工厂工程师,Production or Plant Engineer,eng,2,DE;NZ,https://runwhere.org/occupations/production-plant-engineer/
+professional-forester,林业专业人员,Professional Forester,agriculture,2,DK;IE,https://runwhere.org/occupations/professional-forester/
+project-builder,项目建造负责人,Project Builder,eng,2,HK;NZ,https://runwhere.org/occupations/project-builder/
+psychiatric-nurse,精神科护士,Psychiatric nurse,health,2,GB;SG,https://runwhere.org/occupations/psychiatric-nurse/
+psychotherapist,心理治疗师,Psychotherapist,health,2,GB;NZ,https://runwhere.org/occupations/psychotherapist/
+retail-pharmacist,零售药师,Retail Pharmacist,health,2,DE;NZ,https://runwhere.org/occupations/retail-pharmacist/
+school-nurse,校园护士,School nurse,health,2,GB;SG,https://runwhere.org/occupations/school-nurse/
+ship-s-mechanic,船舶机械维修工,Ship's Mechanic,trades,2,DK;ES,https://runwhere.org/occupations/ship-s-mechanic/
+staff-nurse,临床护士,Staff nurse,health,2,GB;SG,https://runwhere.org/occupations/staff-nurse/
+student-counsellor,学生咨询师,Student Counsellor,edu,2,DE;NZ,https://runwhere.org/occupations/student-counsellor/
+systems-architect,系统架构师,Experienced systems architects,technology,2,HK;TR,https://runwhere.org/occupations/systems-architect/
+systems-programmer,系统程序员,Systems programmer,technology,2,SG;TR,https://runwhere.org/occupations/systems-programmer/
+teacher-hearing-impaired,听障学生教师,Teacher of the Hearing Impaired,edu,2,DE;NZ,https://runwhere.org/occupations/teacher-hearing-impaired/
+teacher-sight-impaired,视障学生教师,Teacher of the Sight Impaired,edu,2,DE;NZ,https://runwhere.org/occupations/teacher-sight-impaired/
+technical-programmer,技术程序员,Technical programmer,technology,2,SG;TR,https://runwhere.org/occupations/technical-programmer/
+telecommunications-network-engineer,电信网络工程师,Telecommunications Network Engineer,eng,2,DE;NZ,https://runwhere.org/occupations/telecommunications-network-engineer/
+toolmaker,工具制造工,Tool Maker,trades,2,DK;NZ,https://runwhere.org/occupations/toolmaker/
+transport-truck-drivers,货运卡车司机,Transport truck drivers,transport,2,CA;NZ,https://runwhere.org/occupations/transport-truck-drivers/
+user-support-technicians,用户技术支持员,User support technicians,technology,2,CA;SE,https://runwhere.org/occupations/user-support-technicians/
+vascular-technologist,血管检查技师,Vascular technologist,health,2,GB;IE,https://runwhere.org/occupations/vascular-technologist/
+welder,焊工,Welder,trades,2,NZ;SE,https://runwhere.org/occupations/welder/
+accountant-assistant,会计助理,Accountant Assistant,business,1,DK,https://runwhere.org/occupations/accountant-assistant/
+accounting-controller,会计控制师,Accounting Controller,business,1,DK,https://runwhere.org/occupations/accounting-controller/
+action-choreographer,动作设计师,action choreographers,arts-sports,1,HK,https://runwhere.org/occupations/action-choreographer/
+acupuncturist,针灸师,Acupuncturist,health,1,GB,https://runwhere.org/occupations/acupuncturist/
+administrative-officer,行政事务专员,Administrative officer,business,1,DK,https://runwhere.org/occupations/administrative-officer/
+advanced-paramedic-practitioners,高级急救医护人员,Advanced Paramedic Practitioners,health,1,IE,https://runwhere.org/occupations/advanced-paramedic-practitioners/
+advanced-primary-care-nurse,高级基层医疗护士,Advanced primary care nurse,health,1,GB,https://runwhere.org/occupations/advanced-primary-care-nurse/
+advanced-teaching-assistant,高级教学助理,Advanced teaching assistant,edu,1,GB,https://runwhere.org/occupations/advanced-teaching-assistant/
+advisory-consultant,咨询顾问,Advisory Consultant,business,1,DK,https://runwhere.org/occupations/advisory-consultant/
+agricultural-machinery-mechanic,农业机械维修工,Agricultural Machinery Mechanic,trades,1,DK,https://runwhere.org/occupations/agricultural-machinery-mechanic/
+agricultural-technologist,农业技术师,Agricultural Technologist,agriculture,1,DK,https://runwhere.org/occupations/agricultural-technologist/
+agronomist,农艺师,Agronomist,science,1,IE,https://runwhere.org/occupations/agronomist/
+air-traffic-controller,空中交通管制员,Air Traffic Controller,transport,1,DK,https://runwhere.org/occupations/air-traffic-controller/
+airconditioning-and-mechanical-services-plumber,空调及机械服务管道工,Airconditioning and Mechanical Services Plumber,trades,1,NZ,https://runwhere.org/occupations/airconditioning-and-mechanical-services-plumber/
+airconditioning-and-refrigeration-mechanic,空调制冷机械工,Airconditioning and Refrigeration Mechanic,trades,1,NZ,https://runwhere.org/occupations/airconditioning-and-refrigeration-mechanic/
+aircraft-maintenance-engineer-avionics,航空电子设备维修工程师,Aircraft Maintenance Engineer (Avionics),eng,1,NZ,https://runwhere.org/occupations/aircraft-maintenance-engineer-avionics/
+aircraft-maintenance-engineer-mechanical,航空器机械维修工程师,Aircraft Maintenance Engineer (Mechanical),eng,1,NZ,https://runwhere.org/occupations/aircraft-maintenance-engineer-mechanical/
+aircraft-maintenance-engineer-structures,航空器结构维修工程师,Aircraft Maintenance Engineer (Structures),eng,1,NZ,https://runwhere.org/occupations/aircraft-maintenance-engineer-structures/
+aircraft-technician,航空器技术员,Aircraft Technician,eng,1,DK,https://runwhere.org/occupations/aircraft-technician/
+alternative-protein-food-application-scientist,替代蛋白食品应用科学家,Alternative protein food application scientist,science,1,SG,https://runwhere.org/occupations/alternative-protein-food-application-scientist/
+ambulance-service-preparation-operative,救护车整备员,Ambulance service preparation operative,health,1,GB,https://runwhere.org/occupations/ambulance-service-preparation-operative/
+ambulance-technician,救护技术员,Ambulance technician,health,1,GB,https://runwhere.org/occupations/ambulance-technician/
+anaesthetic-technician,麻醉技术员,Anaesthetic Technician,health,1,NZ,https://runwhere.org/occupations/anaesthetic-technician/
+animal-health-technologist,动物健康技师,Animal health technologist,health,1,CA,https://runwhere.org/occupations/animal-health-technologist/
+animation-background-and-design-artist,动画背景设计师,Animation Background and Design Artist,arts-sports,1,IE,https://runwhere.org/occupations/animation-background-and-design-artist/
+animation-layout-artist,动画布局师,Animation Layout Artist,arts-sports,1,IE,https://runwhere.org/occupations/animation-layout-artist/
+antenatal-teacher,产前教育教师,Antenatal teacher,health,1,GB,https://runwhere.org/occupations/antenatal-teacher/
+apparel-cutter,服装裁剪工,Apparel Cutter,trades,1,NZ,https://runwhere.org/occupations/apparel-cutter/
+aquatic-physiotherapist,水疗物理治疗师,Aquatic physiotherapist,health,1,SG,https://runwhere.org/occupations/aquatic-physiotherapist/
+arbitrator,仲裁员,Arbitrators,social,1,HK,https://runwhere.org/occupations/arbitrator/
+architectural-assistant,建筑设计助理,architectural assistants,eng,1,HK,https://runwhere.org/occupations/architectural-assistant/
+architectural-draftsperson,建筑绘图员,Architectural Draftsperson,eng,1,NZ,https://runwhere.org/occupations/architectural-draftsperson/
+architectural-engineer,建筑工程师,Architectural Engineer,eng,1,DK,https://runwhere.org/occupations/architectural-engineer/
+architectural-technologist,建筑技术师,Architectural Technologist,eng,1,IE,https://runwhere.org/occupations/architectural-technologist/
+architectural-technology-and-construction-manager,建筑技术与施工管理师,Architectural Technology and Construction Manager,eng,1,DK,https://runwhere.org/occupations/architectural-technology-and-construction-manager/
+art-therapist,艺术治疗师,Art therapist,health,1,GB,https://runwhere.org/occupations/art-therapist/
+arts-promoters,艺术推广人,Arts promoters,arts-sports,1,HK,https://runwhere.org/occupations/arts-promoters/
+assistant-dairy-farm-manager,奶牛场副经理,Assistant Dairy Farm Manager,agriculture,1,NZ,https://runwhere.org/occupations/assistant-dairy-farm-manager/
+assistant-director-of-nursing,护理部助理主任,Assistant director of nursing,health,1,SG,https://runwhere.org/occupations/assistant-director-of-nursing/
+assistant-nurse-clinician,助理护理临床专员,Assistant nurse clinician,health,1,SG,https://runwhere.org/occupations/assistant-nurse-clinician/
+assistant-town-planner,城市规划助理,assistant town planners,eng,1,HK,https://runwhere.org/occupations/assistant-town-planner/
+at-nursing-assistant-level-1,护理助理（一级PA）,Nursing assistants level 1,health,1,AT,https://runwhere.org/occupations/at-nursing-assistant-level-1/
+at-nursing-assistant-level-2,护理助理（二级PFA）,Nursing assistants level 2,health,1,AT,https://runwhere.org/occupations/at-nursing-assistant-level-2/
+attorney-at-law,执业律师,Attorney-at-law,social,1,DK,https://runwhere.org/occupations/attorney-at-law/
+au-anzsco-111111,首席执行官或董事总经理,Chief Executive or Managing Director,business,1,AU,https://runwhere.org/occupations/au-anzsco-111111/
+au-anzsco-111211,企业总经理,Corporate General Manager,business,1,AU,https://runwhere.org/occupations/au-anzsco-111211/
+auditor,审计师,Auditor,business,1,DK,https://runwhere.org/occupations/auditor/
+automation-engineer,自动化工程师,Automation Engineer,eng,1,DK,https://runwhere.org/occupations/automation-engineer/
+automation-technician,自动化技术员,Automation Technician,eng,1,DK,https://runwhere.org/occupations/automation-technician/
+automotive-electrician,汽车电工,Automotive Electrician,trades,1,NZ,https://runwhere.org/occupations/automotive-electrician/
+backhoe-operator,反铲操作员,Backhoe Operator,trades,1,NZ,https://runwhere.org/occupations/backhoe-operator/
+baker-excluding-industrial,非工业化烘焙师,"Baker, excluding industrial",trades,1,DK,https://runwhere.org/occupations/baker-excluding-industrial/
+bank-assistant,银行业务助理,Bank Assistant,business,1,DK,https://runwhere.org/occupations/bank-assistant/
+behaviour-support-teacher,行为支持教师,Behaviour support teacher,edu,1,GB,https://runwhere.org/occupations/behaviour-support-teacher/
+bim-coordinator,建筑信息模型协调员,BIM Coordinator,eng,1,IE,https://runwhere.org/occupations/bim-coordinator/
+bim-technician,建筑信息模型技术员,BIM Technician,eng,1,IE,https://runwhere.org/occupations/bim-technician/
+bituminous-roofer,沥青屋面施工工,Schwarzdecker/in,trades,1,AT,https://runwhere.org/occupations/bituminous-roofer/
+boat-builder-and-repairer,船艇制造修理工,Boat Builder and Repairer,trades,1,NZ,https://runwhere.org/occupations/boat-builder-and-repairer/
+boilermakers,锅炉制造安装工,Boilermakers,trades,1,CA,https://runwhere.org/occupations/boilermakers/
+botanist,植物学家,Botanist,science,1,GB,https://runwhere.org/occupations/botanist/
+building-associate,建筑工程助理技术员,Building Associate,eng,1,NZ,https://runwhere.org/occupations/building-associate/
+building-construction-supervisor,建筑施工主管,Building Construction supervisor,eng,1,NZ,https://runwhere.org/occupations/building-construction-supervisor/
+building-inspector,建筑检查员,Building Inspector,eng,1,NZ,https://runwhere.org/occupations/building-inspector/
+building-services-engineer,建筑设备工程师,building services engineers,eng,1,HK,https://runwhere.org/occupations/building-services-engineer/
+building-surveyor,建筑测量师,building surveyors,eng,1,HK,https://runwhere.org/occupations/building-surveyor/
+bulldozer-operator,推土机操作员,Bulldozer Operator,trades,1,NZ,https://runwhere.org/occupations/bulldozer-operator/
+bungy-jump-master,蹦极指导员,Bungy Jump Master,arts-sports,1,NZ,https://runwhere.org/occupations/bungy-jump-master/
+business-analyst,业务分析师,business analysts,business,1,IE,https://runwhere.org/occupations/business-analyst/
+business-controller,业务控制师,Business Controller,business,1,DK,https://runwhere.org/occupations/business-controller/
+business-developer,业务拓展人员,Business Developer,business,1,DK,https://runwhere.org/occupations/business-developer/
+business-machine-mechanic,商用机器维修工,Business Machine Mechanic,trades,1,NZ,https://runwhere.org/occupations/business-machine-mechanic/
+business-sales-executives,企业销售专员,Business sales executives,business,1,IE,https://runwhere.org/occupations/business-sales-executives/
+butcher,肉品屠宰分割工,Butchers,trades,1,SE,https://runwhere.org/occupations/butcher/
+butcher-retail-trade,零售肉类分割工,"Butcher, retail trade",trades,1,DK,https://runwhere.org/occupations/butcher-retail-trade/
+camera-operator-film-television-or-video,影视摄像师,"Camera Operator (Film, Television or Video)",arts-sports,1,NZ,https://runwhere.org/occupations/camera-operator-film-television-or-video/
+carbon-auditor,碳审计师,Carbon auditor,business,1,SG,https://runwhere.org/occupations/carbon-auditor/
+carbon-programme-manager,碳项目群经理,Carbon programme manager,business,1,SG,https://runwhere.org/occupations/carbon-programme-manager/
+carbon-project-manager,碳项目经理,Carbon project manager,business,1,SG,https://runwhere.org/occupations/carbon-project-manager/
+carbon-project-originator,碳项目开发专员,Carbon project originator,business,1,SG,https://runwhere.org/occupations/carbon-project-originator/
+carbon-rating-analyst,碳信用评级分析师,Carbon rating analyst,business,1,SG,https://runwhere.org/occupations/carbon-rating-analyst/
+carbon-standards-methodology-developer,碳标准与方法学开发人员,Carbon standards & methodology developer,science,1,SG,https://runwhere.org/occupations/carbon-standards-methodology-developer/
+carbon-trader,碳交易员,Carbon trader,business,1,SG,https://runwhere.org/occupations/carbon-trader/
+carbon-verification-audit-specialist,碳核查与审计专家,Carbon verification & audit specialist,business,1,SG,https://runwhere.org/occupations/carbon-verification-audit-specialist/
+cardiac-physiologist,心脏生理检查师,Cardiac physiologist,health,1,IE,https://runwhere.org/occupations/cardiac-physiologist/
+cardiographer,心电图技术员,Cardiographer,health,1,GB,https://runwhere.org/occupations/cardiographer/
+cardiology-technologist,心脏科技术员,Cardiology technologist,health,1,CA,https://runwhere.org/occupations/cardiology-technologist/
+careers-counsellor,职业生涯咨询师,Careers Counsellor,social,1,NZ,https://runwhere.org/occupations/careers-counsellor/
+case-officer-building-and-construction,建筑事务个案专员,"Case Officer, Building and Construction",eng,1,DK,https://runwhere.org/occupations/case-officer-building-and-construction/
+case-worker,个案工作者,Case Worker,social,1,DK,https://runwhere.org/occupations/case-worker/
+case-worker-at-a-municipality,市政个案工作者,Case Worker at a Municipality,social,1,DK,https://runwhere.org/occupations/case-worker-at-a-municipality/
+case-worker-unemployment-insurance-fund,失业保险基金个案工作者,"Case Worker, unemployment insurance fund",social,1,DK,https://runwhere.org/occupations/case-worker-unemployment-insurance-fund/
+character-designer,动画角色设计师,Character Designer,arts-sports,1,IE,https://runwhere.org/occupations/character-designer/
+chemical-scientist-nuclear-industry,核工业化学科学家,Chemical scientist (nuclear industry),science,1,GB,https://runwhere.org/occupations/chemical-scientist-nuclear-industry/
+chemical-scientists,化学科学家,Chemical scientists,science,1,IE,https://runwhere.org/occupations/chemical-scientists/
+chemistry-technician,化学技术员,Chemistry Technician,science,1,NZ,https://runwhere.org/occupations/chemistry-technician/
+chief-data-officer,首席数据官,Chief Data Officer,technology,1,DK,https://runwhere.org/occupations/chief-data-officer/
+chief-data-scientist,首席数据科学家,Chief data scientist,technology,1,SG,https://runwhere.org/occupations/chief-data-scientist/
+chief-physician,主任医师,Chief Physician,health,1,DK,https://runwhere.org/occupations/chief-physician/
+chief-procurement-officer,首席采购官,Chief Procurement Officer,business,1,DK,https://runwhere.org/occupations/chief-procurement-officer/
+child-care-worker,儿童照护员,Child Care Worker,edu,1,AU,https://runwhere.org/occupations/child-care-worker/
+child-or-youth-residential-care-assistant,儿童或青少年住宿照护助理,Child or Youth Residential Care Assistant,health,1,NZ,https://runwhere.org/occupations/child-or-youth-residential-care-assistant/
+childcare-assistant,幼儿照护助理,Childcare assistants,edu,1,SE,https://runwhere.org/occupations/childcare-assistant/
+children-and-youth-coordinator,儿童与青少年事务协调员,Children and Youth Coordinator,social,1,DK,https://runwhere.org/occupations/children-and-youth-coordinator/
+chimney-sweep,烟囱清扫工,Chimney sweepers,trades,1,AT,https://runwhere.org/occupations/chimney-sweep/
+chinese-medicine-practitioners,中医师,Chinese medicine practitioners,health,1,HK,https://runwhere.org/occupations/chinese-medicine-practitioners/
+choir-director,合唱指挥,Choir director,arts-sports,1,DK,https://runwhere.org/occupations/choir-director/
+cinematographer,电影摄影师,cinematographers,arts-sports,1,HK,https://runwhere.org/occupations/cinematographer/
+civil-engineering-draftsperson,土木工程绘图员,Civil Engineering Draftsperson,eng,1,NZ,https://runwhere.org/occupations/civil-engineering-draftsperson/
+civil-engineering-technician,土木工程技术员,Civil Engineering Technician,eng,1,NZ,https://runwhere.org/occupations/civil-engineering-technician/
+classical-ballet-dancer,古典芭蕾舞者,Classical ballet dancer,arts-sports,1,GB,https://runwhere.org/occupations/classical-ballet-dancer/
+clinic-nurse,诊所护士,Clinic nurse,health,1,SG,https://runwhere.org/occupations/clinic-nurse/
+clinical-dental-technician,临床牙科技工,Clinical dental technician,health,1,DK,https://runwhere.org/occupations/clinical-dental-technician/
+clinical-lead-nurse,临床护理主管,Clinical lead nurse,health,1,GB,https://runwhere.org/occupations/clinical-lead-nurse/
+clinical-nurse,临床护理护士,Clinical nurse,health,1,SG,https://runwhere.org/occupations/clinical-nurse/
+clinical-nurse-specialist,临床专科护士,Clinical nurse specialist,health,1,GB,https://runwhere.org/occupations/clinical-nurse-specialist/
+clothing-patternmaker,服装制版师,Clothing Patternmaker,trades,1,NZ,https://runwhere.org/occupations/clothing-patternmaker/
+cnc-operator,数控机床操作工,CNC Operator,trades,1,DK,https://runwhere.org/occupations/cnc-operator/
+coastal-vessel-mechanic,沿海船舶机务员,mecánicos de litoral,transport,1,ES,https://runwhere.org/occupations/coastal-vessel-mechanic/
+cognitive-behavioural-therapist,认知行为治疗师,Cognitive behavioural therapist,health,1,GB,https://runwhere.org/occupations/cognitive-behavioural-therapist/
+communication-consultant,传播顾问,Communication Consultant,arts-sports,1,DK,https://runwhere.org/occupations/communication-consultant/
+communication-coordinator,传播事务协调员,Communication Coordinator,arts-sports,1,DK,https://runwhere.org/occupations/communication-coordinator/
+communication-officer,传播专员,Communication Officer,arts-sports,1,DK,https://runwhere.org/occupations/communication-officer/
+community-care-nurse,社区护理护士,Community care nurse,health,1,GB,https://runwhere.org/occupations/community-care-nurse/
+community-children-s-nurse,社区儿童护士,Community children’s nurse,health,1,GB,https://runwhere.org/occupations/community-children-s-nurse/
+community-mental-health-nurse,社区精神健康护士,Community mental health nurse,health,1,GB,https://runwhere.org/occupations/community-mental-health-nurse/
+community-occupational-therapist,社区作业治疗师,Community occupational therapist,health,1,GB,https://runwhere.org/occupations/community-occupational-therapist/
+computer-scientist,计算机科学家,Computer scientist,science,1,DK,https://runwhere.org/occupations/computer-scientist/
+concrete-construction-worker,混凝土施工工,Concrete fitters,trades,1,AT,https://runwhere.org/occupations/concrete-construction-worker/
+concrete-finishers,混凝土抹面工,Concrete finishers,trades,1,CA,https://runwhere.org/occupations/concrete-finishers/
+conservators-for-movable-cultural-heritage,可移动文物修复师,Conservators for movable cultural heritage,arts-sports,1,HK,https://runwhere.org/occupations/conservators-for-movable-cultural-heritage/
+construction-commercial-manager,建筑商务经理,Commercial Manager,eng,1,IE,https://runwhere.org/occupations/construction-commercial-manager/
+construction-inspectors,建筑工程检查员,Construction inspectors,eng,1,CA,https://runwhere.org/occupations/construction-inspectors/
+construction-machinery-mechanic,工程机械维修工,Construction Machinery Mechanic,trades,1,DK,https://runwhere.org/occupations/construction-machinery-mechanic/
+construction-planner,建筑施工规划师,Construction Planner,eng,1,IE,https://runwhere.org/occupations/construction-planner/
+construction-scheduler,建筑施工进度计划员,Construction Scheduler,eng,1,IE,https://runwhere.org/occupations/construction-scheduler/
+consultant-clinical-psychologist,顾问临床心理学家,Consultant clinical psychologist,health,1,GB,https://runwhere.org/occupations/consultant-clinical-psychologist/
+consultant-hospital-service,医院顾问专科医师,Consultant (hospital service),health,1,GB,https://runwhere.org/occupations/consultant-hospital-service/
+contemporary-dancer,现代舞者,Contemporary dancer,arts-sports,1,GB,https://runwhere.org/occupations/contemporary-dancer/
+corrections-officer,惩教人员,Corrections Officer,public-safety,1,NZ,https://runwhere.org/occupations/corrections-officer/
+cryptography-architect,密码系统架构师,Cryptography architect,technology,1,SG,https://runwhere.org/occupations/cryptography-architect/
+cryptography-engineer,密码工程师,Cryptography engineer,technology,1,SG,https://runwhere.org/occupations/cryptography-engineer/
+cultural-consultant,文化顾问,Cultural Consultant,arts-sports,1,DK,https://runwhere.org/occupations/cultural-consultant/
+curriculum-leader-secondary-school,中学课程主管,Curriculum leader (secondary school),edu,1,GB,https://runwhere.org/occupations/curriculum-leader-secondary-school/
+customs-officer,海关人员,Customs Officer,public-safety,1,DK,https://runwhere.org/occupations/customs-officer/
+cutting-pressing-engineers-for-vinyl-lp,黑胶唱片刻片与压片工程师,Cutting/pressing engineers for vinyl LP,arts-sports,1,HK,https://runwhere.org/occupations/cutting-pressing-engineers-for-vinyl-lp/
+cyber-incident-investigator,网络安全事件调查专家,Cyber incident investigation specialist,technology,1,SG,https://runwhere.org/occupations/cyber-incident-investigator/
+cyber-threat-investigator,网络威胁调查专家,Cyber threat investigation specialist,technology,1,SG,https://runwhere.org/occupations/cyber-threat-investigator/
+daily-manager-healthcare,医疗服务日常运营经理,"Daily Manager, Healthcare",health,1,DK,https://runwhere.org/occupations/daily-manager-healthcare/
+daily-manager-institution-for-children,儿童服务机构日常运营经理,"Daily Manager, Institution for Children",edu,1,DK,https://runwhere.org/occupations/daily-manager-institution-for-children/
+daily-manager-institution-for-elderly-citizens,养老机构日常运营经理,"Daily Manager, Institution for Elderly Citizens",health,1,DK,https://runwhere.org/occupations/daily-manager-institution-for-elderly-citizens/
+dairy-cattle-farmer,奶牛养殖农场管理人员,Dairy Cattle Farmer,agriculture,1,NZ,https://runwhere.org/occupations/dairy-cattle-farmer/
+dairy-engineer,乳品工程师,Dairy engineer,eng,1,DK,https://runwhere.org/occupations/dairy-engineer/
+dairy-farm-manager,奶牛场经理,Dairy Farm Manager,agriculture,1,NZ,https://runwhere.org/occupations/dairy-farm-manager/
+dairy-herd-manager,奶牛群管理者,Dairy Herd Manager,agriculture,1,NZ,https://runwhere.org/occupations/dairy-herd-manager/
+dance-movement-therapist,舞蹈动作治疗师,Dance movement therapist,health,1,GB,https://runwhere.org/occupations/dance-movement-therapist/
+data-protection-officer,数据保护官,Data protection officer,social,1,DK,https://runwhere.org/occupations/data-protection-officer/
+day-care-manager,日托机构经理,Day Care Manager,edu,1,DK,https://runwhere.org/occupations/day-care-manager/
+deckhand-on-large-fishing-vessel-9-metres-and-above,大型渔船甲板工（船体长度至少9米）,Deckhand on large fishing vessel (9 metres and above),agriculture,1,GB,https://runwhere.org/occupations/deckhand-on-large-fishing-vessel-9-metres-and-above/
+delivery-suite-manager,产房经理,Delivery suite manager,health,1,GB,https://runwhere.org/occupations/delivery-suite-manager/
+dental-nurse,牙科护士,Dental assistant,health,1,GB,https://runwhere.org/occupations/dental-nurse/
+dental-nurse-receptionist,牙科护士兼接待员,Dental nurse-receptionist,health,1,GB,https://runwhere.org/occupations/dental-nurse-receptionist/
+dental-prosthetist,牙科修复师,Dental Prosthetist,health,1,NZ,https://runwhere.org/occupations/dental-prosthetist/
+denturists,义齿修复师,Denturists,health,1,CA,https://runwhere.org/occupations/denturists/
+department-manager,部门经理,Department Manager,business,1,DK,https://runwhere.org/occupations/department-manager/
+department-manager-public-administration,公共行政部门经理,"Department Manager, Public Administration",business,1,DK,https://runwhere.org/occupations/department-manager-public-administration/
+deputy-director-of-nursing,护理部副主任,Deputy director of nursing,health,1,SG,https://runwhere.org/occupations/deputy-director-of-nursing/
+deputy-head-teacher-primary-school,小学副校长,Deputy head teacher (primary school),edu,1,GB,https://runwhere.org/occupations/deputy-head-teacher-primary-school/
+deputy-head-teacher-secondary-school,中学副校长,Deputy head teacher (secondary school),edu,1,GB,https://runwhere.org/occupations/deputy-head-teacher-secondary-school/
+deputy-head-teacher-special-additional-needs-school,特殊教育学校副校长,Deputy head teacher (special/additional needs school),edu,1,GB,https://runwhere.org/occupations/deputy-head-teacher-special-additional-needs-school/
+design-engineer,设计工程师,Design engineer,eng,1,DK,https://runwhere.org/occupations/design-engineer/
+diesel-motor-mechanic,柴油机动车机械师,Diesel Motor Mechanic,trades,1,NZ,https://runwhere.org/occupations/diesel-motor-mechanic/
+diet-adviser,膳食顾问,Diet adviser,health,1,GB,https://runwhere.org/occupations/diet-adviser/
+dietician-nutritionist,营养师（Dietician-nutritionist）,Dietician-nutritionist,health,1,GB,https://runwhere.org/occupations/dietician-nutritionist/
+digital-forensics-specialist,数字取证专家,Computer forensics expert,technology,1,SG,https://runwhere.org/occupations/digital-forensics-specialist/
+director-of-nursing,护理部主任,Chief nurse,health,1,SG,https://runwhere.org/occupations/director-of-nursing/
+disabilities-services-officer,残障服务专员,Disabilities Services Officer,health,1,NZ,https://runwhere.org/occupations/disabilities-services-officer/
+dispensary-manager,药房配药部门经理,Dispensary manager,health,1,GB,https://runwhere.org/occupations/dispensary-manager/
+district-nurse,社区巡诊护士,District nurse,health,1,GB,https://runwhere.org/occupations/district-nurse/
+diver,潜水员,Diver,transport,1,NZ,https://runwhere.org/occupations/diver/
+diversional-therapist,康乐治疗师,Diversional Therapist,health,1,NZ,https://runwhere.org/occupations/diversional-therapist/
+diving-instructor-open-water,开放水域潜水教练,Diving Instructor (Open water),arts-sports,1,NZ,https://runwhere.org/occupations/diving-instructor-open-water/
+dk-social-health-assistant,丹麦社会及健康照护助理,"Social and Health Care Assistant, institutions and hospitals (excluding nursing homes)",health,1,DK,https://runwhere.org/occupations/dk-social-health-assistant/
+dk-social-health-worker,丹麦社会及健康照护工,"Social and Health Care Worker, institutions and hospitals (excluding nursing homes)",health,1,DK,https://runwhere.org/occupations/dk-social-health-worker/
+drainlayer,排水管铺设工,Drainer,trades,1,NZ,https://runwhere.org/occupations/drainlayer/
+drug-alcohol-counsellor,药物与酒精问题咨询师,Drug and Alcohol Counsellor,health,1,NZ,https://runwhere.org/occupations/drug-alcohol-counsellor/
+early-childhood-educator,幼儿教育人员,Early Childhood Educators,edu,1,AT,https://runwhere.org/occupations/early-childhood-educator/
+earth-science-technician,地球科学技术员,Earth Science Technician,science,1,NZ,https://runwhere.org/occupations/earth-science-technician/
+earthmoving-plant-operator-general,通用土方机械操作员,Earthmoving Plant Operator (General),trades,1,NZ,https://runwhere.org/occupations/earthmoving-plant-operator-general/
+education-and-career-guide,教育与职业指导员,Education and Career Guide,edu,1,DK,https://runwhere.org/occupations/education-and-career-guide/
+education-consultant,教育咨询师,Education Consultant,edu,1,DK,https://runwhere.org/occupations/education-consultant/
+education-support-assistant,教育支持助理,Education support assistant,edu,1,GB,https://runwhere.org/occupations/education-support-assistant/
+educational-adviser,教育顾问,Educational Adviser,edu,1,DK,https://runwhere.org/occupations/educational-adviser/
+electrical-distribution-technician,配电技术员,Electrical distribution technicians,trades,1,SE,https://runwhere.org/occupations/electrical-distribution-technician/
+electrical-engineering-draftsperson,电气工程绘图员,Electrical Engineering Draftsperson,eng,1,NZ,https://runwhere.org/occupations/electrical-engineering-draftsperson/
+electrical-engineering-technician,电气工程技术员,Electrical Engineering Technician,eng,1,NZ,https://runwhere.org/occupations/electrical-engineering-technician/
+electrical-mechanics,电气机械维修工,Electrical mechanics,trades,1,CA,https://runwhere.org/occupations/electrical-mechanics/
+electrician,电工,Electrician,trades,1,DK,https://runwhere.org/occupations/electrician/
+electrician-special-class,特殊类别电工,Electrician (Special Class),trades,1,AU,https://runwhere.org/occupations/electrician-special-class/
+electro-therapist,电疗治疗师,Electro-therapist,health,1,GB,https://runwhere.org/occupations/electro-therapist/
+electronic-engineering-draftsperson,电子工程绘图员,Electronic Engineering Draftsperson,eng,1,NZ,https://runwhere.org/occupations/electronic-engineering-draftsperson/
+electronic-engineering-technician,电子工程技术员,Electronic Engineering Technician,eng,1,NZ,https://runwhere.org/occupations/electronic-engineering-technician/
+electronic-equipment-trades-worker,电子设备技工,Electronic Equipment Trades Worker,trades,1,NZ,https://runwhere.org/occupations/electronic-equipment-trades-worker/
+electronic-instrument-trades-worker-general,电子仪器技工（通用）,Electronic Instrument Trades Worker (General),trades,1,NZ,https://runwhere.org/occupations/electronic-instrument-trades-worker-general/
+electronic-instrument-trades-worker-special-class,电子仪器技工（特殊类别）,Electronic Instrument Trades Worker (Special Class),trades,1,NZ,https://runwhere.org/occupations/electronic-instrument-trades-worker-special-class/
+electronics-technician,电子技术员,Electronics Technician,eng,1,DK,https://runwhere.org/occupations/electronics-technician/
+electrophysiological-diagnostic-technologist,电生理诊断技师,Electrophysiological diagnostic technologist,health,1,CA,https://runwhere.org/occupations/electrophysiological-diagnostic-technologist/
+electroplater,电镀工,Electroplater,trades,1,NZ,https://runwhere.org/occupations/electroplater/
+emergency-care-practitioner,紧急医疗执业人员,Emergency care practitioner,health,1,GB,https://runwhere.org/occupations/emergency-care-practitioner/
+emergency-medical-technician,急诊医疗技术员,Emergency medical technician,health,1,GB,https://runwhere.org/occupations/emergency-medical-technician/
+emergency-nurse,急诊护士,Emergency nurse,health,1,SG,https://runwhere.org/occupations/emergency-nurse/
+endodontist,牙髓病专科医师,Dental Specialist,health,1,NZ,https://runwhere.org/occupations/endodontist/
+energy-consultant,能源顾问,Energy Consultant,eng,1,DK,https://runwhere.org/occupations/energy-consultant/
+engineering-patternmaker,工程模型制造工,Engineering Patternmaker,trades,1,NZ,https://runwhere.org/occupations/engineering-patternmaker/
+engraver,雕刻工,Engraver,trades,1,NZ,https://runwhere.org/occupations/engraver/
+environmental-coordinator,环境事务协调员,Environmental Coordinator,science,1,DK,https://runwhere.org/occupations/environmental-coordinator/
+estimator,估算师,Estimator,business,1,IE,https://runwhere.org/occupations/estimator/
+evening-school-teacher,夜校教师,Evening School Teacher,edu,1,DK,https://runwhere.org/occupations/evening-school-teacher/
+excavator-operator,挖掘机操作员,Excavator Operator,trades,1,NZ,https://runwhere.org/occupations/excavator-operator/
+exp03-language-teacher-general,语言教师,Language Teacher,edu,1,DK,https://runwhere.org/occupations/exp03-language-teacher-general/
+exploitation-analyst,漏洞利用分析师,Exploitation analyst,technology,1,SG,https://runwhere.org/occupations/exploitation-analyst/
+external-auditor,外部审计师,External Auditor,business,1,NZ,https://runwhere.org/occupations/external-auditor/
+facade-designer,建筑幕墙设计师,Façade Designer,eng,1,IE,https://runwhere.org/occupations/facade-designer/
+facility-manager,设施管理经理,Facility Manager,business,1,DK,https://runwhere.org/occupations/facility-manager/
+family-counselor,家庭咨询师,Family Counselor,social,1,DK,https://runwhere.org/occupations/family-counselor/
+family-marriage-counsellor,家庭与婚姻咨询师,Family and Marriage Counsellor,health,1,NZ,https://runwhere.org/occupations/family-marriage-counsellor/
+family-planner,计划生育服务人员,Family planner,health,1,GB,https://runwhere.org/occupations/family-planner/
+family-therapist,家庭治疗师,Family therapist,health,1,GB,https://runwhere.org/occupations/family-therapist/
+farm-manager-field-crops-agriculture,大田作物农场经理,"Farm Manager (Field Crops, Agriculture)",agriculture,1,DK,https://runwhere.org/occupations/farm-manager-field-crops-agriculture/
+farm-manager-field-crops-mixed-crops,混合作物农场经理,"Farm Manager (Field Crops, Mixed Crops)",agriculture,1,DK,https://runwhere.org/occupations/farm-manager-field-crops-mixed-crops/
+farrier,蹄铁工,Farrier,trades,1,NZ,https://runwhere.org/occupations/farrier/
+fe-college-lecturer,继续教育学院讲师,FE College lecturer,edu,1,GB,https://runwhere.org/occupations/fe-college-lecturer/
+fibrous-plasterer,纤维灰泥工,Fibrous Plasterer,trades,1,NZ,https://runwhere.org/occupations/fibrous-plasterer/
+film-director,电影导演,film directors,arts-sports,1,HK,https://runwhere.org/occupations/film-director/
+film-editor,电影剪辑师,film editors,arts-sports,1,HK,https://runwhere.org/occupations/film-editor/
+film-producer,电影制片人,film producers,arts-sports,1,HK,https://runwhere.org/occupations/film-producer/
+film-score-composer,电影配乐作曲家,film score composers,arts-sports,1,HK,https://runwhere.org/occupations/film-score-composer/
+finance-assistant,财务助理,Finance Assistant,business,1,DK,https://runwhere.org/occupations/finance-assistant/
+finance-officer-credit-and-analysis,信贷与分析财务专员,"Finance Officer, Credit and Analysis",business,1,DK,https://runwhere.org/occupations/finance-officer-credit-and-analysis/
+finance-officer-standard-products,标准金融产品财务专员,"Finance Officer, Standard Products",business,1,DK,https://runwhere.org/occupations/finance-officer-standard-products/
+fire-protection-equipment-technician,消防设备技术员,Fire Protection Equipment Technician,trades,1,NZ,https://runwhere.org/occupations/fire-protection-equipment-technician/
+fishermen-women,渔民,Fishermen/women,agriculture,1,CA,https://runwhere.org/occupations/fishermen-women/
+fishing-boat-master,渔船船长,Fishing boat master,agriculture,1,GB,https://runwhere.org/occupations/fishing-boat-master/
+flight-dispatcher,飞行签派员,Flight Dispatcher,transport,1,DK,https://runwhere.org/occupations/flight-dispatcher/
+floor-covering-installers,地板铺装工,Floor covering installers,trades,1,CA,https://runwhere.org/occupations/floor-covering-installers/
+floor-finisher,地板铺装修整工,Floor Finisher,trades,1,NZ,https://runwhere.org/occupations/floor-finisher/
+food-inspection-technician,食品检验技术员,Food Inspection Technician,science,1,DK,https://runwhere.org/occupations/food-inspection-technician/
+foot-health-practitioner-qualified,合资格足部健康护理师,Foot health practitioner (qualified),health,1,GB,https://runwhere.org/occupations/foot-health-practitioner-qualified/
+foreign-lawyer,外国律师,foreign lawyer,social,1,HK,https://runwhere.org/occupations/foreign-lawyer/
+foreman-operations-and-production,运营生产工长,"Foreman, Operations and Production",trades,1,DK,https://runwhere.org/occupations/foreman-operations-and-production/
+forensic-psychologist,司法心理学家,Forensic psychologist,social,1,GB,https://runwhere.org/occupations/forensic-psychologist/
+fundraiser,筹款专员,Fundraiser,business,1,DK,https://runwhere.org/occupations/fundraiser/
+game-designer,游戏设计师,game designers,arts-sports,1,HK,https://runwhere.org/occupations/game-designer/
+game-graphic-designer,游戏美术设计师,game graphic designers,arts-sports,1,HK,https://runwhere.org/occupations/game-graphic-designer/
+game-producer,游戏制作人,game producers,arts-sports,1,HK,https://runwhere.org/occupations/game-producer/
+gas-cutter,气割工,gas cutters,trades,1,SE,https://runwhere.org/occupations/gas-cutter/
+gastro-intestinal-physiologists,胃肠生理检查师,Gastro Intestinal physiologists,health,1,IE,https://runwhere.org/occupations/gastro-intestinal-physiologists/
+gastro-intestinal-technologists,胃肠功能检查技师,Gastro Intestinal technologists,health,1,IE,https://runwhere.org/occupations/gastro-intestinal-technologists/
+geological-engineers,地质工程师,Geological Engineers,eng,1,CA,https://runwhere.org/occupations/geological-engineers/
+grader-operator,平地机操作员,Grader Operator,trades,1,NZ,https://runwhere.org/occupations/grader-operator/
+habilitation-nursing-assistant,康复支持护理辅助员,Assistant nurses in habilitation services,health,1,SE,https://runwhere.org/occupations/habilitation-nursing-assistant/
+hairdresser,美发师,Hairdresser,trades,1,DK,https://runwhere.org/occupations/hairdresser/
+halal-slaughterer,清真屠宰员,Halal Slaughterer,trades,1,NZ,https://runwhere.org/occupations/halal-slaughterer/
+hardware-developer,硬件开发人员,Hardware Developer,technology,1,DK,https://runwhere.org/occupations/hardware-developer/
+hardware-technician,计算机硬件技术员,Hardware Technician,technology,1,NZ,https://runwhere.org/occupations/hardware-technician/
+head-master-secondary-school,中学校长,Head master (secondary school),edu,1,GB,https://runwhere.org/occupations/head-master-secondary-school/
+head-of-administration,行政负责人,Head of Administration,business,1,DK,https://runwhere.org/occupations/head-of-administration/
+head-of-customer-service,客户服务负责人,Head of Customer Service,business,1,DK,https://runwhere.org/occupations/head-of-customer-service/
+head-of-data-analytics,数据分析负责人,Head of data analytics,technology,1,SG,https://runwhere.org/occupations/head-of-data-analytics/
+head-of-department,部门主管,Head of Department,business,1,DK,https://runwhere.org/occupations/head-of-department/
+head-of-education,教育主管,Head of Education,edu,1,DK,https://runwhere.org/occupations/head-of-education/
+head-of-finances,财务负责人,Head of Finances,business,1,DK,https://runwhere.org/occupations/head-of-finances/
+head-of-it,信息技术负责人,Head of IT,technology,1,DK,https://runwhere.org/occupations/head-of-it/
+head-of-office,办公室负责人,Head of Office,business,1,DK,https://runwhere.org/occupations/head-of-office/
+head-of-operations,运营负责人,Head of Operations,business,1,DK,https://runwhere.org/occupations/head-of-operations/
+head-of-products,产品负责人,Head of Products,business,1,DK,https://runwhere.org/occupations/head-of-products/
+head-of-public-administration,公共行政负责人,Head of Public Administration,business,1,DK,https://runwhere.org/occupations/head-of-public-administration/
+head-of-quality,质量管理负责人,Head of Quality,eng,1,DK,https://runwhere.org/occupations/head-of-quality/
+head-of-region,区域负责人,Head of region,business,1,DK,https://runwhere.org/occupations/head-of-region/
+head-of-sales,销售负责人,Head of Sales,business,1,DK,https://runwhere.org/occupations/head-of-sales/
+head-of-year-secondary-school,中学年级主任,Head of year (secondary school),edu,1,GB,https://runwhere.org/occupations/head-of-year-secondary-school/
+head-teacher-primary-school,小学校长,Head teacher (primary school),edu,1,GB,https://runwhere.org/occupations/head-teacher-primary-school/
+health-care-assistant,护理助理,Health Care Assistant (HCA),health,1,IE,https://runwhere.org/occupations/health-care-assistant/
+health-care-assistant-hospital-service,医院护理助理,Health care assistant (hospital service),health,1,GB,https://runwhere.org/occupations/health-care-assistant-hospital-service/
+health-care-practitioner,医疗护理执业人员,Health care practitioner,health,1,GB,https://runwhere.org/occupations/health-care-practitioner/
+health-care-support-worker,医疗护理支持人员,Health care support worker,health,1,GB,https://runwhere.org/occupations/health-care-support-worker/
+health-trainer,健康指导员,Health trainer,health,1,GB,https://runwhere.org/occupations/health-trainer/
+health-visitor,社区健康访视护士,Health visitor,health,1,GB,https://runwhere.org/occupations/health-visitor/
+heat-and-ventilation-technician,供热与通风技术员,Heat and ventilation technician,trades,1,DK,https://runwhere.org/occupations/heat-and-ventilation-technician/
+heavy-duty-equipment-mechanics,重型设备维修工,Heavy-duty equipment mechanics,trades,1,CA,https://runwhere.org/occupations/heavy-duty-equipment-mechanics/
+heavy-equipment-operators,重型设备操作员,Heavy equipment operators,trades,1,CA,https://runwhere.org/occupations/heavy-equipment-operators/
+heavy-sheet-metal-worker,重型钣金工,heavy sheet metal workers,trades,1,SE,https://runwhere.org/occupations/heavy-sheet-metal-worker/
+high-integrity-pipe-welder,高完整性管道焊工,High integrity pipe welder,trades,1,GB,https://runwhere.org/occupations/high-integrity-pipe-welder/
+high-performance-directors,高水平竞技体育总监,High performance directors,arts-sports,1,IE,https://runwhere.org/occupations/high-performance-directors/
+highway-engineer,公路工程师,Engineers specialising in highway engineering,eng,1,HK,https://runwhere.org/occupations/highway-engineer/
+historian,历史学家,Historian,science,1,GB,https://runwhere.org/occupations/historian/
+home-building-and-renovation-managers,住宅建造与翻修经理,Home building and renovation managers,eng,1,CA,https://runwhere.org/occupations/home-building-and-renovation-managers/
+homeopath-medically-qualified,顺势疗法医师,Homeopath (medically qualified),health,1,GB,https://runwhere.org/occupations/homeopath-medically-qualified/
+horticulture-worker,园艺工,Horticulture worker,agriculture,1,IE,https://runwhere.org/occupations/horticulture-worker/
+hospital-director,医院院长,Hospital Director,health,1,DK,https://runwhere.org/occupations/hospital-director/
+house-officer-hospital-service,初级住院医师,House officer (hospital service),health,1,GB,https://runwhere.org/occupations/house-officer-hospital-service/
+house-painter,房屋油漆工,House Painter,trades,1,DK,https://runwhere.org/occupations/house-painter/
+hr-consultant,人力资源顾问,HR Consultant,business,1,DK,https://runwhere.org/occupations/hr-consultant/
+hydraulic-engineer,水利工程师,Engineers specialising in hydraulic engineering,eng,1,HK,https://runwhere.org/occupations/hydraulic-engineer/
+hydrographer,水文测量师,Hydrographer,science,1,NZ,https://runwhere.org/occupations/hydrographer/
+in-house-counsel,公司法务律师,in-house counsel,social,1,HK,https://runwhere.org/occupations/in-house-counsel/
+inclusive-early-childhood-educator,融合幼儿教育人员,Early Childhood Educators – Inclusive Early Childhood Education,edu,1,AT,https://runwhere.org/occupations/inclusive-early-childhood-educator/
+independent-review-officer-social-worker,独立复核社工,Independent review officer (social worker),social,1,GB,https://runwhere.org/occupations/independent-review-officer-social-worker/
+industrial-designers,工业设计师,Industrial designers,arts-sports,1,CA,https://runwhere.org/occupations/industrial-designers/
+industrial-electricians,工业电工,Industrial electricians,trades,1,CA,https://runwhere.org/occupations/industrial-electricians/
+industrial-mechanic,工业机械维修工,Industrial Mechanic,trades,1,DK,https://runwhere.org/occupations/industrial-mechanic/
+industrial-spray-painter,工业喷漆工,Industrial Spray Painter,trades,1,NZ,https://runwhere.org/occupations/industrial-spray-painter/
+industrial-technician,工业技术员,Industrial Technician,eng,1,DK,https://runwhere.org/occupations/industrial-technician/
+infant-teacher,小学低年级教师,Infant teacher,edu,1,GB,https://runwhere.org/occupations/infant-teacher/
+information-systems-testing-technicians,信息系统测试技术员,Information systems testing technicians,technology,1,CA,https://runwhere.org/occupations/information-systems-testing-technicians/
+insulators,保温隔热工,Insulators,trades,1,CA,https://runwhere.org/occupations/insulators/
+insurance-analyst,保险分析师,Insurance Analyst,business,1,DK,https://runwhere.org/occupations/insurance-analyst/
+insurer,保险业务人员,Insurer,business,1,DK,https://runwhere.org/occupations/insurer/
+integrated-circuit-designer,集成电路设计师,Integrated circuit designer,eng,1,SG,https://runwhere.org/occupations/integrated-circuit-designer/
+integrated-circuit-engineer,集成电路工程师,Integrated circuit engineer,eng,1,SG,https://runwhere.org/occupations/integrated-circuit-engineer/
+intensive-care-nurse,重症监护护士,Intensive care nurse,health,1,GB,https://runwhere.org/occupations/intensive-care-nurse/
+internal-auditor,内部审计师,Internal Auditor,business,1,NZ,https://runwhere.org/occupations/internal-auditor/
+international-marketing-experts,国际营销专家,International marketing experts,business,1,IE,https://runwhere.org/occupations/international-marketing-experts/
+interpreter,口译员,Interpreter,social,1,JP,https://runwhere.org/occupations/interpreter/
+investigator-police-work,警务调查员,"Investigator, Police Work",public-safety,1,DK,https://runwhere.org/occupations/investigator-police-work/
+investment-advisor-ultra-high-high-net-worth-family-office-philanthropy,高净值客户及家族办公室投资顾问,Investment advisor (ultra-high/high net worth / family office / philanthropy),business,1,SG,https://runwhere.org/occupations/investment-advisor-ultra-high-high-net-worth-family-office-philanthropy/
+ironworkers,钢结构工,Ironworkers,trades,1,CA,https://runwhere.org/occupations/ironworkers/
+it-accountant,信息技术会计师,IT Accountant,business,1,DK,https://runwhere.org/occupations/it-accountant/
+it-architect,信息技术架构师,IT Architect,technology,1,DK,https://runwhere.org/occupations/it-architect/
+it-consultant,信息技术顾问,IT Consultant,technology,1,DK,https://runwhere.org/occupations/it-consultant/
+it-operations-technician,IT运维技术员,IT operations technicians,technology,1,SE,https://runwhere.org/occupations/it-operations-technician/
+it-project-leader,IT项目负责人,IT Project Leader,technology,1,DK,https://runwhere.org/occupations/it-project-leader/
+it-security-consultant,信息安全顾问,IT Security Consultant,technology,1,DK,https://runwhere.org/occupations/it-security-consultant/
+it-specialist-managers,信息技术专业经理,IT specialist managers,technology,1,IE,https://runwhere.org/occupations/it-specialist-managers/
+jeweller,珠宝制作师,Jeweller,trades,1,NZ,https://runwhere.org/occupations/jeweller/
+job-consultant,就业顾问,Job Consultant,social,1,DK,https://runwhere.org/occupations/job-consultant/
+joiner,细木工,Joiner,trades,1,NZ,https://runwhere.org/occupations/joiner/
+journalist,记者,Journalist,arts-sports,1,DK,https://runwhere.org/occupations/journalist/
+judge,法官,Judge,social,1,DK,https://runwhere.org/occupations/judge/
+junior-school-teacher,小学高年级教师,Junior school teacher,edu,1,GB,https://runwhere.org/occupations/junior-school-teacher/
+kindergarten-teacher-professional,专业幼儿园教师,Kindergarten teacher (professional),edu,1,GB,https://runwhere.org/occupations/kindergarten-teacher-professional/
+knitting-machine-operator,针织机操作工,Knitting Machine Operator,trades,1,NZ,https://runwhere.org/occupations/knitting-machine-operator/
+laboratory-engineer,实验室工程师,Laboratory engineers,science,1,SE,https://runwhere.org/occupations/laboratory-engineer/
+laboratory-technician,实验室技术员,Laboratory technician,science,1,GB,https://runwhere.org/occupations/laboratory-technician/
+landscape-architectural-assistant,景观建筑助理,landscape architectural assistants,eng,1,HK,https://runwhere.org/occupations/landscape-architectural-assistant/
+landscape-gardener,园林园艺工,Landscape Gardener,agriculture,1,DK,https://runwhere.org/occupations/landscape-gardener/
+learning-support-assistant,学习支持助理,Learning support assistant,edu,1,GB,https://runwhere.org/occupations/learning-support-assistant/
+learning-support-practitioner,学习支持专员,Learning support practitioner,edu,1,GB,https://runwhere.org/occupations/learning-support-practitioner/
+learning-support-teacher,学习支持教师,Learning support teacher,edu,1,GB,https://runwhere.org/occupations/learning-support-teacher/
+leather-goods-maker,皮具制作工,Leather Goods Maker,trades,1,NZ,https://runwhere.org/occupations/leather-goods-maker/
+legal-counsel,法律顾问,Legal Counsel,social,1,DK,https://runwhere.org/occupations/legal-counsel/
+legal-knowledge-engineers,法律知识工程师,Legal knowledge engineers,technology,1,HK,https://runwhere.org/occupations/legal-knowledge-engineers/
+librarian,图书管理员,Librarian,edu,1,DK,https://runwhere.org/occupations/librarian/
+library-director,图书馆馆长,Library Director,edu,1,DK,https://runwhere.org/occupations/library-director/
+library-technician,图书馆技术员,Library Technician,edu,1,NZ,https://runwhere.org/occupations/library-technician/
+licensed-practical-nurse,持牌实务护士,Licensed practical nurses,health,1,CA,https://runwhere.org/occupations/licensed-practical-nurse/
+life-science-technician,生命科学技术员,Life Science Technician,science,1,NZ,https://runwhere.org/occupations/life-science-technician/
+lift-mechanic,电梯维修工,Lift Mechanic,trades,1,NZ,https://runwhere.org/occupations/lift-mechanic/
+light-technician,灯光技术员,Light Technician,arts-sports,1,NZ,https://runwhere.org/occupations/light-technician/
+loader-operator,装载机操作员,Loader Operator,trades,1,NZ,https://runwhere.org/occupations/loader-operator/
+location-designer,动画场景设计师,Location Designer,arts-sports,1,IE,https://runwhere.org/occupations/location-designer/
+logging-machinery-operators,伐木机械操作员,Logging machinery operators,agriculture,1,CA,https://runwhere.org/occupations/logging-machinery-operators/
+lyricist,作词人,lyrics writers,arts-sports,1,HK,https://runwhere.org/occupations/lyricist/
+m-ori-health-assistant-kaiawhina-hauora,毛利健康助理,Māori Health Assistant — Kaiawhina (Hauora),health,1,NZ,https://runwhere.org/occupations/m-ori-health-assistant-kaiawhina-hauora/
+machine-fitters,机械装配钳工,Machine fitters,trades,1,CA,https://runwhere.org/occupations/machine-fitters/
+machine-repairer,机器修理工,machine repairers,trades,1,SE,https://runwhere.org/occupations/machine-repairer/
+magnetic-resonance-imaging-technologist,磁共振成像技师,Magnetic resonance imaging technologist,health,1,SG,https://runwhere.org/occupations/magnetic-resonance-imaging-technologist/
+maintenance-mechanic,机械维护工,Maintenance mechanics,trades,1,SE,https://runwhere.org/occupations/maintenance-mechanic/
+mammographer,乳腺X线摄影技师,Mammographer,health,1,SG,https://runwhere.org/occupations/mammographer/
+marine-refrigeration-mechanic,船舶制冷工,frigoristas navales,trades,1,ES,https://runwhere.org/occupations/marine-refrigeration-mechanic/
+marine-superintendent,船舶海务主管,Marine superintendent (deck),transport,1,SG,https://runwhere.org/occupations/marine-superintendent/
+marketing-professional,市场营销专业人员,Marketing Professional,business,1,DK,https://runwhere.org/occupations/marketing-professional/
+massage-therapists,按摩治疗师,Massage therapists,health,1,CA,https://runwhere.org/occupations/massage-therapists/
+master-mariner,远洋船长,Master Mariner,transport,1,DK,https://runwhere.org/occupations/master-mariner/
+mastering-engineers,母带制作工程师,Mastering engineers,arts-sports,1,HK,https://runwhere.org/occupations/mastering-engineers/
+material-scientists,材料科学家,Material scientists,science,1,IE,https://runwhere.org/occupations/material-scientists/
+maternity-nurse,产科护理护士,Maternity nurse,health,1,SG,https://runwhere.org/occupations/maternity-nurse/
+matron-care-residential-home,护理院护士长,Matron (care/residential home),health,1,GB,https://runwhere.org/occupations/matron-care-residential-home/
+matron-nursing,护理总管,Matron (nursing),health,1,SG,https://runwhere.org/occupations/matron-nursing/
+meat-cutter,肉品切割工,meat cutters,trades,1,SE,https://runwhere.org/occupations/meat-cutter/
+meat-processor-operative,肉类加工操作工,Meat Processor Operative,trades,1,IE,https://runwhere.org/occupations/meat-processor-operative/
+mechanic-passenger-cars-and-vans,乘用车及厢式车维修工,"Mechanic, passenger cars and vans",trades,1,DK,https://runwhere.org/occupations/mechanic-passenger-cars-and-vans/
+mechanic-trucks,卡车维修工,"Mechanic, Trucks",trades,1,DK,https://runwhere.org/occupations/mechanic-trucks/
+mechanical-engineering-draftsperson,机械工程绘图员,Mechanical Engineering Draftsperson,eng,1,NZ,https://runwhere.org/occupations/mechanical-engineering-draftsperson/
+mechanical-engineering-technician,机械工程技术员,Mechanical Engineering Technician,eng,1,NZ,https://runwhere.org/occupations/mechanical-engineering-technician/
+mediator,调解员,Mediators,social,1,HK,https://runwhere.org/occupations/mediator/
+medical-acupuncturist,医疗针灸师,Medical acupuncturist,health,1,GB,https://runwhere.org/occupations/medical-acupuncturist/
+medical-laboratory-technician,医学实验室技术员,Medical Laboratory Technician,health,1,NZ,https://runwhere.org/occupations/medical-laboratory-technician/
+medical-photographer,医学摄影师,Medical photographer,health,1,GB,https://runwhere.org/occupations/medical-photographer/
+medical-radiation-technologists,医学放射技师,Medical radiation technologists,health,1,CA,https://runwhere.org/occupations/medical-radiation-technologists/
+medical-secretary,医疗秘书,Medical Secretary,health,1,DK,https://runwhere.org/occupations/medical-secretary/
+medical-social-worker,医疗社会工作者,"Social worker, Medical",social,1,SG,https://runwhere.org/occupations/medical-social-worker/
+medical-technical-officer,医疗技术员,Medical technical officer,health,1,GB,https://runwhere.org/occupations/medical-technical-officer/
+mental-health-practitioner,精神健康执业人员,Mental health practitioner,health,1,GB,https://runwhere.org/occupations/mental-health-practitioner/
+merchandiser,商品陈列及销售专员,Merchandiser,business,1,DK,https://runwhere.org/occupations/merchandiser/
+merchant-marine-radio-electronics-officer,商船无线电电子官,oficiales radioelectrónicos de la marina mercante,transport,1,ES,https://runwhere.org/occupations/merchant-marine-radio-electronics-officer/
+merchant-ship-chief-engineer,商船轮机长,jefes de máquinas de buque mercante,transport,1,ES,https://runwhere.org/occupations/merchant-ship-chief-engineer/
+metal-and-pvc-joinery-fabricator,金属及PVC构件制作工,"carpinteros de aluminio, metálico y pvc",trades,1,ES,https://runwhere.org/occupations/metal-and-pvc-joinery-fabricator/
+metal-and-pvc-joinery-installer,金属及PVC构件安装工,"montadores de carpintería metálica, aluminio y pvc",trades,1,ES,https://runwhere.org/occupations/metal-and-pvc-joinery-installer/
+metal-casting-trades-worker,金属铸造工,Metal Casting Trades Worker,trades,1,NZ,https://runwhere.org/occupations/metal-casting-trades-worker/
+metal-fabricator,金属制作工,Metal Fabricator,trades,1,NZ,https://runwhere.org/occupations/metal-fabricator/
+metal-polisher,金属抛光工,Metal Polisher,trades,1,NZ,https://runwhere.org/occupations/metal-polisher/
+metal-turner,金属车工,Metal turners,trades,1,AT,https://runwhere.org/occupations/metal-turner/
+metal-worker,金属加工工,Metal Worker,trades,1,DK,https://runwhere.org/occupations/metal-worker/
+metallurgist,冶金学家,Metallurgist,science,1,AU,https://runwhere.org/occupations/metallurgist/
+midwifery-manager,助产服务经理,Midwifery manager,health,1,GB,https://runwhere.org/occupations/midwifery-manager/
+milling-machinist,铣工,Milling machinists,trades,1,AT,https://runwhere.org/occupations/milling-machinist/
+motor-mechanic-general,汽车机械维修工（通用）,Motor Mechanic (General),trades,1,NZ,https://runwhere.org/occupations/motor-mechanic-general/
+motorcycle-mechanic,摩托车机械师,Motorcycle Mechanic,trades,1,NZ,https://runwhere.org/occupations/motorcycle-mechanic/
+neonatal-nurse,新生儿护士,Neonatal nurse,health,1,GB,https://runwhere.org/occupations/neonatal-nurse/
+network-administrator,网络管理员,Network Administrator,technology,1,NZ,https://runwhere.org/occupations/network-administrator/
+non-fishing-vessel-bosun,甲板水手长（非渔船）,contramaestres de cubierta (excepto pesca),transport,1,ES,https://runwhere.org/occupations/non-fishing-vessel-bosun/
+non-teaching-assistant-schools,学校非教学助理,Non-teaching assistant (schools),edu,1,GB,https://runwhere.org/occupations/non-teaching-assistant-schools/
+novel-food-biotechnologist,新型食品生物技术专家,Novel food biotechnologist,science,1,SG,https://runwhere.org/occupations/novel-food-biotechnologist/
+nuclear-medicine-practitioner,核医学技术人员,Nuclear medicine practitioner,health,1,GB,https://runwhere.org/occupations/nuclear-medicine-practitioner/
+nuclear-medicine-technologist,核医学技师,Nuclear Medicine Technologist,health,1,NZ,https://runwhere.org/occupations/nuclear-medicine-technologist/
+nurse-aide,护理助理,Nurse aide,health,1,CA,https://runwhere.org/occupations/nurse-aide/
+nurse-anaesthetist,麻醉护士,Nurse anaesthetist,health,1,SG,https://runwhere.org/occupations/nurse-anaesthetist/
+nurse-clinician,护理临床专员,Nurse clinician,health,1,SG,https://runwhere.org/occupations/nurse-clinician/
+nurse-manager,护理经理,Nurse manager,health,1,SG,https://runwhere.org/occupations/nurse-manager/
+nurse-midwife,护士助产士,Nurse midwife,health,1,SG,https://runwhere.org/occupations/nurse-midwife/
+nursery-school-teacher,幼儿学校教师,Nursery school teacher,edu,1,GB,https://runwhere.org/occupations/nursery-school-teacher/
+nursing-assistant,护理辅助员,Auxiliary nurse,health,1,GB,https://runwhere.org/occupations/nursing-assistant/
+nursing-coordinator,护理协调员,Nursing coordinator,health,1,CA,https://runwhere.org/occupations/nursing-coordinator/
+nursing-supervisor,护理督导,Nursing supervisor,health,1,CA,https://runwhere.org/occupations/nursing-supervisor/
+obstetrics-nurse,产科护士,Obstetrics nurse,health,1,SG,https://runwhere.org/occupations/obstetrics-nurse/
+occupational-health-adviser,职业健康顾问,Occupational health adviser,health,1,GB,https://runwhere.org/occupations/occupational-health-adviser/
+occupational-psychologist,职业心理学家,Occupational psychologist,business,1,GB,https://runwhere.org/occupations/occupational-psychologist/
+occupational-therapist-manager,作业治疗服务经理,Occupational therapist manager,health,1,SG,https://runwhere.org/occupations/occupational-therapist-manager/
+ocularist,义眼技师,Ocularist,health,1,GB,https://runwhere.org/occupations/ocularist/
+offline-aircraft-refueller,飞机加油员,Aircraft Refueller,transport,1,NZ,https://runwhere.org/occupations/offline-aircraft-refueller/
+offline-anthropologist,人类学家,Anthropologists,science,1,GB,https://runwhere.org/occupations/offline-anthropologist/
+offline-bacteriologist,细菌学家,bacteriologists,science,1,GB,https://runwhere.org/occupations/offline-bacteriologist/
+offline-behavioural-scientist,行为科学家,Behavioural scientists,science,1,GB,https://runwhere.org/occupations/offline-behavioural-scientist/
+offline-cardiopulmonary-technologist,心肺技师,cardiopulmonary technologists,health,1,CA,https://runwhere.org/occupations/offline-cardiopulmonary-technologist/
+offline-choreographer,编舞人员,choreographer,arts-sports,1,DK,https://runwhere.org/occupations/offline-choreographer/
+offline-clinical-scientist,临床科学人员,Clinical scientists,health,1,GB,https://runwhere.org/occupations/offline-clinical-scientist/
+offline-dancer,舞者,dancer,arts-sports,1,DK,https://runwhere.org/occupations/offline-dancer/
+offline-dk-model,职业模特,Professional models,arts-sports,1,DK,https://runwhere.org/occupations/offline-dk-model/
+offline-epidemiologist,流行病学家,Epidemiologists,science,1,GB,https://runwhere.org/occupations/offline-epidemiologist/
+offline-furniture-removalist,家具搬运工,Furniture Removalist,transport,1,NZ,https://runwhere.org/occupations/offline-furniture-removalist/
+offline-genealogist,谱系研究人员,Genealogists,science,1,GB,https://runwhere.org/occupations/offline-genealogist/
+offline-gis-analyst,地理信息系统分析师,Geographic information systems (GIS) analysts,technology,1,GB,https://runwhere.org/occupations/offline-gis-analyst/
+offline-horticultural-scientist,园艺科学家,horticultural scientists,science,1,GB,https://runwhere.org/occupations/offline-horticultural-scientist/
+offline-hydrologist,水文学家,hydrologists,science,1,GB,https://runwhere.org/occupations/offline-hydrologist/
+offline-kr-care-worker,照护员（指定培训及设施实习）,요양보호사,health,1,KR,https://runwhere.org/occupations/offline-kr-care-worker/
+offline-lighting-designer,灯光设计师,lighting designer,arts-sports,1,DK,https://runwhere.org/occupations/offline-lighting-designer/
+offline-public-health-analyst,公共卫生分析师,Public health analysts,health,1,GB,https://runwhere.org/occupations/offline-public-health-analyst/
+offline-registered-psychiatric-nurse,注册精神科护士,registered psychiatric nurses,health,1,CA,https://runwhere.org/occupations/offline-registered-psychiatric-nurse/
+offline-respiratory-therapist,呼吸治疗师,Respiratory therapists,health,1,CA,https://runwhere.org/occupations/offline-respiratory-therapist/
+offline-set-designer,布景设计师,set designer,arts-sports,1,DK,https://runwhere.org/occupations/offline-set-designer/
+offline-ships-master,船长,Ship's Master,transport,1,NZ,https://runwhere.org/occupations/offline-ships-master/
+offline-sports-scientist,体育科学家,Sports scientists,science,1,GB,https://runwhere.org/occupations/offline-sports-scientist/
+offline-tanker-driver,罐车司机,Tanker Driver,transport,1,NZ,https://runwhere.org/occupations/offline-tanker-driver/
+offline-tow-truck-driver,拖车司机,Tow Truck Driver,transport,1,NZ,https://runwhere.org/occupations/offline-tow-truck-driver/
+oil-burner-technician,燃油燃烧器技术员,Oil Burner Technician,trades,1,DK,https://runwhere.org/occupations/oil-burner-technician/
+operating-theatre-practitioner,手术室技术人员,Operating theatre practitioner,health,1,GB,https://runwhere.org/occupations/operating-theatre-practitioner/
+operational-forecaster,业务天气预报员,Operational Forecaster,science,1,IE,https://runwhere.org/occupations/operational-forecaster/
+operations-manager,运营经理,Operations Manager,business,1,DK,https://runwhere.org/occupations/operations-manager/
+operations-members-of-the-canadian-armed-forces,加拿大武装部队作战岗位军人,Operations Members of the Canadian Armed Forces,public-safety,1,CA,https://runwhere.org/occupations/operations-members-of-the-canadian-armed-forces/
+operations-planner,运营计划员,Operations Planner,business,1,DK,https://runwhere.org/occupations/operations-planner/
+oral-maxillofacial-surgeon,口腔颌面外科医师,Dental Specialist,health,1,NZ,https://runwhere.org/occupations/oral-maxillofacial-surgeon/
+oral-pathologist,口腔病理专科医师,Dental Specialist,health,1,NZ,https://runwhere.org/occupations/oral-pathologist/
+orderly,医院护工,Orderly,health,1,CA,https://runwhere.org/occupations/orderly/
+organisational-psychologist,组织心理学家,Organisational Psychologist,business,1,NZ,https://runwhere.org/occupations/organisational-psychologist/
+orthopaedic-nurse,骨科护士,Orthopaedic nurse,health,1,SG,https://runwhere.org/occupations/orthopaedic-nurse/
+orthopaedic-technician,骨科技师,Orthopaedic technician,health,1,GB,https://runwhere.org/occupations/orthopaedic-technician/
+orthotist,矫形器制作师,Orthotists,health,1,IE,https://runwhere.org/occupations/orthotist/
+orthotist-prosthetist,矫形器或假肢专业人员,Orthotist or Prosthetist,health,1,NZ,https://runwhere.org/occupations/orthotist-prosthetist/
+outpatient-nursing-assistant,门诊护理辅助员,Assistant nurses in outpatient reception services,health,1,SE,https://runwhere.org/occupations/outpatient-nursing-assistant/
+paediatric-dentist,儿童牙科专科医师,Dental Specialist,health,1,NZ,https://runwhere.org/occupations/paediatric-dentist/
+paediatric-occupational-therapist,儿科作业治疗师,Paediatric occupational therapist,health,1,GB,https://runwhere.org/occupations/paediatric-occupational-therapist/
+painting-trades-worker,油漆技工,Painting Trades Worker,trades,1,NZ,https://runwhere.org/occupations/painting-trades-worker/
+palliative-care-social-worker,安宁疗护社会工作者,Palliative care social worker,social,1,SG,https://runwhere.org/occupations/palliative-care-social-worker/
+panel-beater,车身钣金工,Panel Beater,trades,1,NZ,https://runwhere.org/occupations/panel-beater/
+paper-and-pulp-mill-operator,纸浆造纸厂操作工,Paper and Pulp Mill Operator,trades,1,NZ,https://runwhere.org/occupations/paper-and-pulp-mill-operator/
+paper-products-machine-operator,纸制品机器操作工,Paper Products Machine Operator,trades,1,NZ,https://runwhere.org/occupations/paper-products-machine-operator/
+paramedic-ecp,紧急医疗执业急救员,Paramedic-ECP,health,1,GB,https://runwhere.org/occupations/paramedic-ecp/
+parish-helper,教区助理,Parish helper,social,1,DK,https://runwhere.org/occupations/parish-helper/
+passenger-ship-service-assistant,客船服务辅助人员,auxiliares de buques de pasaje,transport,1,ES,https://runwhere.org/occupations/passenger-ship-service-assistant/
+patient-service-associate,患者服务助理,Patient service associate,health,1,CA,https://runwhere.org/occupations/patient-service-associate/
+paver,铺路工,Pavers,trades,1,AT,https://runwhere.org/occupations/paver/
+paving-plant-operator,铺路机械操作员,Paving Plant Operator,trades,1,NZ,https://runwhere.org/occupations/paving-plant-operator/
+payroll-accountant,薪酬核算会计,Payroll accountants,business,1,AT,https://runwhere.org/occupations/payroll-accountant/
+penetration-testing-specialist,渗透测试专家,Ethical hacker,technology,1,SG,https://runwhere.org/occupations/penetration-testing-specialist/
+perioperative-nurse,围手术期护士,Perioperative nurse,health,1,SG,https://runwhere.org/occupations/perioperative-nurse/
+pharmacy-assistant,药房助理,Pharmacy assistant,health,1,CA,https://runwhere.org/occupations/pharmacy-assistant/
+pharmacy-manager,药房经理,Pharmacy manager,health,1,GB,https://runwhere.org/occupations/pharmacy-manager/
+pharmacy-technical-assistant,药房技术助理,Pharmacy technical assistant,health,1,CA,https://runwhere.org/occupations/pharmacy-technical-assistant/
+physician-assistant,医师助理,Physician assistant,health,1,CA,https://runwhere.org/occupations/physician-assistant/
+physiologist,生理学家,Physiologist,science,1,GB,https://runwhere.org/occupations/physiologist/
+physiotherapist-manager,物理治疗服务经理,Physiotherapist manager,health,1,SG,https://runwhere.org/occupations/physiotherapist-manager/
+pilot-maritime,船舶引航员,Pilot (maritime),transport,1,DK,https://runwhere.org/occupations/pilot-maritime/
+planner-at-a-municipality,市政规划人员,Planner at a Municipality,eng,1,DK,https://runwhere.org/occupations/planner-at-a-municipality/
+platform-engineer,平台工程师,Platform engineer,technology,1,SG,https://runwhere.org/occupations/platform-engineer/
+platform-engineering-manager,平台工程经理,Platform engineering manager,technology,1,SG,https://runwhere.org/occupations/platform-engineering-manager/
+plumbing-inspector,管道工程检查员,Plumbing Inspector,eng,1,NZ,https://runwhere.org/occupations/plumbing-inspector/
+police-officer,警察,Police officer,public-safety,1,DK,https://runwhere.org/occupations/police-officer/
+port-assistant,港口助理,Port Assistant,transport,1,DK,https://runwhere.org/occupations/port-assistant/
+power-system-electricians,电力系统电工,Power system electricians,trades,1,CA,https://runwhere.org/occupations/power-system-electricians/
+practice-nurse,全科诊所护士,Practice nurse,health,1,GB,https://runwhere.org/occupations/practice-nurse/
+practitioner-nursing,护理执业人员,Practitioner (nursing),health,1,GB,https://runwhere.org/occupations/practitioner-nursing/
+pre-school-teacher,学前教育教师,Pre-school teacher,edu,1,GB,https://runwhere.org/occupations/pre-school-teacher/
+precision-instrument-maker-and-repairer,精密仪器制造维修工,Precision Instrument Maker and Repairer,trades,1,NZ,https://runwhere.org/occupations/precision-instrument-maker-and-repairer/
+pressure-welder,压力焊工,Pressure Welder,trades,1,NZ,https://runwhere.org/occupations/pressure-welder/
+principal-further-education,继续教育学院校长,Principal (further education),edu,1,GB,https://runwhere.org/occupations/principal-further-education/
+printing-machinist,印刷机操作工,Printing Machinist,trades,1,NZ,https://runwhere.org/occupations/printing-machinist/
+printing-press-operators,印刷机操作员,Printing press operators,trades,1,CA,https://runwhere.org/occupations/printing-press-operators/
+prison-officer,狱警,Prison Officer,public-safety,1,GB,https://runwhere.org/occupations/prison-officer/
+prison-officer-general,监狱警务人员,Prison officer,public-safety,1,DK,https://runwhere.org/occupations/prison-officer-general/
+process-engineer,工艺工程师,Process engineer,eng,1,SG,https://runwhere.org/occupations/process-engineer/
+process-engineer-electronic,电子制造工艺工程师,Process engineer (electronic),eng,1,SG,https://runwhere.org/occupations/process-engineer-electronic/
+production-engineer,生产工程师,Production Engineer,eng,1,DK,https://runwhere.org/occupations/production-engineer/
+production-manager-mining,矿业生产经理,Production Manager (Mining),business,1,AU,https://runwhere.org/occupations/production-manager-mining/
+project-engineer,项目工程师,Project Engineer,eng,1,IE,https://runwhere.org/occupations/project-engineer/
+project-leader,项目负责人,Project Leader,business,1,DK,https://runwhere.org/occupations/project-leader/
+project-technician,项目技术员,Project Engineers,eng,1,AT,https://runwhere.org/occupations/project-technician/
+prop-designer,动画道具设计师,Prop Designer,arts-sports,1,IE,https://runwhere.org/occupations/prop-designer/
+prosthetist,假肢制作师,Prosthetists,health,1,IE,https://runwhere.org/occupations/prosthetist/
+prosthodontist,口腔修复专科医师,Dental Specialist,health,1,NZ,https://runwhere.org/occupations/prosthodontist/
+psycho-analyst,精神分析师,Psycho-analyst,health,1,GB,https://runwhere.org/occupations/psycho-analyst/
+psychological-counsellor,心理咨询师,Psychological counsellor,health,1,GB,https://runwhere.org/occupations/psychological-counsellor/
+psychometrist,心理测量师,Psychometrist,health,1,GB,https://runwhere.org/occupations/psychometrist/
+public-health-nurse,公共卫生护士,Public health nurse,health,1,SG,https://runwhere.org/occupations/public-health-nurse/
+publishing-manager,出版经理,Publishing manager,arts-sports,1,HK,https://runwhere.org/occupations/publishing-manager/
+quality-consultant-it,信息技术质量顾问,"Quality Consultant, IT",technology,1,DK,https://runwhere.org/occupations/quality-consultant-it/
+quality-engineer,质量工程师,Quality Engineer,eng,1,DK,https://runwhere.org/occupations/quality-engineer/
+racing-groom,赛马马夫,Racing groom,agriculture,1,GB,https://runwhere.org/occupations/racing-groom/
+radiocommunications-technician,无线电通信技术员,Radiocommunications Technician,eng,1,NZ,https://runwhere.org/occupations/radiocommunications-technician/
+radiography-assistant-practitioner,放射影像助理技师,Radiography assistant practitioner,health,1,GB,https://runwhere.org/occupations/radiography-assistant-practitioner/
+radiologist,放射科医师,Radiologist,health,1,GB,https://runwhere.org/occupations/radiologist/
+railway-carmen-women,铁路车辆维修工,Railway carmen/women,trades,1,CA,https://runwhere.org/occupations/railway-carmen-women/
+railway-engineer,铁路工程师,Engineers specialising in railway engineering,eng,1,HK,https://runwhere.org/occupations/railway-engineer/
+railway-shunting-operator,铁路调车操作员,Shunting Operators,transport,1,AT,https://runwhere.org/occupations/railway-shunting-operator/
+real-estate-agent,房地产经纪人,Real Estate Agent,business,1,DK,https://runwhere.org/occupations/real-estate-agent/
+recording-engineers,录音师,Recording engineers,arts-sports,1,HK,https://runwhere.org/occupations/recording-engineers/
+rector-university,大学校长,Rector (university),edu,1,GB,https://runwhere.org/occupations/rector-university/
+rehabilitation-counsellor,康复咨询师,Rehabilitation Counsellor,health,1,NZ,https://runwhere.org/occupations/rehabilitation-counsellor/
+relationship-manager-ultra-high-high-net-worth-family-office-philanthropy,高净值客户及家族办公室客户经理,Relationship manager (ultra-high/high net worth / family office / philanthropy),business,1,SG,https://runwhere.org/occupations/relationship-manager-ultra-high-high-net-worth-family-office-philanthropy/
+residential-care-officer,住宿照护服务专员,Residential Care Officer,health,1,NZ,https://runwhere.org/occupations/residential-care-officer/
+resource-manager,资源管理经理,Resource Manager,business,1,DK,https://runwhere.org/occupations/resource-manager/
+respiratory-physiologist,呼吸生理检查师,Respiratory physiologist,health,1,IE,https://runwhere.org/occupations/respiratory-physiologist/
+restaurant-manager,餐厅经理,Restaurant Manager,business,1,DK,https://runwhere.org/occupations/restaurant-manager/
+retrofitter,建筑节能改造工,Retrofitter,trades,1,GB,https://runwhere.org/occupations/retrofitter/
+riggers-within-the-games-industry,游戏角色绑定师,Riggers (within the Games Industry),arts-sports,1,IE,https://runwhere.org/occupations/riggers-within-the-games-industry/
+rolling-stock-inspector,铁路车辆检查员,Rolling Stock Inspectors,transport,1,AT,https://runwhere.org/occupations/rolling-stock-inspector/
+roof-tiler,屋顶瓦工,Roof Tiler,trades,1,NZ,https://runwhere.org/occupations/roof-tiler/
+sail-maker,船帆制作工,Sail Maker,trades,1,NZ,https://runwhere.org/occupations/sail-maker/
+sales-engineering-technician,销售技术员,Sales Engineers,eng,1,AT,https://runwhere.org/occupations/sales-engineering-technician/
+saw-doctor,锯具维护工,Saw Doctor,trades,1,NZ,https://runwhere.org/occupations/saw-doctor/
+school-assistant,学校助理,School assistant,edu,1,GB,https://runwhere.org/occupations/school-assistant/
+school-child-care-worker,学校儿童照护员,School Child Care Worker,edu,1,DK,https://runwhere.org/occupations/school-child-care-worker/
+school-laboratory-technician,学校实验室技术员,School Laboratory Technician,science,1,NZ,https://runwhere.org/occupations/school-laboratory-technician/
+screen-printer,丝网印刷工,Screen Printer,trades,1,NZ,https://runwhere.org/occupations/screen-printer/
+screenwriter,电影编剧,screenplay writers,arts-sports,1,HK,https://runwhere.org/occupations/screenwriter/
+security-penetration-testing-manager,渗透测试经理,Security penetration testing manager,technology,1,SG,https://runwhere.org/occupations/security-penetration-testing-manager/
+semiconductor-engineer,半导体工程师,Semi-conductor engineer,eng,1,SG,https://runwhere.org/occupations/semiconductor-engineer/
+senior-care-worker,高级照护员,Senior care worker,health,1,GB,https://runwhere.org/occupations/senior-care-worker/
+senior-practitioner-local-government-social-services,地方政府社会服务高级社工,Senior practitioner (local government: social services),social,1,GB,https://runwhere.org/occupations/senior-practitioner-local-government-social-services/
+service-electrician,电气维修工,Service Electrician,trades,1,DK,https://runwhere.org/occupations/service-electrician/
+service-technician,服务技术员,Service Technicians,eng,1,AT,https://runwhere.org/occupations/service-technician/
+service-technician-electro-technician,电气设备服务技术员,"Service Technician, Electro Technician",eng,1,DK,https://runwhere.org/occupations/service-technician-electro-technician/
+setting-out-engineer,施工放样工程师,Setting Out Engineer,eng,1,IE,https://runwhere.org/occupations/setting-out-engineer/
+sewing-machinist,缝纫机操作工,Sewing Machinist,trades,1,NZ,https://runwhere.org/occupations/sewing-machinist/
+ship-broker,船舶经纪人,Ship-broker,transport,1,DK,https://runwhere.org/occupations/ship-broker/
+ship-builder,造船工,Ship Builder,trades,1,DK,https://runwhere.org/occupations/ship-builder/
+ship-cook,船舶厨师,cocineros de barco,transport,1,ES,https://runwhere.org/occupations/ship-cook/
+ship-deck-assistant,船舶甲板勤务员,mozos de cubierta,transport,1,ES,https://runwhere.org/occupations/ship-deck-assistant/
+ship-engine-room-oiler,船舶轮机润滑工,engrasadores de máquinas de barcos,transport,1,ES,https://runwhere.org/occupations/ship-engine-room-oiler/
+ship-engineer,船舶工程师,Ship engineer,eng,1,DK,https://runwhere.org/occupations/ship-engineer/
+ship-purser,船舶事务员,sobrecargos de buques,transport,1,ES,https://runwhere.org/occupations/ship-purser/
+ship-s-fitter,船舶装配钳工,Ship's Fitter,trades,1,DK,https://runwhere.org/occupations/ship-s-fitter/
+ship-steward,船舶管事,mayordomos de buque,transport,1,ES,https://runwhere.org/occupations/ship-steward/
+ship-surveyors,验船师,Ship surveyors,eng,1,HK,https://runwhere.org/occupations/ship-surveyors/
+ship-waiter,船舶餐饮服务员,camareros de barco,transport,1,ES,https://runwhere.org/occupations/ship-waiter/
+shipwright,船体建造工,Shipwright,trades,1,NZ,https://runwhere.org/occupations/shipwright/
+signwriter,招牌制作工,Signwriter,trades,1,NZ,https://runwhere.org/occupations/signwriter/
+singer,歌手,Singer,arts-sports,1,DK,https://runwhere.org/occupations/singer/
+sister-nursing,护士长,Sister (nursing),health,1,SG,https://runwhere.org/occupations/sister-nursing/
+site-engineers,施工现场工程师,Site Engineers,eng,1,IE,https://runwhere.org/occupations/site-engineers/
+site-manager,施工现场经理,Site Manager,eng,1,IE,https://runwhere.org/occupations/site-manager/
+sixth-form-teacher,英国高中预科教师,Sixth form teacher,edu,1,GB,https://runwhere.org/occupations/sixth-form-teacher/
+slaughterer,屠宰工,Slaughterer,trades,1,NZ,https://runwhere.org/occupations/slaughterer/
+small-engine-mechanic,小型发动机维修工,Small Engine Mechanic,trades,1,NZ,https://runwhere.org/occupations/small-engine-mechanic/
+small-offset-printer,小型胶印机操作工,Small Offset Printer,trades,1,NZ,https://runwhere.org/occupations/small-offset-printer/
+social-education-worker,社会教育工作者,Social Education Worker,edu,1,DK,https://runwhere.org/occupations/social-education-worker/
+social-services-manager,社会服务经理,Social services manager,social,1,DK,https://runwhere.org/occupations/social-services-manager/
+software-development-manager,软件开发经理,Application development manager,technology,1,SG,https://runwhere.org/occupations/software-development-manager/
+solid-plasterer,实心灰泥工,Solid Plasterer,trades,1,NZ,https://runwhere.org/occupations/solid-plasterer/
+song-composer,歌曲作曲家,original song composers,arts-sports,1,HK,https://runwhere.org/occupations/song-composer/
+sound-designer,声音设计师,sound designers,arts-sports,1,HK,https://runwhere.org/occupations/sound-designer/
+sound-technician,音响技术员,Sound Technician,arts-sports,1,NZ,https://runwhere.org/occupations/sound-technician/
+special-education-teacher-dyslexia,阅读障碍特殊教育教师,"Special Education Teacher, Dyslexia",edu,1,DK,https://runwhere.org/occupations/special-education-teacher-dyslexia/
+special-educational-needs-coordinator,特殊教育需要协调员,Special educational needs coordinator,edu,1,GB,https://runwhere.org/occupations/special-educational-needs-coordinator/
+special-needs-assistant,特殊教育需要助理,Special needs assistant,edu,1,GB,https://runwhere.org/occupations/special-needs-assistant/
+specialized-members-of-the-canadian-armed-forces,加拿大武装部队专业岗位军人,Specialized members of the Canadian Armed Forces,public-safety,1,CA,https://runwhere.org/occupations/specialized-members-of-the-canadian-armed-forces/
+sports-massage-therapist,运动按摩治疗师,Sports massage therapist,health,1,GB,https://runwhere.org/occupations/sports-massage-therapist/
+sports-physiotherapist,运动物理治疗师,Sports physiotherapist,health,1,SG,https://runwhere.org/occupations/sports-physiotherapist/
+sports-therapist,运动治疗师,Sports therapist,health,1,GB,https://runwhere.org/occupations/sports-therapist/
+staff-consultant,员工事务顾问,Staff Consultant,business,1,DK,https://runwhere.org/occupations/staff-consultant/
+stallion-handler,种公马照护员,Stallion handler,agriculture,1,GB,https://runwhere.org/occupations/stallion-handler/
+statistician,统计学家,statisticians,science,1,IE,https://runwhere.org/occupations/statistician/
+sterilisation-technician,灭菌技术员,Sterilisation Technician,health,1,NZ,https://runwhere.org/occupations/sterilisation-technician/
+stonemason,石工,Stonemason,trades,1,NZ,https://runwhere.org/occupations/stonemason/
+structural-steel-erector,钢结构安装工,Structural steel erectors,trades,1,SE,https://runwhere.org/occupations/structural-steel-erector/
+stud-groom,育马场马夫,Stud groom,agriculture,1,GB,https://runwhere.org/occupations/stud-groom/
+stud-hand,育马场助理,Stud hand,agriculture,1,GB,https://runwhere.org/occupations/stud-hand/
+stud-handler,育马场马匹照护员,Stud handler,agriculture,1,GB,https://runwhere.org/occupations/stud-handler/
+subject-teacher-at-a-vocational-upper-secondary-education,职业高中学科教师,Subject Teacher at a Vocational Upper Secondary Education,edu,1,DK,https://runwhere.org/occupations/subject-teacher-at-a-vocational-upper-secondary-education/
+substance-misuse-worker,药物滥用干预工作者,Substance Misuse Worker,social,1,DK,https://runwhere.org/occupations/substance-misuse-worker/
+support-assistant-educational-establishments,教育机构支持助理,Support assistant (educational establishments),edu,1,GB,https://runwhere.org/occupations/support-assistant-educational-establishments/
+surgeon,外科医师,Surgeon,health,1,GB,https://runwhere.org/occupations/surgeon/
+system-security-tester,系统安全测试员,System security tester,technology,1,SG,https://runwhere.org/occupations/system-security-tester/
+tax-consultant,税务顾问,Tax consultant,business,1,IE,https://runwhere.org/occupations/tax-consultant/
+tax-specialist,税务专家,taxation experts,business,1,IE,https://runwhere.org/occupations/tax-specialist/
+teacher-further-education,继续教育教师,Teacher (further education),edu,1,GB,https://runwhere.org/occupations/teacher-further-education/
+teaching-assistant,教学助理,Classroom assistant,edu,1,GB,https://runwhere.org/occupations/teaching-assistant/
+teaching-assistant-qualified,合资格教学助理,Teaching assistant (qualified),edu,1,GB,https://runwhere.org/occupations/teaching-assistant-qualified/
+team-leader-local-government-social-services,地方政府社会服务组长,Team leader (local government: social services),social,1,GB,https://runwhere.org/occupations/team-leader-local-government-social-services/
+team-leader-nursing,护理组长,Team leader (nursing),health,1,GB,https://runwhere.org/occupations/team-leader-nursing/
+technology-management-and-marine-engineer,技术管理与轮机工程师,Technology Management and Marine Engineer,eng,1,DK,https://runwhere.org/occupations/technology-management-and-marine-engineer/
+telecommunications-cable-jointer,电信电缆接续工,Telecommunications Cable Jointer,trades,1,NZ,https://runwhere.org/occupations/telecommunications-cable-jointer/
+telecommunications-field-engineer,电信现场工程师,Telecommunications Field Engineer,eng,1,NZ,https://runwhere.org/occupations/telecommunications-field-engineer/
+telecommunications-lines-worker-telecommunications-line-mechanic,电信线路工,Telecommunications Linesworker / Telecommunications Line Mechanic,trades,1,NZ,https://runwhere.org/occupations/telecommunications-lines-worker-telecommunications-line-mechanic/
+telecommunications-technician,通信技师,Telecommunications Technician,eng,1,NZ,https://runwhere.org/occupations/telecommunications-technician/
+textile-clothing-and-footwear-mechanic,纺织服装及制鞋机械维修工,"Textile, Clothing and Footwear Mechanic",trades,1,NZ,https://runwhere.org/occupations/textile-clothing-and-footwear-mechanic/
+theatre-manager-hospital-service,医院手术室经理,Theatre manager (hospital service),health,1,GB,https://runwhere.org/occupations/theatre-manager-hospital-service/
+therapy-aide,治疗助理,Therapy Aide,health,1,NZ,https://runwhere.org/occupations/therapy-aide/
+tilesetters,瓷砖铺贴工,Tilesetters,trades,1,CA,https://runwhere.org/occupations/tilesetters/
+timber-construction-technician,木结构建筑技术员,Timber Construction Technician,eng,1,AT,https://runwhere.org/occupations/timber-construction-technician/
+track-layer,轨道铺设工,Track layers,trades,1,AT,https://runwhere.org/occupations/track-layer/
+traffic-transportation-engineer,交通运输工程师,Engineers specialising in traffic and transportation engineering,eng,1,HK,https://runwhere.org/occupations/traffic-transportation-engineer/
+train-dispatcher,列车调度员,Train Dispatchers,transport,1,AT,https://runwhere.org/occupations/train-dispatcher/
+train-driver,列车司机,Triebfahrzeugführer/in,transport,1,AT,https://runwhere.org/occupations/train-driver/
+translator,笔译员,Translator,social,1,JP,https://runwhere.org/occupations/translator/
+transport-planner,交通规划师,Transport Planner,eng,1,DK,https://runwhere.org/occupations/transport-planner/
+tutor-further-education,继续教育辅导教师,Tutor (further education),edu,1,GB,https://runwhere.org/occupations/tutor-further-education/
+upper-secondary-school-teacher-adult-education-centre,成人教育中心高中教师,"Upper Secondary School Teacher, Adult education Centre",edu,1,DK,https://runwhere.org/occupations/upper-secondary-school-teacher-adult-education-centre/
+upper-secondary-school-teacher-preparatory-education-for-adults,成人预备教育高中教师,"Upper Secondary School Teacher, Preparatory education for adults",edu,1,DK,https://runwhere.org/occupations/upper-secondary-school-teacher-preparatory-education-for-adults/
+upper-secondary-school-teacher-preparatory-education-for-youth,青少年预备教育教师,"Upper Secondary School Teacher, Preparatory education for youth",edu,1,DK,https://runwhere.org/occupations/upper-secondary-school-teacher-preparatory-education-for-youth/
+utility-operator,公用设施操作员,Utility Operator,trades,1,DK,https://runwhere.org/occupations/utility-operator/
+valuer,估价师,Valuer,business,1,DK,https://runwhere.org/occupations/valuer/
+vascular-physiologists,血管生理检查师,Vascular physiologists,health,1,IE,https://runwhere.org/occupations/vascular-physiologists/
+vehicle-body-builder,车身制造工,Vehicle Body Builder,trades,1,NZ,https://runwhere.org/occupations/vehicle-body-builder/
+vehicle-body-technician,车身技术员,Vehicle Body Technician,trades,1,DK,https://runwhere.org/occupations/vehicle-body-technician/
+vehicle-painter,车辆喷漆工,Vehicle Painter,trades,1,NZ,https://runwhere.org/occupations/vehicle-painter/
+veterinary-nurse,兽医护士,Veterinary Nurse,health,1,NZ,https://runwhere.org/occupations/veterinary-nurse/
+veterinary-technician,兽医技师,Veterinary technician,health,1,CA,https://runwhere.org/occupations/veterinary-technician/
+vice-principal,副校长,Vice Principal,edu,1,DK,https://runwhere.org/occupations/vice-principal/
+visual-effects-supervisor,视觉特效总监,visual effect supervisors,arts-sports,1,HK,https://runwhere.org/occupations/visual-effects-supervisor/
+visual-merchandiser,视觉陈列师,Visual Merchandiser,arts-sports,1,DK,https://runwhere.org/occupations/visual-merchandiser/
+vocational-education-teacher,职业教育教师,Vocational Education Teacher (AUS) / Polytechnic Teacher (NZ),edu,1,AU,https://runwhere.org/occupations/vocational-education-teacher/
+vocational-upper-secondary-school-teacher,职业高中教师,Vocational Upper Secondary School Teacher,edu,1,DK,https://runwhere.org/occupations/vocational-upper-secondary-school-teacher/
+vulnerability-analyst,漏洞分析师,Vulnerability analyst,technology,1,SG,https://runwhere.org/occupations/vulnerability-analyst/
+wall-and-floor-tiler,墙地面瓷砖工,Wall and Floor Tiler,trades,1,NZ,https://runwhere.org/occupations/wall-and-floor-tiler/
+ward-manager,病区经理,Ward manager,health,1,GB,https://runwhere.org/occupations/ward-manager/
+watch-and-clock-maker-and-repairer,钟表制造维修工,Watch and Clock Maker and Repairer,trades,1,NZ,https://runwhere.org/occupations/watch-and-clock-maker-and-repairer/
+water-well-drillers,水井钻探工,Water well drillers,trades,1,CA,https://runwhere.org/occupations/water-well-drillers/
+wealth-planner-ultra-high-high-net-worth-family-office-philanthropy,高净值客户及家族办公室财富规划师,Wealth planner (ultra-high/high net worth / family office / philanthropy),business,1,SG,https://runwhere.org/occupations/wealth-planner-ultra-high-high-net-worth-family-office-philanthropy/
+welfare-worker,福利服务工作者,Welfare worker,social,1,DK,https://runwhere.org/occupations/welfare-worker/
+wood-machinist,木材机械加工工,Wood Machinist,trades,1,NZ,https://runwhere.org/occupations/wood-machinist/
+work-environment-consultant,工作环境顾问,Work Environment Consultant,eng,1,DK,https://runwhere.org/occupations/work-environment-consultant/
+work-rider,赛马训练骑师,Work rider,arts-sports,1,GB,https://runwhere.org/occupations/work-rider/
+zoologist,动物学家,Zoologist,science,1,GB,https://runwhere.org/occupations/zoologist/

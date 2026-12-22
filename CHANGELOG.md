@@ -1,0 +1,228 @@
+# Global Immigration Policy Changelog
+
+Chronological log of **105** official policy changes (`28`) and reviewed policy news updates (`77`) tracked by [RunWhere](https://runwhere.org/).
+
+- Machine-readable feed: [`data/policy-changes.json`](data/policy-changes.json) · [`data/policy-changes.csv`](data/policy-changes.csv)
+- RSS feed: [https://runwhere.org/news/rss.xml](https://runwhere.org/news/rss.xml)
+
+## 2026-12
+
+- **`2026-12-13`** · **新加坡 (SG)** · `已公告` · 生效 `2028-01-01` — [新加坡2028年起增加带薪育儿假，合资格家长每年可休8至12天](https://runwhere.org/news/sg-childcare-leave-2028/) · [官方原文](https://www.mom.gov.sg/employment-practices/leave/childcare-leave/eligibility-and-entitlement)
+  - 2028年1月1日起，在新加坡工作的合资格家长，按12岁及以下的新加坡公民子女人数，每人每年可休8天、10天或12天带薪育儿假。雇主可在2027年提前采用新标准，公共服务部门将从2027年7月1日起实施。
+- **`2026-12-13`** · **美国 (US)** · `已公告` · 生效 `2027-02-12` — [美国将于2027年2月12日终止黎巴嫩 TPS，符合条件的工卡延至同日](https://runwhere.org/news/us-lebanon-tps-termination-2027/) · [官方原文](https://www.dhs.gov/news/2026/12/10/dhs-terminates-temporary-protected-status-lebanon)
+  - 美国国土安全部宣布终止黎巴嫩临时保护身份（TPS）。现有受益人的保护和工作授权将持续至2027年2月12日当地时间晚上11:59。黎巴嫩 TPS 工卡类别为 A-12 或 C-19，且卡面到期日为2026年5月27日或11月27日的，自动延至同日。
+- **`2026-12-13`** · **美国 (US)** · `已公告` · 生效 `2027-01-08` — [美国免签旅客搬家申报规则1月8日调整，证件补领指引已生效](https://runwhere.org/news/us-document-replacement-address-reporting-2026/) · [官方原文](https://www.uscis.gov/policy-manual/updates)
+  - 2027年1月8日起，在美停留满30天的免签计划旅客搬家后须在10天内申报，停留不足30天可免报。美国移民局（USCIS）也更新了绿卡、工卡和旅行文件的补领指引，明确未送达或资料印错时何时须重递表、何时免缴费，适用于2026年12月9日仍在审理及当天起递交的请求。
+- **`2026-12-13`** · **新加坡 (SG)** · `已公告` · 生效 `2027-01-01` — [新加坡更新就业准证学历评分名单，2027年起适用](https://runwhere.org/news/sg-employment-pass-compass-c2-2027/) · [官方原文](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility)
+  - 新加坡人力部公布的新版学历评分名单，将用于2027年1月1日起递交的就业准证（EP）新申请和续签。20分名单按院校和院系认定学士及以上学位，10分名单将覆盖新加坡五所理工学院颁发的所有文凭。
+- **`2026-12-13`** · **马来西亚 (MY)** · `已公告` · 生效 `2027-01-01` — [马来西亚将停止受理四类线上准证申请被拒后的退款请求](https://runwhere.org/news/my-rejected-application-refund-2027/) · [官方原文](https://esd.imi.gov.my/portal/latest-news/announcement/)
+  - 马来西亚移民局外籍人员服务处（ESD）宣布，自2027年1月1日起，经 ESD Online 提交的 EP、DP、LTSVP 和 PVP 四类准证申请被拒后，不再受理退款请求。新规按退款请求的提交日期执行，生效日前提交的退款请求仍按现行程序处理。
+- **`2026-12-13`** · **马来西亚 (MY)** · `已公告` · 生效 `2027-01-01` — [马来西亚 EP II、III 类雇主 2027 年起须每年申报接替计划](https://runwhere.org/news/my-employment-pass-succession-plan-2027/) · [官方原文](https://esd.imi.gov.my/portal/latest-news/announcement/announcement-278/)
+  - 2027 年 1 月 1 日起，在马来西亚外籍人员服务处注册、雇用第 II 类或第 III 类就业准证持有人的公司，须通过 Xpats Gateway 按年申报外籍岗位接替计划。2027 年全年可申报，2028 年起须在每年第四季度提交。
+- **`2026-12-13`** · **丹麦 (DK)** · `已公告` · 生效 `2027-01-01` — [丹麦移民局奥登塞服务点停止新预约，2027年1月1日关闭](https://runwhere.org/news/dk-odense-immigration-service-closure-2027/) · [官方原文](https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/12/The-Danish-Immigration-Service%E2%80%99s-Citizen-Service-in-Odense-is-closing)
+  - 丹麦移民局奥登塞服务点自2026年12月8日起停止接受新预约。需要到移民局录指纹、拍照或办再入境许可的人，可预约奥尔堡、奥胡斯或奈斯特韦兹。奥登塞按原时间接待已预约人士至12月18日，2027年1月1日关闭。
+- **`2026-12-13`** · **美国 (US)** · `已开放申请` · 生效 `2026-12-10` — [美国2027财年追加最多64,716个 H-2B 名额，首批开放递件](https://runwhere.org/news/us-h2b-supplemental-visas-fy-2027/) · [官方原文](https://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25257.htm)
+  - 美国在每财年66,000个常规名额之外，为2027财年分三批追加最多64,716个 H-2B 临时非农业工作签证名额。三批均限指定的79个国家或地区，名单包括台湾，中国大陆未列入。前两批限在2024、2025或2026财年曾获 H-2B 签证或身份的工人。第三批也接受首次申请者。
+- **`2026-12-13`** · **美国 (US)** · `已生效` · 生效 `2026-12-09` — [美国旅行文件未送达通常须重新递表补发，因 USCIS 出错更正信息不收新申请费](https://runwhere.org/us/policies/us-travel-documents/) · [官方原文](https://www.uscis.gov/policy-manual/volume-11-part-a-chapter-3)
+  - 合法永久居民临时离美未满1年且没有有效绿卡，或临时离美未满2年且尚未到期的再入境许可遗失、被盗或损毁，可提交 I-131A 并缴纳适用费用，申请供承运人查验的返美文件。
+- **`2026-12-13`** · **美国 (US)** · `已生效` · 生效 `2026-12-09` — [绿卡未送达或资料有误：I-90 补领流程与费用](https://runwhere.org/us/policies/us-green-card-replacement/) · [官方原文](https://www.uscis.gov/policy-manual/volume-11-part-a-chapter-3)
+  - 寄出的绿卡未送达、需要重新签发时，符合补卡资格的申请人须重新递交 I-90。因美国邮政（USPS）或美国移民局（USCIS）出错而未送达的，USCIS 可不收新的申请费。因申请人出错而未送达的，通常须缴适用费用，符合费用豁免或减免条件的除外。按 I-90 表格说明选择申请类别…
+- **`2026-12-13`** · **美国 (US)** · `已生效` · 生效 `2026-12-09` — [美国工卡未送达的补发费用与组合卡补领规则](https://runwhere.org/us/policies/us-employment-authorization/) · [官方原文](https://www.uscis.gov/green-card/green-card-processes-and-procedures/employment-authorization-document)
+  - 工卡遗失、被盗、受损或损毁，可提交新的 I-765 申请补卡，并缴适用费用；获准免缴的除外。工卡已寄出但未收到，可向美国移民局（USCIS）提交未送达查询。工卡因无法送达而退回后，USCIS 可尝试按登记地址重新寄送。补发新卡通常须重新提交 I-765。因美国邮政（USPS）或…
+- **`2026-12-13`** · **韩国 (KR)** · `已生效` · 生效 `2026-12-09` — [韩国 E-7-2 外籍医疗协调员增聘门槛降至近一年招徕700名外国患者](https://runwhere.org/kr/policies/kr-specific-activities/) · [官方原文](https://www.immigration.go.kr/bbs/immigration/214/503014/download.do)
+  - 自2026年12月9日起，招徕外国患者的医疗机构和服务商可按近一年招徕的外国患者人数增聘 E-7-2 外籍医疗协调员。增聘门槛为700人，超出700人的部分每满700人可增聘1名。基本名额为医疗机构最多2名、招徕服务商最多1名；
+- **`2026-12-13`** · **韩国 (KR)** · `已生效` · 生效 `2026-12-09` — [韩国 E-7-2 医疗协调员增聘门槛降至700名外国患者](https://runwhere.org/news/korea-e7-2-medical-coordinator-hiring-quota-2026/) · [官方原文](https://www.immigration.go.kr/bbs/immigration/214/503014/download.do)
+  - 自2026年12月9日起，韩国招徕外国患者的医疗机构和服务商增聘 E-7-2 外籍医疗协调员时，最近一年的外国患者招徕业绩门槛由1,000人降至700人，超出部分每满700人可增聘1名，基本名额另计。
+- **`2026-12-13`** · **丹麦 (DK)** · `已生效` · 生效 `2026-12-08` — [丹麦移民局奥登塞服务点停止新预约，2027年1月1日关闭](https://runwhere.org/dk/policies/dk-residence-card-reentry/) · [官方原文](https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/12/The-Danish-Immigration-Service%E2%80%99s-Citizen-Service-in-Odense-is-closing)
+  - 自2026年12月8日起，原计划到丹麦移民局奥登塞服务点面办再入境许可的申请人，须预约奥尔堡、奥胡斯或奈斯特韦兹服务点。已预约奥登塞的申请人按原定时间到场；奥登塞服务点接待既有预约至2026年12月18日（含当天），并于2027年1月1日正式关闭。
+- **`2026-12-13`** · **丹麦 (DK)** · `已生效` · 生效 `2026-12-08` — [配偶或伴侣家庭团聚居留续期：奥登塞停止接受照片和指纹采集新预约](https://runwhere.org/dk/policies/dk-permit-extension/) · [官方原文](https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/12/The-Danish-Immigration-Service%E2%80%99s-Citizen-Service-in-Odense-is-closing)
+  - 自2026年12月8日起，申请一般配偶或伴侣家庭团聚居留续期，如需新预约采集照片和指纹，须选择丹麦移民局在奥尔堡、奥胡斯或奈斯特韦兹的服务点。奥登塞服务点不再接受新预约；已预约的人按原定时间到场。该点接待已有预约至2026年12月18日（含当天），于2027年1月1日关闭。
+- **`2026-12-13`** · **丹麦 (DK)** · `已生效` · 生效 `2026-12-08` — [丹麦移民局奥登塞服务点停止接受新预约，2027年1月1日关闭](https://runwhere.org/dk/policies/dk-permanent-residence/) · [官方原文](https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/12/The-Danish-Immigration-Service%E2%80%99s-Citizen-Service-in-Odense-is-closing)
+  - 自2026年12月8日起，丹麦移民局奥登塞公民服务点停止接受新预约。原计划在奥登塞采集永居申请所需的指纹和面部照片，或在永居审理期间到该点面办丹麦移民局再入境许可的申请人，如尚未预约，须改约奥尔堡、奥胡斯或奈斯特韦兹。已预约奥登塞的申请人按原定时间到场；
+- **`2026-12-13`** · **新西兰 (NZ)** · `已生效` · 生效 `2026-12-07` — [新西兰积极投资者 Plus 签证：2026年12月7日起，Growth 类别接受获批的长租住房管理基金](https://runwhere.org/nz/policies/nz-active-investor-plus/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/investor-visa-changes-take-effect-on-7-december/)
+  - Growth 类别接受直接投资、管理基金和慈善捐赠。慈善捐赠最多占总投资额的 20%。直接投资须经 Invest New Zealand 批准，管理基金须列入该机构的合格基金名单。自2026年12月7日起，基金经理可向 Invest New Zealand 申请将符合条件的长租…
+- **`2026-12-13`** · **瑞典 (SE)** · `已生效` · 生效 `2026-12-02` — [瑞典旧工签续期过渡期结束，常规工资门槛升至中位数的90%](https://runwhere.org/news/se-work-permit-renewal-salary-2026/) · [官方原文](https://www.migrationsverket.se/en/word-explanations/a-good-living---maintenance-requirement-for-work-permits.html)
+  - 自2026年12月2日起，2026年6月1日前获批瑞典受雇工作许可的人申请续期时，80%过渡门槛正式结束，常规月薪门槛升至递交申请时瑞典工资中位数的90%，按现行标准为每月34,470瑞典克朗。
+- **`2026-12-13`** · **加拿大 (CA)** · `已生效` · 生效 `2026-12-01` — [加拿大上调身份恢复、IEC及返加授权等申请费](https://runwhere.org/news/ca-iec-restoration-fee-increase-december-2026/) · [官方原文](https://ircc.canada.ca/english/information/fees/fee-changes.asp)
+  - 加拿大自2026年12月1日起调高部分移民申请费。单独恢复访客、学生或工作者身份的费用升至250.50加元，国际经验计划（IEC）申请费升至187.75加元，返加授权费升至501加元。
+- **`2026-12-13`** · **新西兰 (NZ)** · `已生效` · 生效 `2026-11-30` — [新西兰技术移民居民签证调整优先审理规则](https://runwhere.org/nz/policies/nz-skilled-migrant-residence/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/)
+  - 自2026年11月30日起，技术移民居民签证（SMC）申请不再因以下任一类别申报6分而获得优先审理：在新西兰全日制学习取得的博士或硕士学位、职业注册、达到现行工资中位数3倍的薪酬。申报职业列在绿色清单第1层级（Tier 1）的申请仍优先审理。
+- **`2026-12-13`** · **新西兰 (NZ)** · `已公告` · 生效 `2026-11-30` — [新西兰11月30日起调整技术移民居民签证审理顺序](https://runwhere.org/news/nz-changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications-2026/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/changes-to-prioritisation-for-skilled-migrant-category-resident-visa-applications/)
+  - 新西兰移民局自2026年11月30日起调整技术移民类别居民签证（SMC）审理顺序：绿名单第一类（Tier 1）职业继续优先，不再优先处理凭学历、职业注册或3倍中位工资直接申报6分的申请，初期改为优先分组审理同一职业达5份及以上的申请组。
+- **`2026-12-13`** · **新西兰 (NZ)** · `已生效` · 生效 `2026-11-23` — [新西兰毕业后工作签证：11月23日起改用新版在线申请系统](https://runwhere.org/nz/policies/nz-post-study-work/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigration-online/)
+  - 自2026年11月23日起，在线申请新西兰毕业后工作签证改用新版 Immigration Online。提交后，可以在系统里查看申请进度。
+- **`2026-12-13`** · **加拿大 (CA)** · `已生效` · 生效 `2026-11-18` — [加拿大更新临时外劳工资基准，在岗工资须于1月1日前复核](https://runwhere.org/news/ca-tfwp-job-bank-wage-update-2026/) · [官方原文](https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage.html)
+  - 加拿大 Job Bank 于2026年11月18日更新各职业和地区的工资数据。通过临时外国工人计划（TFWP）雇用员工、且适用 Job Bank 工资数据的雇主，须在2027年1月1日前复核在岗员工的工资，低于更新后标准的须上调。新入职员工从上岗第一天起就须按适用标准领薪。
+- **`2026-12-13`** · **澳大利亚 (AU)** · `已生效` · 生效 `2026-11-12` — [澳大利亚407培训签证：2026年11月12日起，递交和获批时均须在境外](https://runwhere.org/au/policies/au-training/) · [官方原文](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-training-visa-407-application-rules)
+  - 自2026年11月12日起，407培训签证申请人在递交申请和签证获批时均须身处澳大利亚境外。即使ImmiAccount允许提交，在澳大利亚境内递交的申请仍然无效。2026年11月12日前已有效递交的申请，仍按递交时的规则审理。
+- **`2026-12-13`** · **加拿大 (CA)** · `已公告` · 生效 `2026-06-09` — [加拿大省提名过桥开放工签的替代交件安排将于12月31日到期](https://runwhere.org/news/ca-pnp-bridging-open-work-permit-aor-2026/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/bulletins-2026/699.html)
+  - 在加拿大境内申请省提名过桥开放工签的永居主申请人，若永居收件确认信（AOR）尚未签发，可用永居网申提交确认邮件和缴费凭证替代。这项安排持续至2026年12月31日。若加拿大移民部未发布后续指示，2027年1月1日起递交工签申请须提交AOR。
+- **`2026-12-13`** · **美国 (US)** · `已公告` — [美国2026税年 Form 1040 新增公民身份与工作授权问题](https://runwhere.org/news/us-form-1040-citizenship-work-authorization-2026/) · [官方原文](https://www.irs.gov/pub/irs-pdf/f1040.pdf)
+  - 美国国税局于2026年12月4日发布2026税年联邦个人所得税申报表 Form 1040 定稿，首次在首页新增一道是非题，询问申报人在提交报税表时是否为美国公民、美国国民或依法获准在美国工作的外国人。夫妻联合报税时，两人按交表时的各自情况分别勾选。
+- **`2026-12-13`** · **西班牙 (ES)** · `已生效` — [西班牙试行自动分配 TIE 指纹预约，发卡仍有延误](https://runwhere.org/news/es-tie-fingerprint-appointment-pilot-2026/) · [官方原文](https://www.inclusion.gob.es/en/w/las-resoluciones-expedidas-por-las-oficinas-de-extranjeria-especificaran-sus-plenos-efectos-sin-perjuicio-de-la-obtencion-de-la-tarjeta-de-identificacion-de-extranjero)
+  - 西班牙国家警察在马德里、巴塞罗那等地试行自动分配外国人身份卡（TIE）的指纹预约。获批通知写明适用试点的，留意短信和邮件；收到获批通知满 20 天仍未获分配，就到原预约网站自行预约。
+- **`2026-12-13`** · **加拿大 (CA)** · `已公告` — [魁北克经验类移民不再开放第二轮申请，已收申请继续审理](https://runwhere.org/news/ca-quebec-peq-no-second-intake-2026/) · [官方原文](https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-experience-quebecoise)
+  - 2026年12月10日，魁北克确认经验类移民计划（PEQ）不再开放第二轮申请。面向魁北克国际毕业生和临时外籍工人的收件窗口已于10月31日关闭。省政府计划分多年审理已收到的申请，并拟优先处理符合魁北克各地区需求的个案。
+- **`2026-12-13`** · **加拿大 (CA)** · `已公告` — [加拿大新版职业分类将餐厅领班列入 TEER 2、紧急呼叫调度员列入 TEER 3](https://runwhere.org/news/ca-noc-2026-head-waiters-emergency-dispatchers/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-application-management-system/current.html)
+  - 加拿大于 2026 年 12 月 4 日发布新版职业分类（NOC 2026）。据 CIC News 报道，餐厅领班和紧急呼叫接线及调度员原属 TEER 4，新版分别将两类岗位列入 TEER 2 和 TEER 3。快速通道采用新版后，实际职责符合对应职业组的工作经验可达到职业等级…
+- **`2026-12-11`** · **美国 (US)** · `已公告` · 生效 `2027-02-09` — [美国正式发布 H-1B 与 PERM 涨薪最终规则，2027 年 2 月 9 日生效](https://runwhere.org/news/us-h1b-perm-prevailing-wage-rule-omb-review-2026/)
+  - 美国劳工部于 2026 年 12 月 11 日在《联邦公报》（91 FR 82032）刊登最终规则，原样采纳 3 月提案条文，定于 2027 年 2 月 9 日生效。
+- **`2026-12-11`** · **英国 (GB)** · `已公告` · 生效 `2027-01-01` — [英国技术工签临时短缺清单减至28个职业，移民薪资清单撤销](https://runwhere.org/news/gb-skilled-worker-shortage-list-changes-2027/) · [官方原文](https://www.gov.uk/government/news/overseas-recruitment-tightened-as-government-restores-fairness-to-migration-system)
+  - 英国内政部12月10日公布，临时短缺职业清单将从52个职业减至28个，移民薪资清单将撤销。新规适用于2027年1月1日起签发的担保证书。仅凭临时清单获签、原岗位又被移除的人，续签时须另获合资格岗位担保。符合条件的旧薪资清单持签人仍可续签或换岗。
+- **`2026-12-11`** · **美国 (US)** · `已公告` — [美国公布签证审查要求，纳入申请人的行为和立场](https://runwhere.org/news/us-protecting-americans-from-foreign-extremism-2026/) · [官方原文](https://www.uscis.gov/green-card/green-card-processes-and-procedures/consular-processing)
+  - 2026年12月10日，美国白宫要求领事官员审理赴美签证时，考量申请人是否实施、煽动或支持公告列出的暴力、欺诈等行为或立场。移民签证还要考量申请人是否对美国公民、文化、政府、制度或建国原则抱有敌意。白宫同时要求美国移民局更新境内绿卡申请的审理指引。
+- **`2026-12-11`** · **爱尔兰 (IE)** · `拟议/咨询` — [爱尔兰拟将普通归化入籍居留门槛从5年提高到8年](https://runwhere.org/news/ie-citizenship-naturalisation-residence-bill-2026/) · [官方原文](https://www.irishimmigration.ie/how-to-become-an-irish-citizen-guide/)
+  - 爱尔兰政府已批准公布归化入籍改革法案。普通申请人所需的可计入居留拟从5年增至8年，爱尔兰公民的配偶和民事伴侣拟从3年增至5年。法案还拟增设语言、公民知识和经济自给要求。
+- **`2026-12-10`** · **美国 (US)** · `已公告` · 生效 `2027-02-12` — [美国将于2027年2月12日终止黎巴嫩的临时保护身份（TPS）指定](https://runwhere.org/us/policies/us-temporary-protected-status/) · [官方原文](https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-lebanon)
+  - 美国将于2027年2月12日终止黎巴嫩的临时保护身份（TPS）指定。依据该指定获批 TPS 的人也将在当天失去这项保护。
+- **`2026-12-09`** · **美国 (US)** · `已公告` · 生效 `2027-01-08` — [美国移民局明确 M-1 学生须按专门流程更新住址和邮寄地址](https://runwhere.org/us/policies/us-vocational-student/) · [官方原文](https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf)
+  - 在美国的 M-1 学生须按 8 CFR 214.2(m)(18) 规定的流程更新实际住址和邮寄地址。美国移民局建议学生再通过其在线账户或提交 AR-11 表申报地址变更。
+- **`2026-12-09`** · **美国 (US)** · `已公告` · 生效 `2027-01-08` — [美国移民局建议 J-1 交流访问者另行报送地址变更](https://runwhere.org/us/policies/us-exchange-visitor/) · [官方原文](https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf)
+  - J-1 交流访问者须按 8 CFR 214.2(j)(1)(viii) 规定的流程更新实际住址和邮寄地址。美国移民局（USCIS）还建议通过其在线账户或提交 AR-11 表，另行报送新地址。
+- **`2026-12-09`** · **美国 (US)** · `已公告` · 生效 `2027-01-08` — [I-485待审期间搬家：直接向USCIS更新地址](https://runwhere.org/us/policies/us-adjustment-of-status/) · [官方原文](https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf)
+  - 负有非公民登记义务的境内身份调整申请人，无论是否有待审案件，均须在每次地址变更后10天内向美国移民局（USCIS）书面申报新址。按规定在线申报也符合书面申报要求。仍具A类或G类非移民身份的人，以及在美停留不足30天的人，免于申报。在美停留满30天的免签计划旅客也须申报。
+- **`2026-12-09`** · **美国 (US)** · `已公告` · 生效 `2027-01-08` — [F-1 学生搬家须按学生专用流程更新住址和邮寄地址](https://runwhere.org/us/policies/us-academic-student/) · [官方原文](https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261209-ChangeOfAddress.pdf)
+  - F-1 学生在美国搬家后，须按 8 CFR 214.2(f)(17) 规定的学生专用流程更新实际住址和邮寄地址。美国公民及移民服务局（USCIS）建议学生另通过 USCIS 在线账户或提交 AR-11 表报送新地址。
+- **`2026-12-04`** · **日本 (JP)** · `已公告` · 生效 `2027-04-01` — [日本企业内转勤2号于2027年4月1日施行，在留最长一年](https://runwhere.org/jp/policies/residence-intra-company-transferee/) · [官方原文](https://www.moj.go.jp/isa/applications/status/intracompanytransfee_2.html)
+  - 企业内转勤2号适用于在日本设有总部、分支或其他营业场所的公私机构的境外营业场所职员。职员为掌握技能、技术或知识，限期调任至日本营业场所，在当地参加培训并从事相关业务。机构的业务规模、日本营业场所的接收安排等须符合法务省令规定的培训标准。企业内转勤1号和育成就劳项下的活动不适用2…
+- **`2026-12-04`** · **日本 (JP)** · `已公告` · 生效 `2027-04-01` — [日本将新增企业内转勤2号，2027年1月起受理窗口申请](https://runwhere.org/news/japan-intra-company-transferee-2-2027/) · [官方原文](https://www.moj.go.jp/isa/publications/newslist/list-procedures.html)
+  - 日本将允许符合条件的机构把境外职员短期调往日本参加讲习并从事技能相关业务，单次在留最长1年。2027年1月4日起可在窗口申请在留资格认定证明书，4月1日起可在线申请并凭新资格入境。
+- **`2026-12-04`** · **日本 (JP)** · `拟议/咨询` — [日本研议上调「高度专门职」最低年收入门槛：日媒披露经营管理拟升至 900 万日元](https://runwhere.org/news/jp-highly-skilled-professional-points-review-2026/) · [官方原文](https://www.moj.go.jp/isa/applications/resources/newimmiact_3_qa.html)
+  - 日本出入国在留管理厅正对照制度设立时与当前的工资水平，研究修订「高度专门职」积分制。据《每日新闻》与时事通信社报道，拟议方向按三类活动与 1 号、2 号分设更高年收入红线：学术研究类与专业技术类拟均为 1 号 400 万、2 号 700 万日元，经营管理类拟从现行 300 万日…
+- **`2026-12-03`** · **捷克 (CZ)** · `已公告` · 生效 `2027-02` — [捷克试行生物信息采集线上预约，采集时段自 2027 年 2 月起提供](https://runwhere.org/cz/policies/cz-residence-procedures/) · [官方原文](https://ipc.gov.cz/testovaci-provoz-novych-funkci-v-online-objednavani/)
+  - 捷克内政部在外国人信息门户逐步试行生物信息采集线上预约，可预约的采集时段从 2027 年 2 月开始。申请通过初步审查后，才能通过门户账户输入案件编号（číslo jednacího řízení）预约。预约前，先查看申请状态，确认账户填有现住址；
+- **`2026-12-03`** · **捷克 (CZ)** · `已公告` · 生效 `2027-02` — [捷克试行永久居留生物信息采集线上预约，采集时段自2027年2月起提供](https://runwhere.org/cz/policies/cz-permanent-residence/) · [官方原文](https://ipc.gov.cz/testovaci-provoz-novych-funkci-v-online-objednavani/)
+  - 捷克外国人信息门户正在试行生物信息采集线上预约，采集时段自2027年2月起提供。永久居留申请通过初审后，可登录门户账户，填写案件编号预约。预约后，申请人不能通过账户或服务中心取消或改期。未到场的，须按常规渠道向内政部申请另约采集时段；如果预约由内政部取消，须联系服务中心另约。
+- **`2026-12-03`** · **新西兰 (NZ)** · `已公告` · 生效 `2026-12-07` — [新西兰投资移民 Growth 类别将纳入长租住房基金](https://runwhere.org/news/nz-active-investor-plus-build-to-rent-2026/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/investor-visa-changes-take-effect-on-7-december/)
+  - 2026年12月7日起，新西兰积极投资者Plus签证 Growth 类别将新增长租住房基金选项。投资者可通过获批基金投资合格项目，并计入该类别最低500万新西兰元的投资额。
+- **`2026-12-03`** · **加拿大 (CA)** · `已公告` — [加拿大2027年学签签发目标降至40.3万份](https://runwhere.org/news/ca-study-permit-cap-2027/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html)
+  - 加拿大移民部12月1日公布，2027年预计最多签发403,000份学习许可，比2026年目标少5,000份。需要省或地区证明信的学签申请，处理上限维持309,670份，各省区获分配的名额也与2026年相同。
+- **`2026-12-01`** · **马来西亚 (MY)** · `已公告` · 生效 `2027-01-01` — [马来西亚外籍岗位接班计划要求自2027年1月1日起实施](https://runwhere.org/my/policies/my-employment-pass/) · [官方原文](https://esd.imi.gov.my/portal/latest-news/announcement/)
+  - 外籍岗位接班计划（Expatriate Succession Plan）要求自2027年1月1日起实施，是修订后的外籍人员薪资政策分阶段实施的一部分。
+- **`2026-12-01`** · **捷克 (CZ)** · `已公告` · 生效 `2027-01-01` — [捷克在乌克兰新增雇员卡申请渠道，主要面向曾持捷克临时保护的乌克兰公民](https://runwhere.org/cz/policies/cz-employee-card/) · [官方原文](https://ipc.gov.cz/pripravovane-zmeny-v-podavani-zadosti-o-kratkodoba-viza-a-zamestnanecke-karty-pro-obcany-ukrajiny-a-beloruska/)
+  - 自2027年1月1日起，曾在捷克持有临时保护、现已不再持有的乌克兰公民，可通过捷克驻乌克兰使领馆，在政府批准的项目内申请雇员卡。
+- **`2026-12-01`** · **加拿大 (CA)** · `已公告` · 生效 `2027` — [加拿大2027年学签预计最多签发403,000份，须附PAL/TAL的申请最多受理309,670份](https://runwhere.org/ca/policies/ca-study-permit/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html)
+  - 加拿大移民部（IRCC）预计2027年最多签发403,000份学习许可，其中150,000份发给新入境者，253,000份用于已在加拿大的学签持有人延期。2026年的签发目标为408,000份。
+
+## 2026-11
+
+- **`2026-11-30`** · **新西兰 (NZ)** · `已公告` · 生效 `2027-05-30` — [新西兰永居申请将暂停以投资或经营企业证明定居承诺](https://runwhere.org/news/nz-permanent-resident-investment-business-pause-2027/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/two-ways-of-showing-your-commitment-for-permanent-resident-visa-to-be-suspended-from-30-may-2027/)
+  - 新西兰将于2027年5月30日起暂停永久居民签证的两种定居承诺证明方式。依靠合格投资或经营企业证明定居承诺的居民签证持有人，须在暂停前完成相应资格期并递交申请。部分来不及满足要求的人可申请第二或后续居民签证。
+- **`2026-11-30`** · **澳大利亚 (AU)** · `已生效` · 生效 `2026-11-28` — [澳大利亚九类签证新增境内申请费，每人1,500澳元](https://runwhere.org/news/australia-onshore-visa-application-charge-2026/) · [官方原文](https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/es/original/pdf)
+  - 自2026年11月28日起，澳大利亚为九类签证增设境内申请费。500学生、590学生监护人、485临时毕业生及部分家庭签证的申请人，符合收费条件时每人多付1,500澳元，合并申请成员也可能需要缴费。
+- **`2026-11-30`** · **韩国 (KR)** · `已公告` — [韩国法务部要求配送平台核验外籍骑手的工作资格](https://runwhere.org/news/kr-foreign-delivery-rider-work-eligibility-2026/) · [官方原文](https://www.immigration.go.kr/bbs/immigration/214/502562/download.do)
+  - 韩国法务部要求配送平台在外籍骑手注册、居留期届满或居留资格变更时核验其配送工作资格，并核对实际骑手与账号持有人的身份。法务部还计划与警方等机构联合查处无资格配送。
+- **`2026-11-25`** · **瑞士 (CH)** · `已公告` · 生效 `2027-01-01` — [瑞士2027年第三国工作许可配额维持在8,500个](https://runwhere.org/news/ch-third-country-work-permit-quotas-2027/) · [官方原文](https://www.admin.ch/en/newnsb/dvHGtzzJ-yR0)
+  - 瑞士2027年面向第三国合格雇员和专业人员的许可配额仍为8,500个，其中B类居留许可4,500个、L类短期居留许可4,000个。修订后的条例将于2027年1月1日生效。
+- **`2026-11-24`** · **加拿大 (CA)** · `已生效` · 生效 `2026-11-03` — [高薪职业的加拿大工作经验与工作邀约按档计分](https://runwhere.org/ca/policies/ca-express-entry/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/changes-to-express-entry-for-high-wage-occupations.html)
+  - 自 2026 年 11 月 3 日起，高薪职业中的合格工作邀约可获 CRS 分数：该职业中位工资至少为全国平均中位工资 2 倍的计 100 分，至少 1.5 倍的计 70 分，至少 1.3 倍的计 50 分。
+- **`2026-11-23`** · **马来西亚 (MY)** · `已公告` · 生效 `2027-01-01` — [马来西亚2027年1月1日起停止受理四类 ESD Online 准证申请被拒后的退款请求](https://runwhere.org/my/policies/my-pass-procedures/) · [官方原文](https://esd.imi.gov.my/portal/latest-news/announcement/rejected-application-refund-2027/)
+  - 自2027年1月1日起，通过 ESD Online 提交的就业准证（EP）、家属准证（DP）、长期社交访问准证（LTSVP）或专业访问准证（PVP）申请被拒后，不再受理因此提出的退款请求。
+- **`2026-11-23`** · **新加坡 (SG)** · `已公告` · 生效 `2027-01-01` — [新加坡更新就业准证短缺职业清单，2027年起适用](https://runwhere.org/news/sg-employment-pass-shortage-occupation-list-2027/) · [官方原文](https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility)
+  - 新加坡人力部更新就业准证（EP）的短缺职业清单，自2027年1月1日起用于新申请和续签。清单从29个职业增至30个，新增量子、半导体和医疗等岗位，人工智能职业拆为两类。符合清单条件的岗位可为申请争取技能加分。
+- **`2026-11-23`** · **英国 (GB)** · `拟议/咨询` — [拟关闭 10 年长期居住通道，学生与毕业生等临时签证不再计入定居年限](https://runwhere.org/gb/policies/gb-long-residence/) · [官方原文](https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation)
+  - 按英国内政部 2026 年 11 月公布的“贡献型定居”（Earned Settlement）咨询回应方案，现行独立的 10 年长期居住（Long Residence）定居通道拟在改革实施后关闭，不再仅凭连续合法居住满 10 年取得无限期居留。
+- **`2026-11-23`** · **英国 (GB)** · `拟议/咨询` — [定居默认等待期拟由 5 年延至 10 年，按收入、公共服务与英语 B2 等条件分档](https://runwhere.org/gb/policies/gb-indefinite-leave-to-remain/) · [官方原文](https://www.gov.uk/government/news/home-secretary-unveils-new-rules-for-migrants-settling-in-the-uk)
+  - 按英国内政部 2026 年 11 月公布的“贡献型定居”（Earned Settlement）咨询回应方案，定居默认等待期拟由 5 年延长至 10 年（需持续达到至少 12,571 英镑年收入贡献门槛）。
+- **`2026-11-21`** · **美国 (US)** · `已生效` · 生效 `2026-11-16` — [美国法院撤销F、J、I类固定停留期限规则](https://runwhere.org/news/us-f-j-i-fixed-admission-rule-vacated-2026/) · [官方原文](https://storage.courtlistener.com/recap/gov.uscourts.mad.305059/gov.uscourts.mad.305059.73.0.pdf)
+  - 美国马萨诸塞州联邦地区法院11月16日撤销国土安全部针对F类学生、J类交流访问者和I类外国媒体代表的固定停留期限规则，包括其中对F-1学生学业选择的限制。该规则此前从未生效，既有停留制度继续沿用。
+- **`2026-11-21`** · **英国 (GB)** · `已公告` — [英欧青年体验计划谈判完成，每年各设10万个名额](https://runwhere.org/news/gb-eu-youth-experience-scheme-2026/) · [官方原文](https://assets.publishing.service.gov.uk/media/6b003dbde43662b58d107613/EU-UK_Summit_Joint_Statement_2026.docx.pdf)
+  - 英国及参与计划的欧盟成员国公民，签证生效当天年龄为18至31岁，可申请到对方工作、学习或旅行。签证或居留许可首期为2年，可延至第3年。
+- **`2026-11-18`** · **马来西亚 (MY)** · `已公告` · 生效 `2026-12-01` — [马来西亚DE Rantau准证将可续签至四年，科技人才年收入门槛提高](https://runwhere.org/news/malaysia-de-rantau-four-year-renewal-2026/) · [官方原文](https://www.mdec.my/api/media/file/Enhanced-DERantau-Pass%20Framework-FAQ-v1_%20NM.pdf)
+  - 马来西亚DE Rantau数字游民准证新框架将于2026年12月1日生效，合资格持有人可通过逐次续签累计停留最长四年。同日起提交的科技人才新申请和续签，最低年收入门槛将由24,000美元提高至36,000美元。
+- **`2026-11-18`** · **新西兰 (NZ)** · `已生效` — [微软故障致新西兰暂停签证审理，多项系统变更延期](https://runwhere.org/news/nz-impact-of-microsoft-outage-2026/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/impact-of-microsoft-outage/)
+  - 新西兰移民局暂停所有签证申请审理，增强版Immigration Online暂时无法递交申请，NZeTA服务照常。原定2026年11月16日的多项系统变更计划推迟至11月23日，签证服务恢复时间未给出。
+- **`2026-11-06`** · **加拿大 (CA)** · `已公告` — [加拿大明确 2027 年额外永居名额机制：省区额外 PNP 名额须于明年 3 月底前使用](https://runwhere.org/news/ca-in-canada-permanent-residence-measure-2027/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/measures.html)
+  - 加拿大移民部（IRCC）于 2026 年 11 月 12 日进一步明确 2027 年最多 20 万名在加人士限时转永居措施的执行机制：魁北克以外各省和地区可自主决定使用多少额外省提名（PNP）名额，并计划于 2027 年 3 月 31 日前用完；
+- **`2026-11-05`** · **澳大利亚 (AU)** · `已公告` · 生效 `2026-11-12` — [澳大利亚407培训签证将要求境外递交，获批时也须在境外](https://runwhere.org/news/au-training-407-offshore-application-rules-2026/) · [官方原文](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-training-visa-407-application-rules)
+  - 自2026年11月12日起，澳大利亚407培训签证申请人须在境外递交申请，并在获批时身处境外。境外申请不附带相关过桥签证；生效日前已有效递交的申请继续按递交时规则审理。
+- **`2026-11-05`** · **希腊 (GR)** · `已生效` — [希腊前九个月招工批准6.8万件，6.5万件积压续签已完成审查](https://runwhere.org/news/greece-work-recruitment-residence-renewal-progress-2026/) · [官方原文](https://migration.gov.gr/en/thanos-pleyris-sti-voyli-27-000-perissoteres-egkriseis-metakliseon-kai-exetasi-65-000-ekkremon-aitiseon-ananeosis-adeion-diamonis/)
+  - 希腊移民与庇护部公布，2026年前九个月雇主招工批准为6.8万件，比2025年同期增加2.7万件。截至11月初，2月时积压的8.5万件居留续签申请中，已有6.5万件完成审查。
+- **`2026-11-04`** · **日本 (JP)** · `已公告` — [日本更新J-Find适用大学名单，采用2026年10月排名](https://runwhere.org/news/japan-j-find-university-list-october-2026/) · [官方原文](https://www.moj.go.jp/isa/publications/newslist/list-procedures.html)
+  - 日本入管厅公布J-Find适用大学名单更新，按2026年10月世界大学排名编制，列有北京大学、清华大学等院校。符合院校、毕业年限及存款条件的毕业生，可申请赴日求职或准备创业，最长在留2年。
+- **`2026-11-03`** · **新西兰 (NZ)** · `已公告` · 生效 `2027-03-08` — [新西兰2027年3月调整绿名单：17个职业移出，四类特教教师转入直接居留](https://runwhere.org/news/nz-green-list-residence-changes-march-2027/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/changes-to-the-green-list-from-march-2027/)
+  - 新西兰将于2027年3月8日调整绿名单：17个职业移出工作转居民路径，符合条件者可走技术移民（SMC）；四类特殊教育教师转入直接居民路径。已开始累积合格工作经验者设有过渡安排，灭菌技术员和职业顾问的资格也将调整。
+- **`2026-11-02`** · **英国 (GB)** · `已公告` · 生效 `2027-01-27` — [英国 HC 791 移民规则落地：技术工签常规永居 2027 年 1 月 27 日延至 10 年](https://runwhere.org/news/gb-earned-settlement-reform-2026/) · [官方原文](https://www.gov.uk/government/news/home-secretary-unveils-new-rules-for-migrants-settling-in-the-uk)
+  - 英国内政部于 2026 年 12 月 10 日向议会提交 HC 791 移民规则修订，正式启动「贡献型定居」（Earned Settlement）首批条款：自 2027 年 1 月 27 日起，技术工签主申请人申请永居（ILR）的常规资格期由 5 年延至 10 年；
+- **`2026-11-02`** · **加拿大 (CA)** · `已生效` · 生效 `2026-10-29` — [BC省BCPNP新一轮邀请：薪资门槛降至时薪49加元](https://runwhere.org/news/ca-bcpnp-high-economic-impact-draw-october-2026/) · [官方原文](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/invitations-to-apply)
+  - BC省10月29日按薪资及工作邀请条件发出524份省提名申请邀请，要求时薪至少49加元、年薪至少99,000加元及TEER 0至3类工作邀请；另按注册分数发出248份邀请，最低线为131分。薪资门槛较9月24日降低。
+
+## 2026-10
+
+- **`2026-10-30`** · **新西兰 (NZ)** · `已公告` — [新西兰父母居民签证公布排队获选时间估计](https://runwhere.org/news/nz-parent-resident-visa-eoi-queue-estimates-2026/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/parent-category-estimated-selection-dates-now-available/)
+  - 新西兰移民局已向父母居民签证意向书（EOI）持有人发送队列日期及预计获选时间，并公布查询表。排队中的父母及担保子女可据此了解预计轮次，规划后续申请准备。
+- **`2026-10-30`** · **爱尔兰 (IE)** · `已公告` — [爱尔兰短期签证豁免计划延长至2026年12月31日](https://runwhere.org/news/ie-short-stay-visa-waiver-programme-2026/) · [官方原文](https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/)
+  - 爱尔兰将短期签证豁免计划延长至2026年12月31日。包括中国在内的适用国家旅客，持合资格英国短期访问签证并已先合法入境英国，可免办单独爱尔兰签证赴爱短期访问；停留上限为90天或英国许可剩余时间，以较短者为准。
+- **`2026-10-30`** · **爱尔兰 (IE)** · `已公告` — [爱尔兰IRP续期需6–9周，近期出行者应尽早申请](https://runwhere.org/news/ie-irp-renewal-holiday-travel-2026/) · [官方原文](https://www.irishimmigration.ie/isd-urges-customers-intending-to-travel-over-the-coming-holiday-period-whose-current-irp-card-will-expire-to-submit-a-renewal-application/)
+  - 爱尔兰移民服务处10月29日提醒，IRP 续期当前处理需6–9周，获批后邮寄新卡可能另需两周。计划出行且居留将在出发前或旅途中到期的非 EEA 居民应尽早在线续签，避免临近出行递交导致新卡未能及时寄达。
+- **`2026-10-30`** · **加拿大 (CA)** · `已生效` — [加拿大纽芬兰与拉布拉多两轮发出205份移民申请邀请](https://runwhere.org/news/ca-newfoundland-labrador-205-immigration-invitations-october-2026/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/atlantic-immigration/how-to-immigrate.html)
+  - 纽芬兰与拉布拉多省在10月23日、29日的两轮选择中，向已提交意向表达的候选人发出205份邀请，其中省提名计划195份、大西洋移民计划10份。获邀者可进入省提名或省级背书申请流程，获批后再向联邦申请永久居留。
+- **`2026-10-30`** · **澳大利亚 (AU)** · `拟议/咨询` — [澳大利亚拟调整学生签证资金证明与真实学生评估](https://runwhere.org/news/au-student-visa-financial-capacity-genuine-student-consultation-2026/) · [官方原文](https://www.homeaffairs.gov.au/help-and-support/how-to-engage-us/consultations/consultation-on-proposed-reforms-to-the-genuine-student-requirement-and-financial-capacity-framework)
+  - 澳大利亚内政部就学生签证改革征求意见：资金方案包括提前将部分或全部学费、生活费存入本人名下的澳大利亚账户，同时拟按新生、继续或返校学生区分真实学生评估。意见征集截至2026年11月23日中午12时（AEDT）。
+- **`2026-10-29`** · **加拿大 (CA)** · `已生效` · 生效 `2026-10-28` — [加拿大启用付费移民及公民身份代表违规罚款制度](https://runwhere.org/news/ca-paid-immigration-representative-penalties-2026/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/partners-service-providers/break-rules-advice-representation.html)
+  - 加拿大自2026年10月28日起，可对违规提供付费移民或公民身份建议、代理的代表罚款，境外代表也适用。多次违规的罚款在每份违规通知中累计最高可达150万加元；IRCC将公布受罚者及违规信息。申请人付费前应先核验代表是否获授权。
+- **`2026-10-29`** · **英国 (GB)** · `已公告` — [英国预算：拟为符合高校条件的毕业生保留两年签证，扩大HPI院校范围](https://runwhere.org/news/gb-budget-graduate-visa-hpi-2026/) · [官方原文](https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html)
+  - 英国2026年预算提出，为毕业于“高合规”且毕业生就业表现强劲高校的人士保留两年毕业生签证；高潜力人才签证（HPI）拟扩至全球前150名院校的合格学历，并按比例提高名额上限。
+- **`2026-10-27`** · **加拿大 (CA)** · `已生效` · 生效 `2026-10-27` — [加拿大快速通道第452轮法语类别邀请5,000人，最低407分](https://runwhere.org/news/canada-express-entry-french-draw-452-2026/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-application-management-system/current.html)
+  - 加拿大快速通道第452轮法语类别抽选发出5,000份永居申请邀请，最低获邀综合排名（CRS）分数为407。符合本轮条件的已入池候选人获邀后，可在60天内递交永久居留申请。
+- **`2026-10-27`** · **加拿大 (CA)** · `已生效` · 生效 `2026-10-26` — [加拿大快速通道省提名抽选：792人获邀，最低761分](https://runwhere.org/news/ca-express-entry-pnp-draw-451-2026-10-26/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees/express-entry/get-confirm-nomination.html)
+  - 加拿大10月26日举行快速通道（Express Entry）第451轮省提名类别抽选，向已获省提名的候选人发出792份永久居留申请邀请，最低获邀CRS分数为761。这个分数包含省提名带来的600分加分；获邀者接下来可递交永久居留申请。
+- **`2026-10-26`** · **新加坡 (SG)** · `已公告` · 生效 `2029-01-01` — [新加坡拟于2029年将退休年龄提至65岁、再就业年龄提至70岁](https://runwhere.org/news/singapore-retirement-reemployment-age-2029/) · [官方原文](https://www.mom.gov.sg/newsroom/press-releases/2026/1026-twg-se-recommendations)
+  - 新加坡政府接受工作组建议，拟自2029年1月1日起将法定退休年龄从64岁提高至65岁、再就业年龄从69岁提高至70岁，较原计划提前一年。现行再就业保障适用于符合条件的新加坡公民和永久居民，其他工作准证持有人的适用范围仍待明确。
+- **`2026-10-26`** · **新西兰 (NZ)** · `已公告` · 生效 `2026-10-27` — [新西兰调整学生签证工作条件、期限及审理规则](https://runwhere.org/news/nz-changes-to-student-visas-2026/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/changes-to-student-visas/)
+  - 新西兰移民局宣布调整学生签证规则，四项变化均称于2026年10月27日生效：取消研究型硕士无限制在学工作权并统一硕士生工作条件；将部分学生签证课程结束后的到期时间由1个月延至2个月；明确英语能力是评估学生能否满足签证条件的重要因素；扩大可正式暂停学生签证审理的情形。
+- **`2026-10-26`** · **法国 (FR)** · `已公告` — [法国CESP助学合同：2026—2027学年申请将于11月2日开放](https://runwhere.org/news/france-cesp-health-students-2026-2027/) · [官方原文](https://www.service-public.gouv.fr/particuliers/actualites/A19107)
+  - 法国CESP合同为符合条件的健康专业学生及部分海外学历医务人员提供每月税前1,200欧元津贴，换取学业或培训结束后在医疗服务不足地区执业的承诺，服务期至少两年。2026—2027学年申请将于11月2日开放。
+- **`2026-10-25`** · **英国 (GB)** · `已生效` · 生效 `2026-10-08` — [获现代奴役肯定最终认定者可解除担保工作限制](https://runwhere.org/gb/policies/gb-skilled-worker/) · [官方原文](https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker-accessible--2)
+  - 可从事符合条件的工作、学习、让符合资格的家属随行、在特定情形下从事额外工作，以及出境后返回。志愿工作必须无薪，且为注册慈善机构、志愿组织、相关筹款机构或法定机构提供。自 2026 年 10 月 8 日起，被转介进入国家转介机制（NRM）、并在最近一次许可期间获得现代奴役受害者肯…
+- **`2026-10-23`** · **美国 (US)** · `已公告` — [美国11月绿卡排期：中国大陆出生归属F2A前进一个月，EB-2不变](https://runwhere.org/news/us-november-2026-visa-bulletin-china-f2a-eb2/) · [官方原文](https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-november-2026.html)
+  - 美国2026年11月移民签证排期公布。对中国大陆出生归属申请人，F2A（绿卡持有人的配偶及未满21岁未婚子女）最终裁定排期由2026年9月22日前进至10月22日，递件表仍为C；
+- **`2026-10-23`** · **日本 (JP)** · `已公告` — [日本餐饮业特定技能1号审查进度更新：新入境受限，换工作和续签分开处理](https://runwhere.org/news/jp-food-service-ssw1-application-processing-update/) · [官方原文](https://www.moj.go.jp/isa/publications/newslist/list-procedures.html)
+  - 日本入管厅更新餐饮业（外食业）特定技能1号申请进度：新入境认定证明书（COE）受理进度更新至2026年2月6日，4月13日及以后受理的申请原则上不予交付；日本境内转身份按原在留资格分类处理，同属外食业的换工作及续签仍照常审查。
+- **`2026-10-23`** · **意大利 (IT)** · `已公告` — [意大利2027年工作配额：10月23日起雇主预填，明年分批正式递交](https://runwhere.org/news/it-flussi-2027-work-quota-employer-prefilling/) · [官方原文](https://lavoro.gov.it/documenti-e-norme/normativa/CC-7185-del-01102026)
+  - 意大利官方门户10月22日提醒，2027年工作配额受雇申请的雇主预填期为2026年10月23日9:00至12月7日20:00；农业季节工、旅游季节工、一般非季节工及家庭照护申请，将于2027年1月至2月分批正式递交。
+- **`2026-10-23`** · **英国 (GB)** · `已公告` — [英国筹备难民学生新路径：首届计划约40人，预计2027年秋抵英](https://runwhere.org/news/gb-refugee-student-pathway-2027-first-cohort/) · [官方原文](https://www.gov.uk/government/news/mahmood-myreforms-will-save-the-asylum-system-for-a-generation)
+  - 英国正筹备让境外难民通过大学担保赴英就读并安置的新路径。最新报道披露，首届拟由约15所大学接收约40名学生；40人是筹备目标，不是官方名额上限。获选者拟以难民身份抵英，按本地学生类别就读并符合学生资助资格。适用国家、个人资格和申请开放日仍待确认。
+- **`2026-10-22`** · **韩国 (KR)** · `已公告` — [韩国拟调整E-7-4：精简续签材料，优化长期居留路径](https://runwhere.org/news/kr-e7-4-renewal-long-term-residence-reform-2026/) · [官方原文](https://www.immigration.go.kr/bbs/immigration/214/501001/download.do)
+  - 韩国法务部10月22日公布E-7-4熟练技能人员制度改善方案，主要面向已在韩国工作的外籍劳动者：续签材料拟由至少12类减至不超过7类，同一企业长期工作者转E-7-4时拟获更多工龄加分，后续转F-2的居留年限要求也拟放宽。
+- **`2026-10-20`** · **加拿大 (CA)** · `已公告` · 生效 `2026-11-03` — [加拿大快速通道将改计分：高薪职业工作邀请最高100分](https://runwhere.org/news/ca-express-entry-high-wage-points-lmia-reform-2026/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/canada-refocusing-express-entry-on-top-talent-that-drives-economic-growth.html)
+  - 加拿大将于2026年11月3日调整快速通道CRS计分：合格高薪职业工作邀请可计50、70或100分，符合条件的高薪职业加拿大工作经验可额外加20、40或70分。
+- **`2026-10-20`** · **新西兰 (NZ)** · `已生效` — [新西兰法院：境外“买工费”也违法，亲友代付不能绕开禁令](https://runwhere.org/news/nz-important-employment-court-decision-overseas-payments-for-new-zealand-jobs-are-illegal-2026/) · [官方原文](https://www.immigration.govt.nz/about-us/news-centre/important-employment-court-decision-overseas-payments-for-new-zealand-jobs-are-illegal/)
+  - 为拿到新西兰工作而向雇主或其代表支付“买工费”，不会因为钱在境外支付、由家人朋友代付就变得合法。新西兰就业法院已澄清既有禁令的适用范围，移民局于10月20日发布说明。移民局可就相关收费追究雇主责任，但表示无法替受害者追回已付费用；个案追偿仍需另行评估。
+- **`2026-10-19`** · **新加坡 (SG)** · `已公告` — [新加坡更新低薪员工加薪建议：月总工资不超过2,800新元，按企业表现分档](https://runwhere.org/news/sg-nwc-2026-2027-lower-wage-pay-guidelines/) · [官方原文](https://www.mom.gov.sg/newsroom/press-releases/2026/1019-nwc-guidelines-for-2026-2027)
+  - 新加坡政府10月19日接受2026/2027年度全国工资理事会（NWC）非强制性工资指引，涵盖2026年12月1日至2027年11月30日。对月总工资不超过2,800新元的低薪员工，建议按企业经营表现与前景分四档加薪：盈利企业参考6%至8%区间并结合最低金额取较高者，亏损企业建…
+- **`2026-10-19`** · **日本 (JP)** · `拟议/咨询` — [日本拟恢复设施供餐岗位特定技能接收，计划明年4月启动](https://runwhere.org/news/jp-foreign-workers-meal-services-2026/) · [官方原文](https://www.moj.go.jp/isa/content/001472906.pdf)
+  - 日本拟将医院、福利设施及学校等机构的供餐制作岗位，从特定技能1号的外食业领域转入食品制造领域，为恢复接收外国劳动者打开通道。方案已于10月19日提交专家会议，计划2027年4月起实施；目前仍属提案，申请尚未确认开放。
+- **`2026-10-16`** · **加拿大 (CA)** · `已生效` · 生效 `2026-10-16` — [加拿大法语抽选邀请5,000人，最低435分，比上轮高53分](https://runwhere.org/news/ca-express-entry-french-draw-450-2026/) · [官方原文](https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json)
+  - 加拿大10月16日的快速通道法语类别抽选，向5,000名候选人发出永久居留申请邀请，最低CRS分数为435。上一次同类抽选在8月19日，邀请人数相同，最低382分。本轮最低分高了53分；法语各项技能须达到NCLC 7，并先符合快速通道入池条件。
+- **`2026-10-16`** · **加拿大 (CA)** · `已生效` · 生效 `2026-10-14` — [加拿大申请进度追踪器恢复上线，收到AOR后可查学签、工签等进度](https://runwhere.org/news/ca-ircc-application-status-tracker-relaunch-2026/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-status-tracker.html)
+  - 等待加拿大学签、工签、访客签证或指定永居申请结果的人，又有了线上查看审理环节的渠道。IRCC申请状态追踪器已恢复，使用前须收到收件确认（AOR）；账户信息每日更新。支持哪些申请、如何登录，官方入口已列明。
+- **`2026-10-16`** · **加拿大 (CA)** · `已生效` — [安省REDI新一轮覆盖六个地区，省提名安排延续至2027年底](https://runwhere.org/news/ca-ontario-redi-six-regions-2026-2027/) · [官方原文](https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates)
+  - 安大略省REDI新一轮已启动，将向六个参与地区分配省提名名额，帮助愿意在当地工作和生活的外籍技术工人通过OINP寻求永久居留。新一轮延续至2027年底，不设独立申请流程，仍须满足OINP资格；具体名额数量尚未公布。
+- **`2026-10-15`** · **日本 (JP)** · `已公告` — [日本育成就労工资原则上不免税，官方问答说明税务处理](https://runwhere.org/news/jp-ikusei-shuro-salary-tax-clarification-2026/) · [官方原文](https://www.moj.go.jp/isa/publications/newslist/list-procedures.html)
+  - 计划通过“育成就労”赴日工作的人，评估收入时需把所得税和住民税算进去。日本入管厅更新问答，说明该制度下的工资原则上不适用租税协定免税；部分技能实习生曾适用的免税待遇不能直接照搬。制度将于2027年4月1日启动，10月15日是问答更新日。
+- **`2026-10-13`** · **丹麦 (DK)** · `已公告` · 生效 `2027-01-01` — [丹麦集体协议工签雇主认证改至 2027 年 1 月开放，年薪门槛 32.2 万克朗](https://runwhere.org/news/dk-collective-agreement-work-permit-2027/) · [官方原文](https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/10/New-work-scheme-at-SIRI-per-1-January-2027)
+  - 丹麦集体协议工作居留计划仍定于 2027 年 1 月 1 日生效，适用于指定 16 国公民（含中国）、受集体协议覆盖且年薪至少 32.2 万丹麦克朗（2026 年标准）的职位。
+- **`2026-10-13`** · **加拿大 (CA)** · `已生效` · 生效 `2026-10-13` — [加拿大省提名快速通道抽选：752人获邀，最低772分](https://runwhere.org/news/ca-express-entry-pnp-draw-448-2026/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/apply-permanent-residence.html)
+  - 加拿大10月13日进行Express Entry（快速通道）第448轮省提名类别抽选，发出752份永久居留申请邀请，最低获邀CRS分数为772。
+- **`2026-10-10`** · **加拿大 (CA)** · `进展待确认` — [加拿大公民证明申请估时约33个月，如何安排申请与护照计划](https://runwhere.org/news/ca-citizenship-certificate-processing-time-2026/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html)
+  - IRCC官方查询数据列示，公民证明新申请的处理估时约33个月，约13.6万人等待。该组数据更新于9月3日；10月10日的报道是时间线解读，并非当天新增的资格规则。公民证明用于证明已有的加拿大公民身份，须与入籍申请区分；已递交申请者应按自己的递交日期查询，不能重新起算33个月。
+- **`2026-10-09`** · **英国 (GB)** · `已生效` · 生效 `2026-10-08` — [英国放宽获现代奴役认定者的工签工作限制](https://runwhere.org/news/gb-skilled-worker-modern-slavery-victims-employment-restrictions-2026/) · [官方原文](https://www.gov.uk/government/news/victims-freed-from-abusive-employers-under-new-visa-rules)
+  - 英国内政部10月9日发布官方新闻说明：符合认定条件的Skilled Worker签证持有人，可解除与原担保雇主绑定的工作限制。担保指南明确该规定自10月8日起适用，须已进入国家转介机制（NRM），并在当前Skilled Worker许可期间获得肯定的最终认定。限制解除后，可在现…
+- **`2026-10-09`** · **美国 (US)** · `已公告` — [美国据报暂停微软等八家企业的PERM新申请](https://runwhere.org/news/us-microsoft-adobe-perm-new-applications-suspension-2026/)
+  - 据CNBC报道，美国劳工部官员于2026年10月8日宣布，暂停微软、Adobe等八家企业的PERM劳工认证新申请。对依赖这些雇主推进职业移民的员工，受影响的是绿卡流程中的劳工认证环节。律所报道还提及待审申请暂停，但这一范围与具体执行安排仍需劳工部书面指引确认。
+- **`2026-10-09`** · **加拿大 (CA)** · `已公告` — [安省PRO拟每年新增50个国际受训家庭医生名额，并设法语通道](https://runwhere.org/news/ca-ontario-pro-international-family-physicians-expansion-2026/) · [官方原文](https://www.canada.ca/en/health-canada/news/2026/10/more-health-professionals-better-care-for-canadians.html)
+  - 加拿大卫生部10月7日宣布，为安大略省Practice Ready Ontario（PRO）提供2000万加元支持，计划连续四年每年新增50个国际受训家庭医生名额，并设置法语专门通道。
+- **`2026-10-08`** · **加拿大 (CA)** · `已生效` · 生效 `2026-10-05` — [安省OWP新增高收入加分档：近五年任一年收入达8万加元可获10分](https://runwhere.org/news/ontario-owp-income-score-2026/) · [官方原文](https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates)
+  - 安大略省调整OWP类别表达意向（EOI）的收入历史评分：过去五年内任一年收入达到8万加元及以上、经加拿大税务局（CRA）评税通知核实的候选人，可在这一评分因素中获得10分。调整于2026年10月5日实施、10月7日公告，现有EOI已自动更新，登记人无需修改资料或登录系统。
+- **`2026-10-07`** · **美国 (US)** · `拟议/咨询` — [美国拟对F-1学生OPT征收高额费用](https://runwhere.org/news/us-opt-fee-proposal-2026/) · [官方原文](https://www.dhs.gov/news/2026/10/07/dhs-proposes-fees-foreign-student-work-program-protect-american-jobs)
+  - 美国国土安全部（DHS）提出对F-1非移民学生参加OPT征收新费用：首次OPT每人7万美元，任何后续OPT每人3万美元。提案规定，SEVP认证学校须在指定校方官员于SEVIS推荐学生、且学生向USCIS申请就业授权前缴费；
+- **`2026-10-06`** · **澳大利亚 (AU)** · `已生效` — [澳洲学生签证改革：收紧境内申请与家属规则，延长转校限制并预告2027年新类别](https://runwhere.org/news/australia-student-visa-reform-2026/) · [官方原文](https://ministers.education.gov.au/hill/student-visa-integrity-reforms-take-effect-today)
+  - 政府公告称收紧境内学生签证申请及家属纳入、取消学生后续入境者途径，并将非学校学生转校限制期从6个月延至12个月；同时预告2027年新增转学类别（要求先获签再在新院校开课，并限制降级及高等教育转VET），485家属类似限制尚缺完整细则。
+- **`2026-10-06`** · **阿根廷 (AR)** · `已公告` — [阿根廷公布投资入籍计划：35万美元出资或80万美元债券](https://runwhere.org/news/argentina-investment-citizenship-plan-2026/) · [官方原文](https://www.argentina.gob.ar/noticias/luis-caputo-anuncio-la-puesta-en-marcha-del-programa-de-ciudadania-por-inversion-de)
+  - 阿根廷政府10月2日公布投资入籍计划：主申请人可向国库作35万美元不可退还出资，或认购80万美元专设公债。公告称计划在2026年第四季度开始接收申请，尚未核实已经开放。家属金额、审查安排已有公告说明，部分资格措辞与实施细则仍需确认。
+
+## 2026-06
+
+- **`2026-06-09`** · **加拿大 (CA)** · `已公告` · 生效 `2027-01-01` — [境内省提名过桥开放工签：永居收件确认信替代安排持续至2026年12月31日](https://runwhere.org/ca/policies/ca-pr-applicant-work-permit/) · [官方原文](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/bulletins-2026/699.html)
+  - 2026年6月9日至12月31日，已递交省提名永居申请的主申请人（快速通道或非快速通道），在加拿大境内递交过桥开放工签（A75）申请时，如尚未获发永居收件确认信（AOR），加拿大移民部可接受确认已提交永居网申的邮件副本及相应的缴费凭证，或在系统中确认永居申请已收到且仍待审。

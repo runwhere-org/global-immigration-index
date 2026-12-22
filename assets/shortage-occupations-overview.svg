@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="occ-title occ-desc">
+  <title id="occ-title">RunWhere Global Shortage Occupations Overview</title>
+  <desc id="occ-desc">Overview of 890 shortage occupations across 31 countries (1,340 country-occupation readings).</desc>
+  <rect x="0.5" y="0.5" width="959" height="559" rx="12" fill="#FAF9F5" stroke="#E2DDD0" stroke-width="1"/>
+  <rect x="28" y="24" width="6" height="44" rx="3" fill="#C68A1E"/>
+  <text x="46" y="45" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="20" font-weight="700" fill="#141413">Global Shortage Occupations &amp; Visa Preferences</text>
+  <text x="46" y="67" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="13" fill="#5C5A54">890 Occupations · 31 Countries/Regions · 1,340 Country-Occupation Readings</text>
+  <line x1="28" y1="84" x2="932" y2="84" stroke="#E2DDD0" stroke-width="1"/>
+  <text x="28" y="108" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="13.5" font-weight="700" fill="#141413">Top 12 Countries by Named Shortage Occupations</text>
+  <text x="28" y="125" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">Plus 8 scope-rule destinations = 31 countries total</text>
+  <text x="506" y="108" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="13.5" font-weight="700" fill="#141413">Occupations by Sector Category</text>
+  <text x="506" y="125" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">Top 10 of 12 sectors across 890 occupations</text>
+  <text x="28" y="156" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">NZ 新西兰</text>
+  <rect x="148" y="146" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="146" width="240" height="13" rx="3" fill="#0D47A1"/>
+  <text x="398" y="156" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">262</text>
+  <text x="28" y="186" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">DK 丹麦</text>
+  <rect x="148" y="176" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="176" width="193" height="13" rx="3" fill="#0D47A1"/>
+  <text x="398" y="186" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">211</text>
+  <text x="28" y="216" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">GB 英国</text>
+  <rect x="148" y="206" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="206" width="187" height="13" rx="3" fill="#0D47A1"/>
+  <text x="398" y="216" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">204</text>
+  <text x="28" y="246" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">SG 新加坡</text>
+  <rect x="148" y="236" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="236" width="94" height="13" rx="3" fill="#0D47A1"/>
+  <text x="398" y="246" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">103</text>
+  <text x="28" y="276" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">DE 德国</text>
+  <rect x="148" y="266" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="266" width="91" height="13" rx="3" fill="#0D47A1"/>
+  <text x="398" y="276" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">99</text>
+  <text x="28" y="306" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">CA 加拿大</text>
+  <rect x="148" y="296" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="296" width="82" height="13" rx="3" fill="#6A9BCC"/>
+  <text x="398" y="306" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">90</text>
+  <text x="28" y="336" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">IE 爱尔兰</text>
+  <rect x="148" y="326" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="326" width="77" height="13" rx="3" fill="#6A9BCC"/>
+  <text x="398" y="336" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">84</text>
+  <text x="28" y="366" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">HK 香港</text>
+  <rect x="148" y="356" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="356" width="71" height="13" rx="3" fill="#6A9BCC"/>
+  <text x="398" y="366" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">77</text>
+  <text x="28" y="396" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">AU 澳大利亚</text>
+  <rect x="148" y="386" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="386" width="47" height="13" rx="3" fill="#6A9BCC"/>
+  <text x="398" y="396" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">51</text>
+  <text x="28" y="426" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">AT 奥地利</text>
+  <rect x="148" y="416" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="416" width="38" height="13" rx="3" fill="#6A9BCC"/>
+  <text x="398" y="426" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">42</text>
+  <text x="28" y="456" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">ES 西班牙</text>
+  <rect x="148" y="446" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="446" width="20" height="13" rx="3" fill="#6A9BCC"/>
+  <text x="398" y="456" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
+  <text x="28" y="486" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="600" fill="#141413">TR 土耳其</text>
+  <rect x="148" y="476" width="240" height="13" rx="3" fill="#EAE5D8"/>
+  <rect x="148" y="476" width="20" height="13" rx="3" fill="#6A9BCC"/>
+  <text x="398" y="486" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11.5" font-weight="600" fill="#141413">22</text>
+  <line x1="482" y1="96" x2="482" y2="514" stroke="#E2DDD0" stroke-width="1"/>
+  <text x="506" y="155" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">Healthcare &amp; Care</text>
+  <rect x="716" y="145" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="145" width="176" height="11" rx="3" fill="#C68A1E"/>
+  <text x="900" y="155" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">247</text>
+  <text x="506" y="180" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">Construction &amp; Skilled Trades</text>
+  <rect x="716" y="170" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="170" width="100" height="11" rx="3" fill="#C68A1E"/>
+  <text x="900" y="180" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">141</text>
+  <text x="506" y="205" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">Engineering</text>
+  <rect x="716" y="195" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="195" width="71" height="11" rx="3" fill="#C68A1E"/>
+  <text x="900" y="205" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">100</text>
+  <text x="506" y="230" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">Education</text>
+  <rect x="716" y="220" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="220" width="49" height="11" rx="3" fill="#C68A1E"/>
+  <text x="900" y="230" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
+  <text x="506" y="255" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">IT &amp; Data</text>
+  <rect x="716" y="245" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="245" width="49" height="11" rx="3" fill="#6A9BCC"/>
+  <text x="900" y="255" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">69</text>
+  <text x="506" y="280" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">Business &amp; Management</text>
+  <rect x="716" y="270" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="270" width="48" height="11" rx="3" fill="#6A9BCC"/>
+  <text x="900" y="280" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">68</text>
+  <text x="506" y="305" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">Arts, Design &amp; Sports</text>
+  <rect x="716" y="295" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="295" width="41" height="11" rx="3" fill="#6A9BCC"/>
+  <text x="900" y="305" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">57</text>
+  <text x="506" y="330" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">Science &amp; Research</text>
+  <rect x="716" y="320" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="320" width="35" height="11" rx="3" fill="#6A9BCC"/>
+  <text x="900" y="330" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">49</text>
+  <text x="506" y="355" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">Transport &amp; Maritime</text>
+  <rect x="716" y="345" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="345" width="24" height="11" rx="3" fill="#6A9BCC"/>
+  <text x="900" y="355" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">33</text>
+  <text x="506" y="380" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#141413">Law, Languages &amp; Social Services</text>
+  <rect x="716" y="370" width="176" height="11" rx="3" fill="#EAE5D8"/>
+  <rect x="716" y="370" width="21" height="11" rx="3" fill="#6A9BCC"/>
+  <text x="900" y="380" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" font-weight="600" fill="#141413">30</text>
+  <rect x="506" y="406" width="426" height="96" rx="8" fill="#F3F0E6" stroke="#E2DDD0" stroke-width="1"/>
+  <text x="520" y="428" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="12" font-weight="700" fill="#141413">Most Cross-Border Shortage Occupations</text>
+  <text x="520" y="448" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">• 注册护士 (11国)</text>
+  <text x="736" y="448" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">• 作业治疗师 (9国)</text>
+  <text x="520" y="466" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">• 物理治疗师 (9国)</text>
+  <text x="736" y="466" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">• 牙医 (7国)</text>
+  <text x="520" y="484" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">• 全科医生 (7国)</text>
+  <text x="736" y="484" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">• 助产士 (7国)</text>
+  <line x1="28" y1="520" x2="932" y2="520" stroke="#E2DDD0" stroke-width="1"/>
+  <text x="28" y="540" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">Source: RunWhere Shortage Occupations (runwhere.org/occupations/) · CC-BY-4.0</text>
+  <text x="932" y="540" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif' font-size="11" fill="#5C5A54">Updated 2026-12-13</text>
+</svg>

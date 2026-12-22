@@ -1,0 +1,3934 @@
+[
+  {
+    "base_url": "https://www.mohre.gov.ae/en/services.aspx",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "Ministry of Human Resources and Emiratisation",
+    "name_zh": "阿联酋人力资源与本国化部（MOHRE）",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://assets.u.ae/api/public/content/eb65a60bbff949fa912eddd566613014?v=7174ed78",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "The Official Platform of the UAE Government",
+    "name_zh": "阿联酋政府官方门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/work-permits",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "The Official Platform of the UAE Government",
+    "name_zh": "阿联酋政府官方门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "The Official Platform of the UAE Government – national visa guidance",
+    "name_zh": "阿联酋政府官方门户全国签证指南",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://uaelegislation.gov.ae/en/legislations/1547",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "United Arab Emirates Legislations",
+    "name_zh": "阿联酋联邦立法平台",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uaelegislation.gov.ae/en/legislations/1601?keyword=foreigner",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "United Arab Emirates Legislations — Entry and Residence of Foreigners",
+    "name_zh": "阿联酋联邦立法平台外国人入境与居留规范",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://uaelegislation.gov.ae/en/legislations/1601/download",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "United Arab Emirates Legislations — Cabinet Resolution No. 65 of 2022",
+    "name_zh": "阿联酋联邦立法平台：第65/2022号内阁决议黄金居留附件",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://icp.gov.ae/en/services/",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "Federal Authority for Identity, Citizenship, Customs and Port Security",
+    "name_zh": "阿联酋联邦身份、公民、海关与口岸安全局（ICP）",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://icp.gov.ae/en/services/uae-blue-residency/",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "Federal Authority for Identity, Citizenship, Customs and Port Security",
+    "name_zh": "阿联酋联邦身份、公民、海关与口岸安全局（ICP）",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://icp.gov.ae/en/services/uae-green-residency/",
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "name_original": "Federal Authority for Identity, Citizenship, Customs and Port Security",
+    "name_zh": "阿联酋联邦身份、公民、海关与口岸安全局（ICP）",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ae/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ae/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.argentina.gob.ar/interior/dni/extranjeros",
+    "country": "AR",
+    "country_name_en": "Argentina",
+    "country_name_zh": "阿根廷",
+    "name_original": "Registro Nacional de las Personas",
+    "name_zh": "阿根廷国家人口登记机关",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ar/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ar/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.argentina.gob.ar/migraciones/residencias",
+    "country": "AR",
+    "country_name_en": "Argentina",
+    "country_name_zh": "阿根廷",
+    "name_original": "Dirección Nacional de Migraciones",
+    "name_zh": "阿根廷国家移民局",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ar/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ar/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.migraciones.gob.ar/ave/index.htm",
+    "country": "AR",
+    "country_name_en": "Argentina",
+    "country_name_zh": "阿根廷",
+    "name_original": "Dirección Nacional de Migraciones",
+    "name_zh": "阿根廷国家移民局",
+    "policy_categories": [
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ar/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ar/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.migraciones.gob.ar/radex/archivos/guia-radex.pdf",
+    "country": "AR",
+    "country_name_en": "Argentina",
+    "country_name_zh": "阿根廷",
+    "name_original": "Dirección Nacional de Migraciones — Guía RaDEX",
+    "name_zh": "阿根廷国家移民局：RaDEX 居留申请指南电影业段",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ar/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ar/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.migraciones.gob.ar/pdf_varios/residencias/40163-2007.pdf",
+    "country": "AR",
+    "country_name_en": "Argentina",
+    "country_name_zh": "阿根廷",
+    "name_original": "Dirección Nacional de Migraciones — Disposición 40163/2007",
+    "name_zh": "阿根廷国家移民局：电影业临时居留第40163/2007号规定",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ar/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ar/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.oesterreich.gv.at/",
+    "country": "AT",
+    "country_name_en": "Austria",
+    "country_name_zh": "奥地利",
+    "name_original": "oesterreich.gv.at – Austrian government portal",
+    "name_zh": "奥地利政府服务门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/at/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/at/",
+    "source_language": "de,en"
+  },
+  {
+    "base_url": "https://www.bmi.gv.at/",
+    "country": "AT",
+    "country_name_en": "Austria",
+    "country_name_zh": "奥地利",
+    "name_original": "Bundesministerium für Inneres",
+    "name_zh": "奥地利联邦内政部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/at/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/at/",
+    "source_language": "de,en"
+  },
+  {
+    "base_url": "https://www.ris.bka.gv.at/",
+    "country": "AT",
+    "country_name_en": "Austria",
+    "country_name_zh": "奥地利",
+    "name_original": "Rechtsinformationssystem des Bundes — Staatsbürgerschaftsgesetz",
+    "name_zh": "奥地利联邦法律信息系统国籍法",
+    "policy_categories": [
+      "nationality",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/at/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/at/",
+    "source_language": "de"
+  },
+  {
+    "base_url": "https://www.migration.gv.at/",
+    "country": "AT",
+    "country_name_en": "Austria",
+    "country_name_zh": "奥地利",
+    "name_original": "Migration.gv.at – Austrian migration platform",
+    "name_zh": "奥地利联邦移民信息门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/at/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/at/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.parlament.gv.at/gegenstand/XXVII/I/1528",
+    "country": "AT",
+    "country_name_en": "Austria",
+    "country_name_zh": "奥地利",
+    "name_original": "Parlament Österreich - AuslBG amendment 1528 d.B., XXVII. GP",
+    "name_zh": "奥地利议会：外国人就业法2022年蓝卡修法",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/at/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/at/",
+    "source_language": "de"
+  },
+  {
+    "base_url": "https://immi.homeaffairs.gov.au/",
+    "country": "AU",
+    "country_name_en": "Australia",
+    "country_name_zh": "澳大利亚",
+    "name_original": "Department of Home Affairs",
+    "name_zh": "澳大利亚内政部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/au/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/au/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.anmac.org.au/",
+    "country": "AU",
+    "country_name_en": "Australia",
+    "country_name_zh": "澳大利亚",
+    "name_original": "Australian Nursing & Midwifery Accreditation Council - migration assessment",
+    "name_zh": "澳大利亚护理与助产认证委员会：迁移评估",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/au/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/au/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://ministers.education.gov.au/",
+    "country": "AU",
+    "country_name_en": "Australia",
+    "country_name_zh": "澳大利亚",
+    "name_original": "Ministers' Media Centre — Department of Education",
+    "name_zh": "澳大利亚教育部部长媒体中心",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/au/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/au/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.abs.gov.au/statistics/classifications/anzsco-australian-and-new-zealand-standard-classification-occupations/2022",
+    "country": "AU",
+    "country_name_en": "Australia",
+    "country_name_zh": "澳大利亚",
+    "name_original": "Australian Bureau of Statistics - ANZSCO 2022",
+    "name_zh": "澳大利亚统计局：ANZSCO 2022分类及官方对照",
+    "policy_categories": [
+      "cross_cutting",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/au/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/au/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.legislation.gov.au/F2024L01620/latest/text",
+    "country": "AU",
+    "country_name_en": "Australia",
+    "country_name_zh": "澳大利亚",
+    "name_original": "Federal Register of Legislation - LIN 24/089",
+    "name_zh": "澳大利亚联邦法律登记库：CSOL指定文书",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/au/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/au/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.acs.org.au/",
+    "country": "AU",
+    "country_name_en": "Australia",
+    "country_name_zh": "澳大利亚",
+    "name_original": "Australian Computer Society - migration skills assessment",
+    "name_zh": "澳大利亚计算机协会：迁移技能评估",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/au/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/au/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/public-policy-competitiveness-economy/c44.html",
+    "country": "CA",
+    "country_name_en": "Canada",
+    "country_name_zh": "加拿大",
+    "name_original": "Immigration, Refugees and Citizenship Canada",
+    "name_zh": "加拿大IRCC：博士后C44",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ca/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ca/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/exemption-codes/canadian-interests-reciprocal-employment-academic-exchanges-r205-b-exemption-code-c22.html",
+    "country": "CA",
+    "country_name_en": "Canada",
+    "country_name_zh": "加拿大",
+    "name_original": "Immigration, Refugees and Citizenship Canada",
+    "name_zh": "加拿大IRCC：学术交流C22",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ca/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ca/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/exemption-codes/public-policy-competitiveness-economy.html",
+    "country": "CA",
+    "country_name_en": "Canada",
+    "country_name_zh": "加拿大",
+    "name_original": "Immigration, Refugees and Citizenship Canada",
+    "name_zh": "加拿大IRCC：学术豁免代码目录",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ca/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ca/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/public-policy-competitiveness-economy/c52.html",
+    "country": "CA",
+    "country_name_en": "Canada",
+    "country_name_zh": "加拿大",
+    "name_original": "Immigration, Refugees and Citizenship Canada",
+    "name_zh": "加拿大IRCC：研究奖项C52",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ca/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ca/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.canada.ca/en/immigration-refugees-citizenship.html",
+    "country": "CA",
+    "country_name_en": "Canada",
+    "country_name_zh": "加拿大",
+    "name_original": "Immigration, Refugees and Citizenship Canada",
+    "name_zh": "加拿大移民、难民及公民部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ca/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ca/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.ch.ch/",
+    "country": "CH",
+    "country_name_en": "Switzerland",
+    "country_name_zh": "瑞士",
+    "name_original": "ch.ch – Swiss government information",
+    "name_zh": "瑞士政府信息门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ch/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ch/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.sem.admin.ch/",
+    "country": "CH",
+    "country_name_en": "Switzerland",
+    "country_name_zh": "瑞士",
+    "name_original": "State Secretariat for Migration",
+    "name_zh": "瑞士联邦移民秘书处",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ch/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ch/",
+    "source_language": "de,en"
+  },
+  {
+    "base_url": "https://mv.gov.cz/",
+    "country": "CZ",
+    "country_name_en": "Czechia",
+    "country_name_zh": "捷克",
+    "name_original": "Ministry of the Interior",
+    "name_zh": "捷克内政部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/cz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/cz/",
+    "source_language": "cs,en"
+  },
+  {
+    "base_url": "https://ipc.gov.cz/",
+    "country": "CZ",
+    "country_name_en": "Czechia",
+    "country_name_zh": "捷克",
+    "name_original": "Ministry of the Interior – Information Portal for Foreigners",
+    "name_zh": "捷克内政部外国人信息门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/cz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/cz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://e-sbirka.gov.cz/",
+    "country": "CZ",
+    "country_name_en": "Czechia",
+    "country_name_zh": "捷克",
+    "name_original": "e-Sbírka — Ministerstvo vnitra České republiky",
+    "name_zh": "捷克内政部电子法律公报",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/cz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/cz/",
+    "source_language": "cs"
+  },
+  {
+    "base_url": "https://mpsv.gov.cz/",
+    "country": "CZ",
+    "country_name_en": "Czechia",
+    "country_name_zh": "捷克",
+    "name_original": "Ministerstvo práce a sociálních věcí",
+    "name_zh": "捷克劳动与社会事务部",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/cz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/cz/",
+    "source_language": "cs"
+  },
+  {
+    "base_url": "https://portal.gov.cz/",
+    "country": "CZ",
+    "country_name_en": "Czechia",
+    "country_name_zh": "捷克",
+    "name_original": "Public Administration Portal",
+    "name_zh": "捷克国家公共行政门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/cz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/cz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.gesetze-im-internet.de/beschv_2013/__6.html",
+    "country": "DE",
+    "country_name_en": "Germany",
+    "country_name_zh": "德国",
+    "name_original": "Bundesministerium der Justiz und Bundesamt für Justiz",
+    "name_zh": "德国就业条例第6条：ICT经验路线",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/de/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/de/",
+    "source_language": "de"
+  },
+  {
+    "base_url": "https://www.gesetze-im-internet.de/aufenthg_2004/",
+    "country": "DE",
+    "country_name_en": "Germany",
+    "country_name_zh": "德国",
+    "name_original": "Bundesministerium der Justiz und Bundesamt für Justiz",
+    "name_zh": "德国联邦司法部门",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/de/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/de/",
+    "source_language": "de"
+  },
+  {
+    "base_url": "https://www.gesetze-im-internet.de/stag/",
+    "country": "DE",
+    "country_name_en": "Germany",
+    "country_name_zh": "德国",
+    "name_original": "Bundesministerium der Justiz und Bundesamt für Justiz",
+    "name_zh": "德国联邦司法部门",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/de/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/de/",
+    "source_language": "de"
+  },
+  {
+    "base_url": "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/zuwandererdrittstaaten-node.html",
+    "country": "DE",
+    "country_name_en": "Germany",
+    "country_name_zh": "德国",
+    "name_original": "Bundesamt für Migration und Flüchtlinge",
+    "name_zh": "德国联邦移民与难民局",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/de/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/de/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://nyidanmark.dk/en-gb/you-want-to-apply/work/",
+    "country": "DK",
+    "country_name_en": "Denmark",
+    "country_name_zh": "丹麦",
+    "name_original": "Danish Agency for International Recruitment and Integration (SIRI)",
+    "name_zh": "丹麦国际招聘与融合局（SIRI）",
+    "policy_categories": [
+      "border_entry",
+      "cross_cutting",
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/dk/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/dk/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.nyidanmark.dk/en-GB",
+    "country": "DK",
+    "country_name_en": "Denmark",
+    "country_name_zh": "丹麦",
+    "name_original": "Danish Agency for International Recruitment and Integration (SIRI)",
+    "name_zh": "丹麦国际招聘与融合局（SIRI）",
+    "policy_categories": [
+      "border_entry",
+      "cross_cutting",
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/dk/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/dk/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://uim.dk/statsborgerskab/",
+    "country": "DK",
+    "country_name_en": "Denmark",
+    "country_name_zh": "丹麦",
+    "name_original": "Udlændinge- og Integrationsministeriet",
+    "name_zh": "丹麦移民与融合部",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/dk/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/dk/",
+    "source_language": "da"
+  },
+  {
+    "base_url": "https://nyidanmark.dk/en-GB",
+    "country": "DK",
+    "country_name_en": "Denmark",
+    "country_name_zh": "丹麦",
+    "name_original": "Danish Immigration Service",
+    "name_zh": "丹麦移民局",
+    "policy_categories": [
+      "border_entry",
+      "cross_cutting",
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/dk/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/dk/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://repositorio.mjusticia.gob.es/es/Lists/RepoListProcedures/DispForm.aspx?ID=420",
+    "country": "ES",
+    "country_name_en": "Spain",
+    "country_name_zh": "西班牙",
+    "name_original": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+    "name_zh": "西班牙司法主管部门",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/es/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/es/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.mjusticia.gob.es/es/ciudadania/tramites/nacionalidad-residencia",
+    "country": "ES",
+    "country_name_en": "Spain",
+    "country_name_zh": "西班牙",
+    "name_original": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+    "name_zh": "西班牙司法主管部门",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/es/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/es/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.boe.es/",
+    "country": "ES",
+    "country_name_en": "Spain",
+    "country_name_zh": "西班牙",
+    "name_original": "Agencia Estatal Boletín Oficial del Estado",
+    "name_zh": "西班牙国家官方公报局（BOE）",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/es/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/es/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763",
+    "country": "ES",
+    "country_name_en": "Spain",
+    "country_name_zh": "西班牙",
+    "name_original": "Agencia Estatal Boletín Oficial del Estado",
+    "name_zh": "西班牙国家官方公报局（BOE）",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/es/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/es/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.sepe.es/dam/jcr:b379e2c6-fcac-4aef-8c55-f3b4f35c2b4d/catalogo-ocupaciones-dificil-cobertura-4T26.pdf",
+    "country": "ES",
+    "country_name_en": "Spain",
+    "country_name_zh": "西班牙",
+    "name_original": "Servicio Público de Empleo Estatal",
+    "name_zh": "西班牙国家就业服务局：2026年第四季度难填职业目录",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/es/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/es/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.boe.es/eli/es/l/2013/09/27/14/con",
+    "country": "ES",
+    "country_name_en": "Spain",
+    "country_name_zh": "西班牙",
+    "name_original": "Unidad de Grandes Empresas y Colectivos Estratégicos",
+    "name_zh": "西班牙大型企业及战略群体办理单位",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/es/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/es/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://www.boe.es/eli/es/rd/2024/11/19/1155/con",
+    "country": "ES",
+    "country_name_en": "Spain",
+    "country_name_zh": "西班牙",
+    "name_original": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+    "name_zh": "西班牙融合、社会保障与移民部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/es/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/es/",
+    "source_language": "es"
+  },
+  {
+    "base_url": "https://um.fi/visa-to-visit-finland",
+    "country": "FI",
+    "country_name_en": "Finland",
+    "country_name_zh": "芬兰",
+    "name_original": "Ministry for Foreign Affairs",
+    "name_zh": "芬兰外交部",
+    "policy_categories": [
+      "border_entry",
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fi/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fi/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.finlex.fi/fi/lainsaadanto/2004/301",
+    "country": "FI",
+    "country_name_en": "Finland",
+    "country_name_zh": "芬兰",
+    "name_original": "Finlex — Ulkomaalaislaki 301/2004",
+    "name_zh": "芬兰法律数据库：第301/2004号外国人法现行本",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fi/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fi/",
+    "source_language": "fi"
+  },
+  {
+    "base_url": "https://migri.fi/en/sitemap",
+    "country": "FI",
+    "country_name_en": "Finland",
+    "country_name_zh": "芬兰",
+    "name_original": "Finnish Immigration Service",
+    "name_zh": "芬兰移民局",
+    "policy_categories": [
+      "border_entry",
+      "cross_cutting",
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fi/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fi/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://bofip.impots.gouv.fr/bofip/13996-PGP.html/identifiant=BOI-TPS-EMOE-20230705",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "BOFiP — BOI-TPS-EMOE",
+    "name_zh": "法国公共财政总局：雇用外国劳动力税务指引",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N110",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "Ministère de l’Intérieur",
+    "name_zh": "法国内政部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://www.immigration.interieur.gouv.fr/limmigration-en-france/sejour-des-etrangers/liste-des-metiers-en-tension-pour-travailleurs-etrangers",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "Ministère de l’Intérieur — métiers en tension",
+    "name_zh": "法国内政部紧缺职业说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/N111",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "Ministère de l’Intérieur / Ministère de la Justice",
+    "name_zh": "法国内政部／司法部",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://code.travail.gouv.fr/code-du-travail/r5221-2",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "Code du travail numérique — Article R5221-2",
+    "name_zh": "法国劳动部数字劳动法典：第R5221-2条",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051643488",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "Légifrance — Arrêté du 21 mai 2025",
+    "name_zh": "法国法律公布平台：2025年5月21日紧缺职业法令",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053963834",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "Légifrance — Code du travail, article R5221-2",
+    "name_zh": "法国法律门户：劳动法典第R5221-2条",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049052698",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "Légifrance — CESEDA, article L421-14",
+    "name_zh": "法国法律门户：外国人入境居留和庇护法典第L421-14条",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042772058/",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "Légifrance — CESEDA, articles L436-10 à L436-13",
+    "name_zh": "法国法律门户：雇用外籍人员税的适用范围和豁免",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://www.rhone.gouv.fr/contenu/telechargement/64202/433252/file/Arr%C3%AAt%C3%A9%20MET%2022.05.2025.pdf",
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "name_original": "Préfecture du Rhône — republication du Journal officiel",
+    "name_zh": "法国罗讷省政府转载：2025年5月21日紧缺职业法令",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/fr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/fr/",
+    "source_language": "fr"
+  },
+  {
+    "base_url": "https://www.gov.uk/browse/visas-immigration",
+    "country": "GB",
+    "country_name_en": "United Kingdom",
+    "country_name_zh": "英国",
+    "name_original": "Home Office",
+    "name_zh": "英国内政部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/gb/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/gb/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://migration.gov.gr/en/golden-visa/",
+    "country": "GR",
+    "country_name_en": "Greece",
+    "country_name_zh": "希腊",
+    "name_original": "Ministry of Migration and Asylum",
+    "name_zh": "希腊移民与庇护部",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/gr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/gr/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://migration.gov.gr/en/migration-policy/metanasteusi-stin-ellada/katigories-adeion-diamonis-politon-triton-choron-dikaiologitika%e2%80%8b/",
+    "country": "GR",
+    "country_name_en": "Greece",
+    "country_name_zh": "希腊",
+    "name_original": "Ministry of Migration and Asylum",
+    "name_zh": "希腊移民与庇护部",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/gr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/gr/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://migration.gov.gr/nomothesia-1-2/kodikas-metanasteysis/",
+    "country": "GR",
+    "country_name_en": "Greece",
+    "country_name_zh": "希腊",
+    "name_original": "Υπουργείο Μετανάστευσης και Ασύλου",
+    "name_zh": "希腊移民与庇护部",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/gr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/gr/",
+    "source_language": "el"
+  },
+  {
+    "base_url": "https://migration.gov.gr/wp-content/uploads/2026/06/ΦΕΚ-Α-90-Ν.-5307-2026-ΓΙΑ-ΤΗΝ-ΕΦΑΡΜΟΓΗ-ΤΟΥ-ΣΥΜΦΩΝΟΥ-ΓΙΑ-ΤΟ-ΑΣΥΛΟ-ΚΑΙ-ΤΗ-ΜΕΤΑΝΑΣΤΕΥΣΗ.pdf",
+    "country": "GR",
+    "country_name_en": "Greece",
+    "country_name_zh": "希腊",
+    "name_original": "Υπουργείο Μετανάστευσης και Ασύλου — Νόμος 5307/2026, ΦΕΚ Α΄ 90",
+    "name_zh": "希腊移民与庇护部转载：第5307/2026号法律公报",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/gr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/gr/",
+    "source_language": "el"
+  },
+  {
+    "base_url": "https://www.talentlist.gov.hk/en/talentlist.html",
+    "country": "HK",
+    "country_name_en": "Hong Kong",
+    "country_name_zh": "香港",
+    "name_original": "Hong Kong Talent List",
+    "name_zh": "香港人才清单",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/hk/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/hk/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.itc.gov.hk/en/doc/techtas/TechTAS_Application_guide_01_Eng.pdf",
+    "country": "HK",
+    "country_name_en": "Hong Kong",
+    "country_name_zh": "香港",
+    "name_original": "Innovation and Technology Commission",
+    "name_zh": "香港创新科技署",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/hk/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/hk/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.gov.hk/en/residents/immigration/nonpermanent/applyextensionstay/index.htm",
+    "country": "HK",
+    "country_name_en": "Hong Kong",
+    "country_name_zh": "香港",
+    "name_original": "Immigration Department of the Hong Kong Special Administrative Region",
+    "name_zh": "香港特别行政区入境事务处",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/hk/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/hk/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immd.gov.hk/eng/services/chinese_nationality.html",
+    "country": "HK",
+    "country_name_en": "Hong Kong",
+    "country_name_zh": "香港",
+    "name_original": "Immigration Department of the Hong Kong Special Administrative Region",
+    "name_zh": "香港特别行政区入境事务处",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/hk/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/hk/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immd.gov.hk/eng/services/index.html",
+    "country": "HK",
+    "country_name_en": "Hong Kong",
+    "country_name_zh": "香港",
+    "name_original": "Immigration Department of the Hong Kong Special Administrative Region",
+    "name_zh": "香港特别行政区入境事务处",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/hk/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/hk/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/",
+    "country": "IE",
+    "country_name_en": "Ireland",
+    "country_name_zh": "爱尔兰",
+    "name_original": "Department of Enterprise, Tourism and Employment",
+    "name_zh": "爱尔兰企业、旅游与就业部",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ie/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ie/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://ipo.irishimmigration.ie/",
+    "country": "IE",
+    "country_name_en": "Ireland",
+    "country_name_zh": "爱尔兰",
+    "name_original": "International Protection Office",
+    "name_zh": "爱尔兰国际保护办公室",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ie/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ie/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.irishimmigration.ie/",
+    "country": "IE",
+    "country_name_en": "Ireland",
+    "country_name_zh": "爱尔兰",
+    "name_original": "Immigration Service Delivery",
+    "name_zh": "爱尔兰移民服务处",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/ie/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/ie/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://island.is/en/apply-for-a-work-permit",
+    "country": "IS",
+    "country_name_en": "Iceland",
+    "country_name_zh": "冰岛",
+    "name_original": "Directorate of Labour",
+    "name_zh": "冰岛劳动局",
+    "policy_categories": [
+      "border_entry",
+      "cross_cutting",
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/is/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/is/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://island.is/en/o/directorate-of-immigration",
+    "country": "IS",
+    "country_name_en": "Iceland",
+    "country_name_zh": "冰岛",
+    "name_original": "Directorate of Immigration",
+    "name_zh": "冰岛移民局",
+    "policy_categories": [
+      "border_entry",
+      "cross_cutting",
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/is/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/is/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://investorvisa.mise.gov.it/index.php/en/",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero delle Imprese e del Made in Italy",
+    "name_zh": "意大利企业与意大利制造部",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.mimit.gov.it/it/impresa/competitivita-e-nuove-imprese/start-up-innovative/programmi",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero delle Imprese e del Made in Italy",
+    "name_zh": "意大利企业与意大利制造部",
+    "policy_categories": [
+      "cross_cutting"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://www.gazzettaufficiale.it/eli/gu/2024/04/04/79/sg/pdf",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Gazzetta Ufficiale della Repubblica Italiana",
+    "name_zh": "意大利共和国官方公报",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://libertaciviliimmigrazione.dlci.interno.gov.it/la-carta-blu-ue-art-27quater-dlgs-28698-ingresso-lavoratori-altamente-qualificati",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero dell'Interno",
+    "name_zh": "意大利内政部",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://www.interno.gov.it/it/temi/immigrazione-e-asilo/modalita-dingresso/visto-e-permesso-soggiorno",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero dell'Interno",
+    "name_zh": "意大利内政部",
+    "policy_categories": [
+      "cross_cutting",
+      "immigration_procedure",
+      "nationality",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://www.poliziadistato.it/articolo/dichiarazione-di-presenza-per-cittadini-stranieri",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero dell'Interno",
+    "name_zh": "意大利内政部",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://www.portaleimmigrazione.it/ITA/percittadiniextracomunitari.html",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero dell'Interno",
+    "name_zh": "意大利内政部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://www.lavoro.gov.it/temi-e-priorita/immigrazione/focus-on/ingresso-e-soggiorno-per-lavoro-in-italia/pagine/circolari-e-disposizioni-attuative",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero del Lavoro e delle Politiche Sociali",
+    "name_zh": "意大利劳动与社会政策部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://www.normattiva.it/uri-res/N2Ls?urn%3Anir%3Astato%3Adecreto.legislativo%3A1998-07-25%3B286=",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Normattiva — banca dati normativa",
+    "name_zh": "意大利国家法规数据库 Normattiva",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://www.normattiva.it/eli/id/1992/02/15/092G0162/CONSOLIDATED",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Normattiva — banca dati normativa sulla cittadinanza",
+    "name_zh": "意大利国家法规数据库——国籍法",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://vistoperitalia.esteri.it/",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero degli Affari Esteri e della Cooperazione Internazionale",
+    "name_zh": "意大利外交与国际合作部",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://www.esteri.it/en/servizi-consolari-e-visti/italiani-all-estero/cittadinanza/riacquisto-della-cittadinanza/",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero degli Affari Esteri e della Cooperazione Internazionale",
+    "name_zh": "意大利外交与国际合作部",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.esteri.it/mae/normative/Normativa_Consolare/Visti/Decreto_Interministeriale_850_11-5-2011.pdf",
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "name_original": "Ministero degli Affari Esteri e della Cooperazione Internazionale",
+    "name_zh": "意大利外交与国际合作部",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/it/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/it/",
+    "source_language": "it"
+  },
+  {
+    "base_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000147",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "e-Gov 法令検索 API",
+    "name_zh": "e-Gov 现行法令 API",
+    "policy_categories": [
+      "border_entry",
+      "cross_cutting",
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.mofa.go.jp/mofaj/toko/visa/index.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "ビザ（査証）",
+    "name_zh": "入境签证",
+    "policy_categories": [
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.moj.go.jp/isa/immigration/index.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "出入国手続",
+    "name_zh": "出入境手续",
+    "policy_categories": [
+      "border_entry",
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.moj.go.jp/MINJI/kokuseki.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "国籍",
+    "name_zh": "国籍与归化",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.moj.go.jp/isa/applications/index.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "在留手続・主要制度",
+    "name_zh": "在留手续与主要制度",
+    "policy_categories": [
+      "cross_cutting",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.moj.go.jp/isa/applications/procedures/index.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "手続の種類から探す",
+    "name_zh": "按在留手续查找",
+    "policy_categories": [
+      "immigration_procedure",
+      "permanent_residence"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.moj.go.jp/isa/applications/status/index.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "在留資格から探す",
+    "name_zh": "按在留资格查找",
+    "policy_categories": [
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.maff.go.jp/j/shokusan/gaisyoku/gaikokujinzai/",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "農林水産省",
+    "name_zh": "日本农林水产省",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.ny.us.emb-japan.go.jp/itpr_en/visafaq.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "Consulate-General of Japan in New York — transit visa guidance",
+    "name_zh": "日本驻纽约总领事馆——过境签证说明",
+    "policy_categories": [
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50_00002.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "特別高度人材・未来創造人材制度",
+    "name_zh": "特别高度人才与未来创造人才制度",
+    "policy_categories": [
+      "cross_cutting"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.moj.go.jp/isa/applications/status/designatedactivities10_00001.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "特定活動（デジタルノマド）",
+    "name_zh": "特定活动（数字游民）",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.moj.go.jp/isa/refugee/index.html",
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "name_original": "難民の認定等",
+    "name_zh": "难民认定及补充保护",
+    "policy_categories": [
+      "protection"
+    ],
+    "runwhere_country_url": "https://runwhere.org/jp/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/jp/",
+    "source_language": "ja"
+  },
+  {
+    "base_url": "https://www.hikorea.go.kr/",
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "name_original": "법무부 하이코리아",
+    "name_zh": "韩国法务部 HiKorea",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/kr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/kr/",
+    "source_language": "ko"
+  },
+  {
+    "base_url": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_GB_CD=BS10&BBS_SEQ=1&NTCCTT_SEQ=1062&page=1",
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "name_original": "법무부 하이코리아",
+    "name_zh": "韩国法务部 HiKorea",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/kr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/kr/",
+    "source_language": "ko"
+  },
+  {
+    "base_url": "https://www.hikorea.go.kr/info/InfoDatail.pt?CAT_SEQ=200&PARENT_ID=148",
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "name_original": "법무부 하이코리아 — 국적",
+    "name_zh": "韩国法务部 HiKorea — 国籍",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/kr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/kr/",
+    "source_language": "ko"
+  },
+  {
+    "base_url": "https://www.hikorea.go.kr/info/InfoDatail.pt?CAT_SEQ=212&PARENT_ID=151",
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "name_original": "법무부 하이코리아 — 국적취득·선택·상실·회복",
+    "name_zh": "韩国法务部 HiKorea — 国籍取得、选择、丧失与恢复",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/kr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/kr/",
+    "source_language": "ko"
+  },
+  {
+    "base_url": "https://www.hikorea.go.kr/info/InfoDatail.pt?CAT_SEQ=176&PARENT_ID=139",
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "name_original": "법무부 하이코리아 — 체류절차",
+    "name_zh": "韩国法务部 HiKorea — 居留手续",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/kr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/kr/",
+    "source_language": "ko"
+  },
+  {
+    "base_url": "https://www.hikorea.go.kr/info/InfoDatail.pt?CAT_SEQ=191&PARENT_ID=144",
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "name_original": "법무부 하이코리아 — 체류자격부여",
+    "name_zh": "韩国法务部 HiKorea — 居留资格赋予",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/kr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/kr/",
+    "source_language": "ko"
+  },
+  {
+    "base_url": "https://www.immigration.go.kr/bbs/immigration_eng/230/454086/download.do",
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "name_original": "법무부 출입국·외국인정책본부",
+    "name_zh": "韩国法务部出入境·外国人政策本部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/kr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/kr/",
+    "source_language": "ko"
+  },
+  {
+    "base_url": "https://www.visa.go.kr/",
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "name_original": "법무부 대한민국 비자포털",
+    "name_zh": "韩国法务部签证门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/kr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/kr/",
+    "source_language": "ko"
+  },
+  {
+    "base_url": "https://www.visa.go.kr/openPage.do?MENU_ID=10105",
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "name_original": "법무부 대한민국 비자포털 — 신청 및 사증발급인정 절차",
+    "name_zh": "韩国法务部签证门户 — 申请与签证签发认定书流程",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/kr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/kr/",
+    "source_language": "ko"
+  },
+  {
+    "base_url": "https://rpt.talentcorp.com.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "TalentCorp – Residence Pass-Talent",
+    "name_zh": "马来西亚人力资源部所属TalentCorp人才居留门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.malaysia.gov.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Malaysia Government Portal",
+    "name_zh": "马来西亚国家政府门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://rai.malaysia.gov.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Malaysia Government Portal – Non-Citizen Services",
+    "name_zh": "马来西亚国家政府非公民服务门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://jpn.gov.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "National Registration Department",
+    "name_zh": "马来西亚国民登记局",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://lom.agc.gov.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Attorney General’s Chambers — Laws of Malaysia",
+    "name_zh": "马来西亚总检察署国家法律门户",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.mdec.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Malaysia Digital Economy Corporation",
+    "name_zh": "马来西亚数字经济机构",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.mdec.my/expats-announcements/enhanced-de-rantau-nomad-pass-framework-and-temporary-closure-of-new-application-submissions",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Malaysia Digital Economy Corporation — DE Rantau Nomad Pass transition announcement",
+    "name_zh": "马来西亚数字经济机构：数字游民通行证新版和暂停受理公告",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.mdec.my/api/media/file/Enhanced-DERantau-Pass%20Framework-FAQ-v1_%20NM.pdf",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Malaysia Digital Economy Corporation — Enhanced DE Rantau Nomad Pass Framework FAQ",
+    "name_zh": "马来西亚数字经济机构：数字游民通行证新版过渡说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Malaysia Digital Economy Corporation — DE Rantau Pass FAQ version 11",
+    "name_zh": "马来西亚数字经济机构：数字游民通行证第11版说明",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.motac.gov.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Ministry of Tourism, Arts and Culture",
+    "name_zh": "马来西亚旅游、艺术及文化部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.mm2h.gov.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Ministry of Tourism, Arts and Culture – MM2H",
+    "name_zh": "马来西亚旅游、艺术及文化部第二家园门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.imi.gov.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Malaysian Immigration Department",
+    "name_zh": "马来西亚移民局",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://esd.imi.gov.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Immigration Department – Expatriate Services Division",
+    "name_zh": "马来西亚移民局外籍人员服务处",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://imigresen-online.imi.gov.my/",
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "name_original": "Immigration Department – PVIP official FAQ",
+    "name_zh": "马来西亚移民局高级签证计划资料",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/my/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/my/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://ind.nl/en/dutch-citizenship",
+    "country": "NL",
+    "country_name_en": "Netherlands",
+    "country_name_zh": "荷兰",
+    "name_original": "Immigratie- en Naturalisatiedienst",
+    "name_zh": "荷兰移民与归化局（IND）",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nl/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nl/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://ind.nl/en/residence-permits",
+    "country": "NL",
+    "country_name_en": "Netherlands",
+    "country_name_zh": "荷兰",
+    "name_original": "Immigratie- en Naturalisatiedienst",
+    "name_zh": "荷兰移民与归化局（IND）",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nl/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nl/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.euraxess.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "EURAXESS Norway – national research mobility guidance",
+    "name_zh": "EURAXESS Norway——挪威国家科研流动说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://lovdata.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Lovdata – Norwegian national Immigration Act and Regulations",
+    "name_zh": "Lovdata挪威国家移民法律与法规原文",
+    "policy_categories": [
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "no"
+  },
+  {
+    "base_url": "https://www.bufdir.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Barne-, ungdoms- og familiedirektoratet – Når adoptivbarnet kommer til Norge",
+    "name_zh": "挪威儿童、青年与家庭事务局——收养儿童抵挪说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "no"
+  },
+  {
+    "base_url": "https://www.arbeidstilsynet.no/en/pay-and-engagement-of-employees/posted-workers",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Norwegian Labour Inspection Authority — posted workers",
+    "name_zh": "挪威劳动监察局派遣员工说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://info.altinn.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Altinn – national employment guidance",
+    "name_zh": "挪威国家企业门户Altinn就业说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.skatteetaten.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "The Norwegian Tax Administration – children in the National Population Register",
+    "name_zh": "挪威国家税务机关——儿童人口登记说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.sua.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Service Centre for Foreign Workers (SUA) – joint national guidance",
+    "name_zh": "挪威外国劳动者联合服务门户（SUA）",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.regjeringen.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Government of Norway – national immigration publications",
+    "name_zh": "挪威政府国家级移民政策出版物",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en,no"
+  },
+  {
+    "base_url": "https://www.une.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Immigration Appeals Board (UNE)",
+    "name_zh": "挪威移民上诉委员会（UNE）",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.udiregelverk.no/en/documents/udi-guidelines/udi-2013-007/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Norwegian Directorate of Immigration — applying from Norway guideline",
+    "name_zh": "挪威移民局境内申请指引",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.udi.no/skal-fornye/arbeidsinnvandring/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Utlendingsdirektoratet – arbeidsinnvandring fornyelse",
+    "name_zh": "挪威移民局工作居留续期挪威文说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "no"
+  },
+  {
+    "base_url": "https://www.udi.no/svarsider/svarside-faglaert/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Utlendingsdirektoratet – vanlige spørsmål om faglærte",
+    "name_zh": "挪威移民局技术人才常见问题",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "no"
+  },
+  {
+    "base_url": "https://www.udiregelverk.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "UDI Regulations — skilled worker guideline",
+    "name_zh": "挪威移民局规则门户——技术人才指南",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en,no"
+  },
+  {
+    "base_url": "https://www.udi.no/en/want-to-apply/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Norwegian Directorate of Immigration (UDI)",
+    "name_zh": "挪威移民局（UDI）",
+    "policy_categories": [
+      "border_entry",
+      "cross_cutting",
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.nyinorge.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Directorate of Integration and Diversity (IMDi) – New in Norway",
+    "name_zh": "挪威融入与多样性局（IMDi）新到挪威门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.politiet.no/en/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Norwegian Police – national residence card guidance",
+    "name_zh": "挪威警方全国居留卡英文说明",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.politiet.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Politiet – nasjonal informasjon om oppholdskort",
+    "name_zh": "挪威警方全国居留卡说明",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "no"
+  },
+  {
+    "base_url": "https://studyinnorway.no/",
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "name_original": "Norwegian Directorate for Higher Education and Skills – Study in Norway",
+    "name_zh": "挪威高等教育与技能局国家留学门户",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/no/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/no/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-21.pdf",
+    "country": "NZ",
+    "country_name_en": "New Zealand",
+    "country_name_zh": "新西兰",
+    "name_original": "Immigration New Zealand",
+    "name_zh": "新西兰SMC 2026-21修订通告",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immigration.govt.nz/opsmanual/90268.htm",
+    "country": "NZ",
+    "country_name_en": "New Zealand",
+    "country_name_zh": "新西兰",
+    "name_original": "Immigration New Zealand",
+    "name_zh": "新西兰SMC技工技术员附录23",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/",
+    "country": "NZ",
+    "country_name_en": "New Zealand",
+    "country_name_zh": "新西兰",
+    "name_original": "Department of Internal Affairs",
+    "name_zh": "新西兰内政部",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immigration.govt.nz/work/visas-for-working-in-new-zealand/",
+    "country": "NZ",
+    "country_name_en": "New Zealand",
+    "country_name_zh": "新西兰",
+    "name_original": "Immigration New Zealand",
+    "name_zh": "新西兰移民局",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immigration.govt.nz/work/requirements-for-work-visas/green-list-occupations-qualifications-and-skills/check-if-you-need-an-international-qualification-assessment/",
+    "country": "NZ",
+    "country_name_en": "New Zealand",
+    "country_name_zh": "新西兰",
+    "name_original": "Immigration New Zealand - Green List IQA context",
+    "name_zh": "新西兰移民局：绿名单学历评估背景",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immigration.govt.nz/_resources/themes/app/dist/app.js?m=1793043258",
+    "country": "NZ",
+    "country_name_en": "New Zealand",
+    "country_name_zh": "新西兰",
+    "name_original": "Immigration New Zealand - Green List technical carrier discovery",
+    "name_zh": "新西兰移民局：绿名单技术载体定位",
+    "policy_categories": [
+      "cross_cutting"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immigration.govt.nz/_list-collection-search/api/as/v1/engines/--engine--/search.json",
+    "country": "NZ",
+    "country_name_en": "New Zealand",
+    "country_name_zh": "新西兰",
+    "name_original": "Immigration New Zealand - bounded anonymous Green List records",
+    "name_zh": "新西兰移民局：绿名单有限匿名记录",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immigration.govt.nz/work/requirements-for-work-visas/green-list-occupations-qualifications-and-skills/green-list-roles-jobs-we-need-people-for-in-new-zealand/",
+    "country": "NZ",
+    "country_name_en": "New Zealand",
+    "country_name_zh": "新西兰",
+    "name_original": "Immigration New Zealand - Green List roles",
+    "name_zh": "新西兰移民局：绿名单职业",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/nz/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/nz/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1981-34536975",
+    "country": "PT",
+    "country_name_en": "Portugal",
+    "country_name_zh": "葡萄牙",
+    "name_original": "Diário da República",
+    "name_zh": "葡萄牙共和国官方公报",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/pt/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/pt/",
+    "source_language": "pt"
+  },
+  {
+    "base_url": "https://files.diariodarepublica.pt/1s/2025/02/03100/0000600014.pdf",
+    "country": "PT",
+    "country_name_en": "Portugal",
+    "country_name_zh": "葡萄牙",
+    "name_original": "Diário da República",
+    "name_zh": "葡萄牙共和国官方公报",
+    "policy_categories": [
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/pt/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/pt/",
+    "source_language": "pt"
+  },
+  {
+    "base_url": "https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf",
+    "country": "PT",
+    "country_name_en": "Portugal",
+    "country_name_zh": "葡萄牙",
+    "name_original": "Diário da República",
+    "name_zh": "葡萄牙共和国官方公报",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/pt/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/pt/",
+    "source_language": "pt"
+  },
+  {
+    "base_url": "https://files.dre.pt/1s/2022/08/16400/0000200137.pdf",
+    "country": "PT",
+    "country_name_en": "Portugal",
+    "country_name_zh": "葡萄牙",
+    "name_original": "Diário da República",
+    "name_zh": "葡萄牙共和国官方公报",
+    "policy_categories": [
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/pt/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/pt/",
+    "source_language": "pt"
+  },
+  {
+    "base_url": "https://files.dre.pt/1s/2023/06/10700/0002000106.pdf",
+    "country": "PT",
+    "country_name_en": "Portugal",
+    "country_name_zh": "葡萄牙",
+    "name_original": "Diário da República",
+    "name_zh": "葡萄牙共和国官方公报",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/pt/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/pt/",
+    "source_language": "pt"
+  },
+  {
+    "base_url": "https://vistos.mne.gov.pt/en/national-visas/general-information/type-of-visa",
+    "country": "PT",
+    "country_name_en": "Portugal",
+    "country_name_zh": "葡萄牙",
+    "name_original": "Ministério dos Negócios Estrangeiros",
+    "name_zh": "葡萄牙外交部",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/pt/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/pt/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://justica.gov.pt/Guias/como-obter-nacionalidade-portuguesa",
+    "country": "PT",
+    "country_name_en": "Portugal",
+    "country_name_zh": "葡萄牙",
+    "name_original": "Instituto dos Registos e do Notariado",
+    "name_zh": "葡萄牙登记与公证机关",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/pt/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/pt/",
+    "source_language": "pt"
+  },
+  {
+    "base_url": "https://aima.gov.pt/pt/viver",
+    "country": "PT",
+    "country_name_en": "Portugal",
+    "country_name_zh": "葡萄牙",
+    "name_original": "Agência para a Integração, Migrações e Asilo",
+    "name_zh": "葡萄牙融入、移民与庇护局（AIMA）",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/pt/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/pt/",
+    "source_language": "pt"
+  },
+  {
+    "base_url": "https://hayya.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Supreme Committee for Delivery & Legacy — Hayya national entry classifications",
+    "name_zh": "卡塔尔交付与遗产最高委员会Hayya国家入境分类",
+    "policy_categories": [
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://portal.moi.gov.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Ministry of Interior",
+    "name_zh": "卡塔尔内政部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.mol.gov.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Ministry of Labour",
+    "name_zh": "卡塔尔劳动部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.almeezan.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Al Meezan – Qatar Legal Portal",
+    "name_zh": "卡塔尔司法部国家法律门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "ar,en"
+  },
+  {
+    "base_url": "https://www.moj.gov.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Ministry of Justice – Non-Qatari real estate ownership",
+    "name_zh": "卡塔尔司法部非卡塔尔人房产事务",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.invest.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Investment Promotion Agency Qatar – Residency Program",
+    "name_zh": "卡塔尔投资促进机构国家居留项目分类",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.icj-cij.org/node/105938",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "State of Qatar — Memorial submitted to the International Court of Justice",
+    "name_zh": "卡塔尔政府提交国际法院的书面陈述",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://portal.www.gov.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Hukoomi – legacy government portal",
+    "name_zh": "卡塔尔政府旧版门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://hukoomi.gov.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Hukoomi – Qatar government portal",
+    "name_zh": "卡塔尔政府服务门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.gco.gov.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Government Communications Office",
+    "name_zh": "卡塔尔政府通信办公室",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www4.aucegypt.edu/CMRS/Files/2.1%20Qatari%20Citizenship%2038%202005_AR.pdf",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Al Meezan legal portal — Arabic print archived by the American University in Cairo",
+    "name_zh": "卡塔尔法律门户原文（开罗美国大学馆藏印本）",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "ar"
+  },
+  {
+    "base_url": "https://www.qfc.qa/",
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "name_original": "Qatar Financial Centre Authority – Immigration Service Guide",
+    "name_zh": "卡塔尔金融中心国家法定机关移民服务指南",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/qa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/qa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.monshaat.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Small and Medium Enterprises General Authority",
+    "name_zh": "沙特中小企业总局",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.hrsd.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Ministry of Human Resources and Social Development",
+    "name_zh": "沙特人力资源和社会发展部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.moi.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "وزارة الداخلية — الجنسية وإقامة الأسرة الأجنبية للمواطنين",
+    "name_zh": "沙特内政部国籍与公民外籍家庭居留国家材料",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "ar"
+  },
+  {
+    "base_url": "https://laws.boe.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Bureau of Experts at the Council of Ministers",
+    "name_zh": "沙特内阁专家局国家法规门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/d9f183b6-3afc-4405-834f-a9a700f18571/1",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "هيئة الخبراء بمجلس الوزراء — نظام الجنسية العربية السعودية",
+    "name_zh": "沙特内阁专家局国籍法阿拉伯语原件",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "ar"
+  },
+  {
+    "base_url": "https://www.uqn.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Umm Al-Qura — Official Gazette",
+    "name_zh": "沙特国家官方公报",
+    "policy_categories": [
+      "nationality",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "ar"
+  },
+  {
+    "base_url": "https://my.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "National Platform – Government services",
+    "name_zh": "沙特国家政府服务门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.my.gov.sa/wps/portal/snp/servicesDirectory/servicedetails/3011",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Saudi National Portal — Issuing Special Talent Residency",
+    "name_zh": "沙特国家服务门户：专项人才居留签发",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://visa.mofa.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "وزارة الخارجية – دليل استخدام خدمات التأشيرات",
+    "name_zh": "沙特外交部国家签证服务使用指南",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "ar"
+  },
+  {
+    "base_url": "https://misa.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Ministry of Investment",
+    "name_zh": "沙特投资部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.moe.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Ministry of Education",
+    "name_zh": "沙特教育部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://object.moe.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Ministry of Education — Study in Saudi national documents",
+    "name_zh": "沙特教育部留学官方原件",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://studyinsaudi.moe.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Ministry of Education – Study in Saudi",
+    "name_zh": "沙特教育部留学门户",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "ar,en"
+  },
+  {
+    "base_url": "https://mt.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Ministry of Tourism",
+    "name_zh": "沙特旅游部",
+    "policy_categories": [
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://cdn.mt.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Ministry of Tourism — Tourist Visa Regulations",
+    "name_zh": "沙特旅游部旅游签证条例",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://haj.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Ministry of Hajj and Umrah",
+    "name_zh": "沙特朝觐和副朝部",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://hajj.nusuk.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Nusuk Hajj Platform",
+    "name_zh": "沙特朝觐和副朝部 Nusuk Hajj 平台",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://umrah.nusuk.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Nusuk Umrah Platform",
+    "name_zh": "沙特朝觐和副朝部 Nusuk Umrah 平台",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://zatca.gov.sa/en/RulesRegulations/Agreements/Pages/The-Economic-Agreement-Between-the-GCC-States.aspx",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "هيئة الزكاة والضريبة والجمارك — الاتفاقية الاقتصادية بين دول مجلس التعاون الخليجي",
+    "name_zh": "沙特税务与海关总局海湾国家经济协定官方原件",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "ar"
+  },
+  {
+    "base_url": "https://mcit.gov.sa/en/node/205189",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Ministry of Communications and Information Technology",
+    "name_zh": "沙特通信与信息技术部",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://pr.gov.sa/",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Premium Residency Center",
+    "name_zh": "沙特高级居留中心",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://pr.gov.sa/product-details-apply-special-talent",
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "name_original": "Premium Residency Center — Special Talent Residency",
+    "name_zh": "沙特高级居留中心：专项人才居留产品说明",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sa/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sa/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.migrationsverket.se/en/you-want-to-apply.html",
+    "country": "SE",
+    "country_name_en": "Sweden",
+    "country_name_zh": "瑞典",
+    "name_original": "Swedish Migration Agency",
+    "name_zh": "瑞典移民局",
+    "policy_categories": [
+      "border_entry",
+      "cross_cutting",
+      "entry_visa",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/se/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/se/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.mom.gov.sg/passes-and-permits",
+    "country": "SG",
+    "country_name_en": "Singapore",
+    "country_name_zh": "新加坡",
+    "name_original": "Ministry of Manpower",
+    "name_zh": "新加坡人力部",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sg/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sg/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.ica.gov.sg/enter-transit-depart",
+    "country": "SG",
+    "country_name_en": "Singapore",
+    "country_name_zh": "新加坡",
+    "name_original": "Immigration & Checkpoints Authority",
+    "name_zh": "新加坡移民与关卡局",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sg/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sg/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.ica.gov.sg/reside",
+    "country": "SG",
+    "country_name_en": "Singapore",
+    "country_name_zh": "新加坡",
+    "name_original": "Immigration & Checkpoints Authority",
+    "name_zh": "新加坡移民与关卡局",
+    "policy_categories": [
+      "cross_cutting",
+      "immigration_procedure",
+      "nationality",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sg/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sg/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.edb.gov.sg/en/how-we-help/global-investor-programme",
+    "country": "SG",
+    "country_name_en": "Singapore",
+    "country_name_zh": "新加坡",
+    "name_original": "Singapore Economic Development Board",
+    "name_zh": "新加坡经济发展局",
+    "policy_categories": [
+      "permanent_residence"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sg/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sg/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.edb.gov.sg/en/how-we-help/incentives-and-facilitation/tech-pass",
+    "country": "SG",
+    "country_name_en": "Singapore",
+    "country_name_zh": "新加坡",
+    "name_original": "Singapore Economic Development Board",
+    "name_zh": "新加坡经济发展局",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/sg/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/sg/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.doe.go.th/prd/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Department of Employment, Ministry of Labour",
+    "name_zh": "泰国劳动部就业厅",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "th"
+  },
+  {
+    "base_url": "https://eworkpermit.doe.go.th/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "กรมการจัดหางาน – ระบบ e-WorkPermit",
+    "name_zh": "泰国劳动部就业厅e-WorkPermit公开指南",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "th"
+  },
+  {
+    "base_url": "https://lawforasean.ocs.go.th/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Office of the Council of State – Law for ASEAN Thailand research",
+    "name_zh": "泰国国务委员会法律研究公开材料",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://comment.ocs.go.th/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "สำนักงานคณะกรรมการกฤษฎีกา – ความเห็นตามมาตรา 39",
+    "name_zh": "泰国国务委员会第39条公开法律意见",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "th"
+  },
+  {
+    "base_url": "https://info.go.th/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Thailand national public-service information portal – immigration procedures",
+    "name_zh": "泰国国家公共服务信息门户移民手续指南",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "th"
+  },
+  {
+    "base_url": "https://www.royalthaipolice.go.th/downloads/laws/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "สำนักงานตำรวจแห่งชาติ – พระราชบัญญัติคนเข้าเมือง",
+    "name_zh": "泰国国家警察总署移民法公开材料",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en,th"
+  },
+  {
+    "base_url": "https://www.mfa.go.th/en/content/thailandnewvisa-en",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Ministry of Foreign Affairs",
+    "name_zh": "泰国外交部",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.thaievisa.go.th/visa-types",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Ministry of Foreign Affairs",
+    "name_zh": "泰国外交部",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.mfa.go.th/en/publicservice/5d5bcc2615e39c306000a31a?cate=5d5bcb4e15e39c30600068d3",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Ministry of Foreign Affairs – national visa general information",
+    "name_zh": "泰国外交部全国签证通用说明",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://consular.mfa.go.th/th/page/cate-7394-types-of-visa",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Department of Consular Affairs, Ministry of Foreign Affairs",
+    "name_zh": "泰国外交部领事司",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "th"
+  },
+  {
+    "base_url": "https://image.mfa.go.th/mfa/0/zE6021nSnu/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%99/VoA.pdf",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Department of Consular Affairs, Ministry of Foreign Affairs — national visa exemption and arrival lists",
+    "name_zh": "泰国外交部领事司全国免签与落地签清单",
+    "policy_categories": [
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "th"
+  },
+  {
+    "base_url": "https://ltr.boi.go.th/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Thailand Board of Investment",
+    "name_zh": "泰国投资促进委员会",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.boi.go.th/index.php?page=WorkinginThailand&language=en",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Thailand Board of Investment",
+    "name_zh": "泰国投资促进委员会",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://osos.boi.go.th/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Thailand Board of Investment – OSOS national procedural guidance",
+    "name_zh": "泰国投资促进委员会OSOS全国手续说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://smart-visa.boi.go.th/smart/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Thailand Board of Investment — Smart Visa Unit",
+    "name_zh": "泰国投资促进委员会SMART签证单位",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/293120",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Government Public Relations Department",
+    "name_zh": "泰国政府公共关系部门",
+    "policy_categories": [
+      "entry_visa",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://info.go.th/procedure/94e56d2d-1c0f-4416-a853-d41788edfa27/view",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "ศูนย์รวมข้อมูลเพื่อติดต่อราชการ",
+    "name_zh": "泰国政府办事信息门户",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "th"
+  },
+  {
+    "base_url": "https://www.thailand.go.th/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Thailand government portal – national immigration procedural guidance",
+    "name_zh": "泰国政府门户全国移民手续说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.ratchakitcha.soc.go.th/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "ราชกิจจานุเบกษา – พระราชบัญญัติคนเข้าเมือง พ.ศ. ๒๕๒๒",
+    "name_zh": "泰国皇家公报移民法原文",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "th"
+  },
+  {
+    "base_url": "https://www.immigration.go.th/",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Immigration Bureau",
+    "name_zh": "泰国移民局",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://tm30.immigration.go.th/Foreigner/en/HomeEN.html",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Immigration Bureau – TM30 public residence notification guide",
+    "name_zh": "泰国移民局TM30住宿申报公开指南",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://tm47.immigration.go.th/manual/IndexForeign.html",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Immigration Bureau – TM47 public instruction manual",
+    "name_zh": "泰国移民局TM47公开操作指南",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.immigration.go.th/wp-content/uploads/2022/02/9.FOR-RETIREMENT-PURPOSES-50-YEARS-OLD-NON-O.pdf",
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "name_original": "Immigration Bureau — retirement Non-O conversion guidance",
+    "name_zh": "泰国移民局退休Non-O类别变更说明",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/th/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/th/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.nvi.gov.tr/turk-vatandasliginin-kazanilmasi",
+    "country": "TR",
+    "country_name_en": "Turkey",
+    "country_name_zh": "土耳其",
+    "name_original": "General Directorate of Population and Citizenship Affairs",
+    "name_zh": "土耳其人口与国籍事务总局",
+    "policy_categories": [
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/tr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/tr/",
+    "source_language": "tr"
+  },
+  {
+    "base_url": "https://www.csgb.gov.tr/uigm/en/",
+    "country": "TR",
+    "country_name_en": "Turkey",
+    "country_name_zh": "土耳其",
+    "name_original": "Ministry of Labour and Social Security / Directorate General of International Labour Force",
+    "name_zh": "土耳其劳动与社会保障部／国际劳动力主管部门",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/tr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/tr/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.csgb.gov.tr/uigm/calisma-izni/calisma-izni-degerlendirme-kriterleri/",
+    "country": "TR",
+    "country_name_en": "Turkey",
+    "country_name_zh": "土耳其",
+    "name_original": "Çalışma ve Sosyal Güvenlik Bakanlığı — Çalışma İzni Değerlendirme Kriterleri",
+    "name_zh": "土耳其劳动与社会保障部：工作许可评估标准土耳其语原文",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/tr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/tr/",
+    "source_language": "tr"
+  },
+  {
+    "base_url": "https://www.mfa.gov.tr/general-information-about-turkish-visas.en.mfa",
+    "country": "TR",
+    "country_name_en": "Turkey",
+    "country_name_zh": "土耳其",
+    "name_original": "Republic of Türkiye Ministry of Foreign Affairs – national visa guidance",
+    "name_zh": "土耳其外交部全国签证说明",
+    "policy_categories": [
+      "border_entry",
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/tr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/tr/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://e-ikamet.goc.gov.tr/Ikamet/IstenenBelgeler",
+    "country": "TR",
+    "country_name_en": "Turkey",
+    "country_name_zh": "土耳其",
+    "name_original": "Presidency of Migration Management",
+    "name_zh": "土耳其移民管理机关",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/tr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/tr/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://en.goc.gov.tr/residence-permit-types",
+    "country": "TR",
+    "country_name_en": "Turkey",
+    "country_name_zh": "土耳其",
+    "name_original": "Presidency of Migration Management",
+    "name_zh": "土耳其移民管理机关",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/tr/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/tr/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/citizenship",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services",
+    "name_zh": "美国公民及移民服务局",
+    "policy_categories": [
+      "immigration_procedure",
+      "nationality"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services",
+    "name_zh": "美国公民及移民服务局",
+    "policy_categories": [
+      "cross_cutting",
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/working-in-the-united-states",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services",
+    "name_zh": "美国公民及移民服务局",
+    "policy_categories": [
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services — F-1 Practical Training",
+    "name_zh": "美国公民及移民服务局 — F-1实践培训",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/working-in-the-united-states/temporary-nonimmigrant-workers",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services — Temporary Workers",
+    "name_zh": "美国公民及移民服务局 — 临时工作与培训",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/visit-the-us",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services — Visitors",
+    "name_zh": "美国公民及移民服务局 — 临时访问",
+    "policy_categories": [
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/humanitarian",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services — Humanitarian directory",
+    "name_zh": "美国公民及移民服务局 — 人道事务目录",
+    "policy_categories": [
+      "immigration_procedure",
+      "permanent_residence",
+      "protection",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/working-in-the-united-states/international-entrepreneur-rule",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services — International Entrepreneur Rule",
+    "name_zh": "美国公民及移民服务局 — 国际创业者规则",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/green-card",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services — Child Status Protection and Widow(er) Immigration",
+    "name_zh": "美国公民及移民服务局 — 子女年龄保护与未亡配偶移民",
+    "policy_categories": [
+      "immigration_procedure",
+      "permanent_residence"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/family",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services — Family Immigration",
+    "name_zh": "美国公民及移民服务局 — 家庭移民",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fourth-preference-eb-4",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services — Fourth Preference EB-4",
+    "name_zh": "美国公民及移民服务局 — 特殊移民EB-4总览",
+    "policy_categories": [
+      "permanent_residence"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/consular-processing",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Citizenship and Immigration Services — Consular Processing",
+    "name_zh": "美国公民及移民服务局 — 领事移民办理",
+    "policy_categories": [
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.dol.gov/agencies/eta/foreign-labor",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Department of Labor — Employment and Training Administration",
+    "name_zh": "美国劳工部就业与培训管理局",
+    "policy_categories": [
+      "immigration_procedure",
+      "permanent_residence",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/returning-resident.html",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Department of State — Returning Resident Visas",
+    "name_zh": "美国国务院 — 回美居民签证",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry.html",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Department of State — Diversity Visa Program",
+    "name_zh": "美国国务院 — 多元化移民签证",
+    "policy_categories": [
+      "permanent_residence"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/treaty.html",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Department of State — Treaty Countries",
+    "name_zh": "美国国务院 — 条约国家名单",
+    "policy_categories": [
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://travel.state.gov/content/travel/en/us-visas.html",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Department of State — Visas",
+    "name_zh": "美国国务院 — 签证",
+    "policy_categories": [
+      "entry_visa",
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://travel.state.gov/content/travel/en/us-visas/other-visa-categories/transit.html",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Department of State — Transit and Crewmember Visas",
+    "name_zh": "美国国务院 — 过境、船员及航空机组签证",
+    "policy_categories": [
+      "entry_visa"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://studyinthestates.dhs.gov/",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Department of Homeland Security — Study in the States",
+    "name_zh": "美国国土安全部 — Study in the States",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  },
+  {
+    "base_url": "https://www.ice.gov/sevis/i901",
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "name_original": "U.S. Immigration and Customs Enforcement — Student and Exchange Visitor Program",
+    "name_zh": "美国移民与海关执法局 — 学生和交流访问者项目",
+    "policy_categories": [
+      "immigration_procedure",
+      "residence_status"
+    ],
+    "runwhere_country_url": "https://runwhere.org/us/",
+    "runwhere_roadmap_url": "https://runwhere.org/roadmaps/us/",
+    "source_language": "en"
+  }
+]
