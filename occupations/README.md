@@ -45,7 +45,7 @@
 | 分类 ID | 中文分类 | English Sector | 职业数量 |
 | --- | --- | --- | --: |
 | `health` | 医疗与照护 | Healthcare & Care | 247 |
-| `trades` | 建筑与技工 | Construction & Skilled Trades | 141 |
+| `trades` | 建筑与技工 | Construction & Trades | 141 |
 | `eng` | 工程 | Engineering | 100 |
 | `edu` | 教育 | Education | 69 |
 | `technology` | 信息技术与数据 | IT & Data | 69 |
@@ -53,8 +53,8 @@
 | `arts-sports` | 艺术、设计与体育 | Arts, Design & Sports | 57 |
 | `science` | 科学与研究 | Science & Research | 49 |
 | `transport` | 交通运输 | Transport & Maritime | 33 |
-| `social` | 法律、语言与社会服务 | Law, Languages & Social Services | 30 |
-| `agriculture` | 农林牧渔 | Agriculture, Forestry & Fisheries | 19 |
+| `social` | 法律、语言与社会服务 | Law, Languages & Social | 30 |
+| `agriculture` | 农林牧渔 | Agriculture & Fisheries | 19 |
 | `public-safety` | 公共安全与国防 | Public Safety & Defence | 8 |
 
 ## 3. 按国家/地区查看（共 31 地）
