@@ -6,7 +6,7 @@
 
 **中文** | [English](README.en.md)
 
-![Destinations](https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E7%9B%AE%E7%9A%84%E5%9C%B0-32_%E5%9B%BD%2F%E5%9C%B0%E5%8C%BA-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/%E6%94%BF%E5%BA%9C%E5%AE%98%E6%96%B9%E5%85%A5%E5%8F%A3-254_%E4%B8%AA-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E5%88%B6%E5%BA%A6-1%2C166_%E4%BB%BD-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/%E7%B4%A7%E7%BC%BA%E8%81%8C%E4%B8%9A-890_%E4%B8%AA-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026--12--13-141413?style=for-the-badge)
+![Destinations](https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E7%9B%AE%E7%9A%84%E5%9C%B0-32_%E5%9B%BD%2F%E5%9C%B0%E5%8C%BA-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/%E6%94%BF%E5%BA%9C%E5%AE%98%E6%96%B9%E5%85%A5%E5%8F%A3-297_%E4%B8%AA-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E5%88%B6%E5%BA%A6-1%2C166_%E4%BB%BD-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/%E7%B4%A7%E7%BC%BA%E8%81%8C%E4%B8%9A-890_%E4%B8%AA-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026--12--13-141413?style=for-the-badge)
 
 [主站 runwhere.org](https://runwhere.org/) · [32 国身份路线图](https://runwhere.org/roadmaps/) · [890 紧缺职业反查](https://runwhere.org/occupations/) · [政策动态 RSS](https://runwhere.org/news/rss.xml)
 
@@ -57,7 +57,7 @@
 
 | 数据集 | JSON | CSV | 记录数 | 核心字段 |
 | --- | --- | --- | --: | --- |
-| **各国政府官方入口清单** | [`official-agencies.json`](data/official-agencies.json) | [`official-agencies.csv`](data/official-agencies.csv) | 254 | `country`, `name_zh`, `name_original`, `base_url`, `source_language`, `policy_categories`, `runwhere_country_url` |
+| **各国政府官方入口清单** | [`official-agencies.json`](data/official-agencies.json) | [`official-agencies.csv`](data/official-agencies.csv) | 297 | `country`, `name_zh`, `name_original`, `base_url`, `source_language`, `policy_categories`, `runwhere_country_url` |
 | **政策变更与动态索引** | [`policy-changes.json`](data/policy-changes.json) | [`policy-changes.csv`](data/policy-changes.csv) | 105 | `record_type`, `country`, `date`, `effective_date`, `status`, `title_zh`, `summary_zh`, `official_urls`, `runwhere_url` |
 | **32 国身份路线图索引** | [`roadmaps-index.json`](data/roadmaps-index.json) | [`roadmaps-index.csv`](data/roadmaps-index.csv) | 32 | `country`, `main_nodes`, `supplementary_paths`, `total_paths`, `published_policies`, `runwhere_roadmap_url` |
 | **跨国紧缺职业索引** | [`occupations-index.json`](data/occupations-index.json) | [`occupations-index.csv`](data/occupations-index.csv) | 890 | `occupation_id`, `title_zh`, `title_en`, `category`, `country_count`, `countries`, `runwhere_url` |
@@ -81,7 +81,7 @@ print(df[df["country_count"] >= 6][["occupation_id", "title_zh", "country_count"
 
 ## 5. 按目录在线浏览
 
-- **[`agencies/README.md`](agencies/README.md)** — 按 32 个国家/地区分文件浏览 254 个官方政府机构入口（`agencies/<cc>.md`）
+- **[`agencies/README.md`](agencies/README.md)** — 按 32 个国家/地区分文件浏览 297 个官方政府机构入口（`agencies/<cc>.md`）；如需完整 6 职能分类、官方域名防钓鱼白名单（`official-domains.json`）及官方新闻 RSS 合集（`OPML`），可直达 [`runwhere-org/official-immigration-sources`](https://github.com/runwhere-org/official-immigration-sources)
 - **[`changes/README.md`](changes/README.md)** & **[`CHANGELOG.md`](CHANGELOG.md)** — 按国家与年月整理的 105 条政策变动与动态日志
 - **[`roadmaps/README.md`](roadmaps/README.md)** — 32 地身份路线图总览（共 1,019 条主线与补充路径）
 - **[`occupations/README.md`](occupations/README.md)** — 890 个紧缺职业高频多国榜、12 行业分布与 31 地入口

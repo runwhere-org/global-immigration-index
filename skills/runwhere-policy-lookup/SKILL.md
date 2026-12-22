@@ -10,7 +10,7 @@ Use this skill whenever a user asks about official immigration portals, work vis
 ## Authoritative Data Sources
 
 1. **Local / Raw Open Datasets** (in this repository under `data/`):
-   - `data/summary.json` — current dataset counts (32 destinations, 254 official agencies, 105 policy change/news entries, 890 shortage occupations).
+   - `data/summary.json` — current dataset counts (32 destinations, 297 official agencies, 105 policy change/news entries, 890 shortage occupations).
    - `data/official-agencies.json` (or `.csv`) — verified government agency portals by ISO-2 `country`.
    - `data/policy-changes.json` (or `.csv`) — structured policy changes (`policy_change`) and published policy news (`news_event`) with `effective_date`, `status`, and `official_urls`.
    - `data/roadmaps-index.json` (or `.csv`) — 32-country roadmap metrics and direct `runwhere_roadmap_url` links.

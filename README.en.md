@@ -2,11 +2,11 @@
 
 # RunWhere · Global Official Immigration & Visa Open Index
 
-Open index of 254 official immigration & labour portals, policy changes, 32-country status roadmaps, and 890 shortage occupations across 32 destinations
+Open index of 297 official immigration & labour portals, policy changes, 32-country status roadmaps, and 890 shortage occupations across 32 destinations
 
 [中文](README.md) | **English**
 
-![Destinations](https://img.shields.io/badge/Destinations-32-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/Official_Agencies-254-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/Policy_Guides-1%2C166-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/Shortage_Occupations-890-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/Updated-2026--12--13-141413?style=for-the-badge)
+![Destinations](https://img.shields.io/badge/Destinations-32-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/Official_Agencies-297-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/Policy_Guides-1%2C166-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/Shortage_Occupations-890-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/Updated-2026--12--13-141413?style=for-the-badge)
 
 [Website runwhere.org](https://runwhere.org/) · [32-Country Roadmaps](https://runwhere.org/roadmaps/) · [890 Shortage Occupations](https://runwhere.org/occupations/) · [Policy News RSS](https://runwhere.org/news/rss.xml)
 
@@ -55,7 +55,7 @@ All CSV files are UTF-8 encoded and use `;` as the delimiter for list-valued col
 
 | Dataset | JSON | CSV | Records | Key Fields |
 | --- | --- | --- | --: | --- |
-| **Official Agencies Registry** | [`official-agencies.json`](data/official-agencies.json) | [`official-agencies.csv`](data/official-agencies.csv) | 254 | `country`, `country_name_en`, `name_original`, `base_url`, `source_language`, `policy_categories` |
+| **Official Agencies Registry** | [`official-agencies.json`](data/official-agencies.json) | [`official-agencies.csv`](data/official-agencies.csv) | 297 | `country`, `country_name_en`, `name_original`, `base_url`, `source_language`, `policy_categories` |
 | **Policy Changes & News** | [`policy-changes.json`](data/policy-changes.json) | [`policy-changes.csv`](data/policy-changes.csv) | 105 | `record_type`, `country`, `date`, `effective_date`, `status`, `title_zh`, `official_urls`, `runwhere_url` |
 | **32-Country Roadmaps Index** | [`roadmaps-index.json`](data/roadmaps-index.json) | [`roadmaps-index.csv`](data/roadmaps-index.csv) | 32 | `country`, `main_nodes`, `supplementary_paths`, `total_paths`, `published_policies`, `runwhere_roadmap_url` |
 | **Shortage Occupations Index** | [`occupations-index.json`](data/occupations-index.json) | [`occupations-index.csv`](data/occupations-index.csv) | 890 | `occupation_id`, `title_zh`, `title_en`, `category`, `country_count`, `countries`, `runwhere_url` |
@@ -79,7 +79,7 @@ print(df[df["country_count"] >= 6][["occupation_id", "title_en", "country_count"
 
 ## 5. Browsable Directories
 
-- **[`agencies/README.md`](agencies/README.md)** — Country-by-country official portal directories (`agencies/<cc>.md`) across 32 destinations
+- **[`agencies/README.md`](agencies/README.md)** — Country-by-country official portal directories (`agencies/<cc>.md`) across 32 destinations; for the dedicated 6-role portal schema, anti-phishing domain allowlist (`official-domains.json`), official RSS OPML, and weekly health checks, see [`runwhere-org/official-immigration-sources`](https://github.com/runwhere-org/official-immigration-sources)
 - **[`changes/README.md`](changes/README.md)** & **[`CHANGELOG.md`](CHANGELOG.md)** — 105 official policy changes and news updates
 - **[`roadmaps/README.md`](roadmaps/README.md)** — 32-country roadmap overview (1,019 total status paths)
 - **[`occupations/README.md`](occupations/README.md)** — Top multi-country shortage occupations, 12 sector categories & 31-country links
