@@ -6,9 +6,9 @@
 
 **中文** | [English](README.en.md)
 
-![Destinations](https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E7%9B%AE%E7%9A%84%E5%9C%B0-32_%E5%9B%BD%2F%E5%9C%B0%E5%8C%BA-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/%E6%94%BF%E5%BA%9C%E5%AE%98%E6%96%B9%E5%85%A5%E5%8F%A3-297_%E4%B8%AA-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E5%88%B6%E5%BA%A6-1%2C166_%E4%BB%BD-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/%E7%B4%A7%E7%BC%BA%E8%81%8C%E4%B8%9A-890_%E4%B8%AA-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026--12--13-141413?style=for-the-badge)
+![Destinations](https://img.shields.io/badge/%E8%A6%86%E7%9B%96%E7%9B%AE%E7%9A%84%E5%9C%B0-32_%E5%9B%BD%2F%E5%9C%B0%E5%8C%BA-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/%E6%94%BF%E5%BA%9C%E5%AE%98%E6%96%B9%E5%85%A5%E5%8F%A3-297_%E4%B8%AA-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/%E5%AE%98%E6%96%B9%E5%88%B6%E5%BA%A6-1%2C166_%E4%BB%BD-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/%E7%B4%A7%E7%BC%BA%E8%81%8C%E4%B8%9A-890_%E4%B8%AA-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0-2026--12--23-141413?style=for-the-badge)
 
-[主站 runwhere.org](https://runwhere.org/) · [32 国身份路线图](https://runwhere.org/roadmaps/) · [890 紧缺职业反查](https://runwhere.org/occupations/) · [政策动态 RSS](https://runwhere.org/news/rss.xml)
+[主站 runwhere.org](https://runwhere.org/) · [32 国永居/入籍对比](https://runwhere.org/compare/pr-citizenship/) · [工签与蓝卡薪资表](https://runwhere.org/compare/work-visa-salary/) · [新政生效日历 (.ics)](https://runwhere.org/calendar/) · [32 国身份路线图](https://runwhere.org/roadmaps/)
 
 </div>
 
@@ -39,7 +39,7 @@
 | **3. 无 Offer / 求职 / 数字游民** | 暂未拿本地录用，评估求职签、高才或远程工作居留 | [德国机会卡](https://runwhere.org/de/policies/de-opportunity-card/) · [日本 J-Find](https://runwhere.org/jp/policies/j-find/) · [荷兰求职年](https://runwhere.org/nl/policies/nl-orientation-year/) · [西班牙数字游民](https://runwhere.org/es/policies/es-international-telework/) · [葡萄牙数字游民](https://runwhere.org/pt/policies/pt-digital-nomad/) | [`roadmaps/README.md`](roadmaps/README.md) |
 | **4. 紧缺职业反查** | 按自身职业反查 31 国免劳测、降薪资或定向邀请优待 | [全部 890 职业目录](https://runwhere.org/occupations/) · [注册护士](https://runwhere.org/occupations/registered-nurse/) · [软件工程师](https://runwhere.org/occupations/software-engineer/) · [土木工程师](https://runwhere.org/occupations/civil-engineer/) | [`occupations/README.md`](occupations/README.md) |
 | **5. 32 国交互身份路线图** | 一屏看清从入境、工签到永居/入籍的衔接条件与计时规则 | [路线图总览](https://runwhere.org/roadmaps/) · [日本](https://runwhere.org/roadmaps/jp/) · [德国](https://runwhere.org/roadmaps/de/) · [加拿大](https://runwhere.org/roadmaps/ca/) · [澳大利亚](https://runwhere.org/roadmaps/au/) · [美国](https://runwhere.org/roadmaps/us/) | [`data/roadmaps-index.csv`](data/roadmaps-index.csv) |
-| **6. 近期新政追踪** | 跟踪各国官方新政发布、生效节点与现行规则影响 | [政策动态页](https://runwhere.org/news/) · [RSS 订阅](https://runwhere.org/news/rss.xml) · [使用指南](https://runwhere.org/start/) | [`changes/README.md`](changes/README.md) · [`CHANGELOG.md`](CHANGELOG.md) |
+| **6. 近期新政追踪** | 跟踪各国官方新政发布、生效节点与现行规则影响 | [新政生效日历 (.ics)](https://runwhere.org/calendar/) · [政策动态页](https://runwhere.org/news/) · [RSS 订阅](https://runwhere.org/news/rss.xml) | [`feeds/immigration-policy-calendar.ics`](feeds/immigration-policy-calendar.ics) · [`CHANGELOG.md`](CHANGELOG.md) |
 
 ## 3. 收录规模一览
 
@@ -61,6 +61,9 @@
 | **政策变更与动态索引** | [`policy-changes.json`](data/policy-changes.json) | [`policy-changes.csv`](data/policy-changes.csv) | 105 | `record_type`, `country`, `date`, `effective_date`, `status`, `title_zh`, `summary_zh`, `official_urls`, `runwhere_url` |
 | **32 国身份路线图索引** | [`roadmaps-index.json`](data/roadmaps-index.json) | [`roadmaps-index.csv`](data/roadmaps-index.csv) | 32 | `country`, `main_nodes`, `supplementary_paths`, `total_paths`, `published_policies`, `runwhere_roadmap_url` |
 | **跨国紧缺职业索引** | [`occupations-index.json`](data/occupations-index.json) | [`occupations-index.csv`](data/occupations-index.csv) | 890 | `occupation_id`, `title_zh`, `title_en`, `category`, `country_count`, `countries`, `runwhere_url` |
+| **全球新政生效日历** | [`policy-calendar.json`](data/policy-calendar.json) | [`policy-calendar.csv`](data/policy-calendar.csv) | 75 | `date`, `country`, `event_kind`, `status`, `title_zh`, `official_url`, `runwhere_url`（另含 [`.ics` 日历订阅](feeds/immigration-policy-calendar.ics)） |
+| **工签与蓝卡法定薪资门槛** | [`salary-thresholds.json`](data/salary-thresholds.json) | [`salary-thresholds.csv`](data/salary-thresholds.csv) | 111 | `country`, `visa_code`, `category`, `year`, `effective_date`, `status`, `amount`, `currency`, `annualized_amount`（完整适用条件见 [RunWhere 薪资对比页](https://runwhere.org/compare/work-visa-salary/)） |
+| **32 国永居与入籍年限索引** | [`pr-citizenship-index.json`](data/pr-citizenship-index.json) | [`pr-citizenship-index.csv`](data/pr-citizenship-index.csv) | 32 | `country`, `has_pr_pathway`, `pr_standard_years`, `pr_fastest_years`, `citizenship_standard_years`, `dual_citizenship`, `reform_stage`（加速/语言/维持细则见 [RunWhere 对比页](https://runwhere.org/compare/pr-citizenship/)） |
 | **仓库统计清单** | [`summary.json`](data/summary.json) | — | 1 | `counts`, `countries`, `datasets`, `latest_update_date` |
 
 ### 快速调用示例

@@ -6,9 +6,9 @@ Open index of 297 official immigration & labour portals, policy changes, 32-coun
 
 [中文](README.md) | **English**
 
-![Destinations](https://img.shields.io/badge/Destinations-32-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/Official_Agencies-297-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/Policy_Guides-1%2C166-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/Shortage_Occupations-890-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/Updated-2026--12--13-141413?style=for-the-badge)
+![Destinations](https://img.shields.io/badge/Destinations-32-0D47A1?style=for-the-badge) ![Agencies](https://img.shields.io/badge/Official_Agencies-297-C68A1E?style=for-the-badge) ![Policies](https://img.shields.io/badge/Policy_Guides-1%2C166-0D47A1?style=for-the-badge) ![Occupations](https://img.shields.io/badge/Shortage_Occupations-890-6A9BCC?style=for-the-badge) ![Updated](https://img.shields.io/badge/Updated-2026--12--23-141413?style=for-the-badge)
 
-[Website runwhere.org](https://runwhere.org/) · [32-Country Roadmaps](https://runwhere.org/roadmaps/) · [890 Shortage Occupations](https://runwhere.org/occupations/) · [Policy News RSS](https://runwhere.org/news/rss.xml)
+[Website runwhere.org](https://runwhere.org/) · [32-Country PR & Citizenship](https://runwhere.org/compare/pr-citizenship/) · [Work Visa Salary Thresholds](https://runwhere.org/compare/work-visa-salary/) · [Policy Calendar (.ics)](https://runwhere.org/calendar/) · [32-Country Roadmaps](https://runwhere.org/roadmaps/)
 
 </div>
 
@@ -37,7 +37,7 @@ Highlights from 28 structured policy-change records and 77 reviewed policy news 
 | **3. No-Offer / Job Seeker / Nomad** | Applicants exploring job-seeker visas, talent passes, or remote work | [Germany Opportunity Card](https://runwhere.org/de/policies/de-opportunity-card/) · [Japan J-Find](https://runwhere.org/jp/policies/j-find/) · [Netherlands Orientation Year](https://runwhere.org/nl/policies/nl-orientation-year/) · [Spain Digital Nomad](https://runwhere.org/es/policies/es-international-telework/) · [Portugal Digital Nomad](https://runwhere.org/pt/policies/pt-digital-nomad/) | [`roadmaps/README.md`](roadmaps/README.md) |
 | **4. Shortage Occupations** | Reverse-lookup visa preferences across 31 jurisdictions by occupation | [All 890 Occupations](https://runwhere.org/occupations/) · [Registered Nurse](https://runwhere.org/occupations/registered-nurse/) · [Software Engineer](https://runwhere.org/occupations/software-engineer/) · [Civil Engineer](https://runwhere.org/occupations/civil-engineer/) | [`occupations/README.md`](occupations/README.md) |
 | **5. 32-Country Status Roadmaps** | Interactive multi-stage maps from entry and work to PR and citizenship | [Roadmap Hub](https://runwhere.org/roadmaps/) · [Japan](https://runwhere.org/roadmaps/jp/) · [Germany](https://runwhere.org/roadmaps/de/) · [Canada](https://runwhere.org/roadmaps/ca/) · [Australia](https://runwhere.org/roadmaps/au/) · [United States](https://runwhere.org/roadmaps/us/) | [`data/roadmaps-index.csv`](data/roadmaps-index.csv) |
-| **6. Live Policy Changes** | Tracking official government announcements, effective dates & impact | [Policy News](https://runwhere.org/news/) · [RSS Feed](https://runwhere.org/news/rss.xml) · [Getting Started](https://runwhere.org/start/) | [`changes/README.md`](changes/README.md) · [`CHANGELOG.md`](CHANGELOG.md) |
+| **6. Live Policy Changes** | Tracking official government announcements, effective dates & impact | [Policy Calendar (.ics)](https://runwhere.org/calendar/) · [Policy News](https://runwhere.org/news/) · [RSS Feed](https://runwhere.org/news/rss.xml) | [`feeds/immigration-policy-calendar.ics`](feeds/immigration-policy-calendar.ics) · [`CHANGELOG.md`](CHANGELOG.md) |
 
 ## 3. Coverage Visualizations
 
@@ -59,6 +59,9 @@ All CSV files are UTF-8 encoded and use `;` as the delimiter for list-valued col
 | **Policy Changes & News** | [`policy-changes.json`](data/policy-changes.json) | [`policy-changes.csv`](data/policy-changes.csv) | 105 | `record_type`, `country`, `date`, `effective_date`, `status`, `title_zh`, `official_urls`, `runwhere_url` |
 | **32-Country Roadmaps Index** | [`roadmaps-index.json`](data/roadmaps-index.json) | [`roadmaps-index.csv`](data/roadmaps-index.csv) | 32 | `country`, `main_nodes`, `supplementary_paths`, `total_paths`, `published_policies`, `runwhere_roadmap_url` |
 | **Shortage Occupations Index** | [`occupations-index.json`](data/occupations-index.json) | [`occupations-index.csv`](data/occupations-index.csv) | 890 | `occupation_id`, `title_zh`, `title_en`, `category`, `country_count`, `countries`, `runwhere_url` |
+| **Policy Effective Calendar** | [`policy-calendar.json`](data/policy-calendar.json) | [`policy-calendar.csv`](data/policy-calendar.csv) | 75 | `date`, `country`, `event_kind`, `status`, `title_zh`, `official_url`, `runwhere_url` (+ [`.ics` feed](feeds/immigration-policy-calendar.ics)) |
+| **Work Visa Salary Thresholds** | [`salary-thresholds.json`](data/salary-thresholds.json) | [`salary-thresholds.csv`](data/salary-thresholds.csv) | 111 | `country`, `visa_code`, `category`, `year`, `effective_date`, `status`, `amount`, `currency`, `annualized_amount` ([interactive view](https://runwhere.org/compare/work-visa-salary/)) |
+| **PR & Citizenship Index (32)** | [`pr-citizenship-index.json`](data/pr-citizenship-index.json) | [`pr-citizenship-index.csv`](data/pr-citizenship-index.csv) | 32 | `country`, `has_pr_pathway`, `pr_standard_years`, `pr_fastest_years`, `citizenship_standard_years`, `dual_citizenship`, `reform_stage` ([full comparison](https://runwhere.org/compare/pr-citizenship/)) |
 | **Repository Manifest** | [`summary.json`](data/summary.json) | — | 1 | `counts`, `countries`, `datasets`, `latest_update_date` |
 
 ### Quickstart Examples

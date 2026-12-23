@@ -15,8 +15,14 @@ Use this skill whenever a user asks about official immigration portals, work vis
    - `references/policy-changes.json` — structured policy changes (`policy_change`) and published policy news (`news_event`) with `effective_date`, `status`, and `official_urls`.
    - `references/roadmaps-index.json` — 32-country roadmap metrics and direct `runwhere_roadmap_url` links.
    - `references/occupations-index.json` — 890 shortage occupations with `country_count`, `countries`, and `runwhere_url`.
+   - `references/policy-calendar.json` — 75 dated effective & application-opening policy milestones (also available as `feeds/immigration-policy-calendar.ics`).
+   - `references/salary-thresholds.json` — 111 statutory work-visa and EU Blue Card salary thresholds (2024–2027, `historical`/`effective`/`upcoming`).
+   - `references/pr-citizenship-index.json` — 32-country PR & citizenship baseline years, dual citizenship policy, and reform alerts.
 2. **Live Raw GitHub Refresh URLs** (when you need updates newer than the installed skill snapshot):
    - Policy changes: `https://raw.githubusercontent.com/runwhere-org/global-immigration-index/main/data/policy-changes.json`
+   - Policy calendar: `https://raw.githubusercontent.com/runwhere-org/global-immigration-index/main/data/policy-calendar.json` (`https://raw.githubusercontent.com/runwhere-org/global-immigration-index/main/feeds/immigration-policy-calendar.ics`)
+   - Work-visa salary thresholds: `https://raw.githubusercontent.com/runwhere-org/global-immigration-index/main/data/salary-thresholds.json`
+   - PR & citizenship index: `https://raw.githubusercontent.com/runwhere-org/global-immigration-index/main/data/pr-citizenship-index.json`
    - Official agencies: `https://raw.githubusercontent.com/runwhere-org/global-immigration-index/main/data/official-agencies.json`
    - Roadmaps index: `https://raw.githubusercontent.com/runwhere-org/global-immigration-index/main/data/roadmaps-index.json`
    - Shortage occupations: `https://raw.githubusercontent.com/runwhere-org/global-immigration-index/main/data/occupations-index.json`
@@ -24,6 +30,9 @@ Use this skill whenever a user asks about official immigration portals, work vis
 3. **Live Discovery & Feeds on RunWhere**:
    - Site AI guide: `https://runwhere.org/llms.txt`
    - Policy news RSS feed: `https://runwhere.org/news/rss.xml`
+   - Policy effective calendar: `https://runwhere.org/calendar/` (`.ics`: `https://runwhere.org/calendar/policy-dates.ics`)
+   - Dynamic PR & citizenship comparison: `https://runwhere.org/compare/pr-citizenship/`
+   - Dynamic work-visa salary thresholds: `https://runwhere.org/compare/work-visa-salary/`
    - Interactive country roadmaps: `https://runwhere.org/roadmaps/<cc>/`
    - Shortage occupation detail pages: `https://runwhere.org/occupations/<occupation_id>/`
 

@@ -1,0 +1,629 @@
+[
+  {
+    "citizenship_standard_years": null,
+    "country": "AE",
+    "country_name_en": "United Arab Emirates",
+    "country_name_zh": "阿联酋",
+    "dual_citizenship": "restricted",
+    "has_pr_pathway": false,
+    "official_urls": [
+      "https://icp.gov.ae/en/services/uae-golden-residency/",
+      "https://icp.gov.ae/en/services/uae-green-residency/"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": null,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "middle_east",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#ae",
+    "runwhere_country_url": "https://runwhere.org/ae/"
+  },
+  {
+    "citizenship_standard_years": 2,
+    "country": "AR",
+    "country_name_en": "Argentina",
+    "country_name_zh": "阿根廷",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.argentina.gob.ar/servicio/radicaciones-residencia-permanente",
+      "https://www.argentina.gob.ar/servicio/obtener-ciudadania-argentina-por-naturalizacion",
+      "https://www.argentina.gob.ar/noticias/luis-caputo-anuncio-la-puesta-en-marcha-del-programa-de-ciudadania-por-inversion-de"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 3,
+    "reform_effective_date": null,
+    "reform_stage": "proposed",
+    "region": "latin_america",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#ar",
+    "runwhere_country_url": "https://runwhere.org/ar/"
+  },
+  {
+    "citizenship_standard_years": 10,
+    "country": "AT",
+    "country_name_en": "Austria",
+    "country_name_zh": "奥地利",
+    "dual_citizenship": "restricted",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/other-forms-of-settlement/",
+      "https://www.migration.gv.at/en/living-and-working-in-austria/integration-and-citizenship/citizenship/",
+      "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/staatsbuergerschaft/Seite.260430"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#at",
+    "runwhere_country_url": "https://runwhere.org/at/"
+  },
+  {
+    "citizenship_standard_years": 4,
+    "country": "AU",
+    "country_name_en": "Australia",
+    "country_name_zh": "澳大利亚",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186",
+      "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+      "https://immi.homeaffairs.gov.au/form-listing/forms/1300t.pdf"
+    ],
+    "pr_fastest_years": 0,
+    "pr_standard_years": 2,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "asia_pacific",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#au",
+    "runwhere_country_url": "https://runwhere.org/au/"
+  },
+  {
+    "citizenship_standard_years": 3,
+    "country": "CA",
+    "country_name_en": "Canada",
+    "country_name_zh": "加拿大",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/status.html",
+      "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/who.html"
+    ],
+    "pr_fastest_years": 0,
+    "pr_standard_years": 1,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "north_america",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#ca",
+    "runwhere_country_url": "https://runwhere.org/ca/"
+  },
+  {
+    "citizenship_standard_years": 10,
+    "country": "CH",
+    "country_name_en": "Switzerland",
+    "country_name_zh": "瑞士",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.sem.admin.ch/dam/sem/de/data/rechtsgrundlagen/weisungen/auslaender/weisungen-aig.pdf.download.pdf/weisungen-aig-d.pdf",
+      "https://www.sem.admin.ch/sem/en/home/integration-einbuergerung/schweizer-werden/ordentlich.html",
+      "https://www.sem.admin.ch/de/doppelbuerger"
+    ],
+    "pr_fastest_years": 5,
+    "pr_standard_years": 10,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#ch",
+    "runwhere_country_url": "https://runwhere.org/ch/"
+  },
+  {
+    "citizenship_standard_years": 10,
+    "country": "CZ",
+    "country_name_en": "Czechia",
+    "country_name_zh": "捷克",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://ipc.gov.cz/en/visa-and-residence-permit-types/third-country-nationals/permanent-residence/permanent-residence-permit-after-5-years-of-temporary-residence-in-the-czech-republic/",
+      "https://mv.gov.cz/udeleni-statniho-obcanstvi-ceske-republiky"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#cz",
+    "runwhere_country_url": "https://runwhere.org/cz/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "DE",
+    "country_name_en": "Germany",
+    "country_name_zh": "德国",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.gesetze-im-internet.de/aufenthg_2004/__9.html",
+      "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html",
+      "https://www.gesetze-im-internet.de/stag/__10.html"
+    ],
+    "pr_fastest_years": 1.75,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#de",
+    "runwhere_country_url": "https://runwhere.org/de/"
+  },
+  {
+    "citizenship_standard_years": 9,
+    "country": "DK",
+    "country_name_en": "Denmark",
+    "country_name_zh": "丹麦",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.nyidanmark.dk/de-DE/You-want-to-apply/Permanent-residence-permit/Permanent-residence",
+      "https://uim.dk/statsborgerskab/udenlandske-statsborgere/"
+    ],
+    "pr_fastest_years": 4,
+    "pr_standard_years": 8,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#dk",
+    "runwhere_country_url": "https://runwhere.org/dk/"
+  },
+  {
+    "citizenship_standard_years": 10,
+    "country": "ES",
+    "country_name_en": "Spain",
+    "country_name_zh": "西班牙",
+    "dual_citizenship": "restricted",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.boe.es/eli/es/rd/2024/11/19/1155/con",
+      "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#es",
+    "runwhere_country_url": "https://runwhere.org/es/"
+  },
+  {
+    "citizenship_standard_years": 8,
+    "country": "FI",
+    "country_name_en": "Finland",
+    "country_name_zh": "芬兰",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://migri.fi/en/permanent-residence-permit",
+      "https://migri.fi/en/citizenship-for-adults",
+      "https://migri.fi/en/loss-of-citizenship"
+    ],
+    "pr_fastest_years": 4,
+    "pr_standard_years": 6,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#fi",
+    "runwhere_country_url": "https://runwhere.org/fi/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "FR",
+    "country_name_en": "France",
+    "country_name_zh": "法国",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F17359",
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F11201",
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#fr",
+    "runwhere_country_url": "https://runwhere.org/fr/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "GB",
+    "country_name_en": "United Kingdom",
+    "country_name_zh": "英国",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.gov.uk/indefinite-leave-to-remain",
+      "https://www.gov.uk/british-citizenship",
+      "https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation"
+    ],
+    "pr_fastest_years": 3,
+    "pr_standard_years": 5,
+    "reform_effective_date": "2027-01-27",
+    "reform_stage": "upcoming",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#gb",
+    "runwhere_country_url": "https://runwhere.org/gb/"
+  },
+  {
+    "citizenship_standard_years": null,
+    "country": "GR",
+    "country_name_en": "Greece",
+    "country_name_zh": "希腊",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://migration.gov.gr/wp-content/uploads/2023/04/%CE%9A%CF%8E%CE%B4%CE%B9%CE%BA%CE%B1%CF%82-%CE%9C%CE%B5%CF%84%CE%B1%CE%BD%CE%AC%CF%83%CF%84%CE%B5%CF%85%CF%83%CE%B7%CF%82.pdf",
+      "https://migration.gov.gr/wp-content/uploads/2026/02/%CE%A6%CE%95%CE%9A%CE%9117_6.2.2025.pdf"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#gr",
+    "runwhere_country_url": "https://runwhere.org/gr/"
+  },
+  {
+    "citizenship_standard_years": null,
+    "country": "HK",
+    "country_name_en": "Hong Kong",
+    "country_name_zh": "香港",
+    "dual_citizenship": "not_allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.immd.gov.hk/eng/services/roa/eligible.html",
+      "https://www.immd.gov.hk/eng/services/chinese_nationality/general_info.html"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 7,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "asia_pacific",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#hk",
+    "runwhere_country_url": "https://runwhere.org/hk/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "IE",
+    "country_name_en": "Ireland",
+    "country_name_zh": "爱尔兰",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/long-term-residency/",
+      "https://www.irishimmigration.ie/how-to-become-an-irish-citizen-guide/",
+      "https://assets.gov.ie/static/documents/cadca21c/General_Scheme_of_the_Irish_Nationality_and_Citizenship_Amendment_Bill_2026.pdf"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "proposed",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#ie",
+    "runwhere_country_url": "https://runwhere.org/ie/"
+  },
+  {
+    "citizenship_standard_years": 7,
+    "country": "IS",
+    "country_name_en": "Iceland",
+    "country_name_zh": "冰岛",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://island.is/en/permanent-residence-permit/requirements",
+      "https://island.is/en/electronic-application-for-icelandic-citizenship/conditions"
+    ],
+    "pr_fastest_years": 3,
+    "pr_standard_years": 4,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#is",
+    "runwhere_country_url": "https://runwhere.org/is/"
+  },
+  {
+    "citizenship_standard_years": 10,
+    "country": "IT",
+    "country_name_en": "Italy",
+    "country_name_zh": "意大利",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.portaleimmigrazione.it/ITA/permessosoggUELungoPeriodo.html",
+      "https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza",
+      "https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/concessione-della-cittadinanza-italiana-residenza-sul-territorio-italiano-ai-sensi-dellart-9"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#it",
+    "runwhere_country_url": "https://runwhere.org/it/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "JP",
+    "country_name_en": "Japan",
+    "country_name_zh": "日本",
+    "dual_citizenship": "not_allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.moj.go.jp/isa/applications/procedures/eizyuu_00001.html",
+      "https://www.moj.go.jp/isa/immigration/faq/kanri_qa_00003.html",
+      "https://www.moj.go.jp/MINJI/minji78.html"
+    ],
+    "pr_fastest_years": 1,
+    "pr_standard_years": 10,
+    "reform_effective_date": "2027-04-01",
+    "reform_stage": "upcoming",
+    "region": "asia_pacific",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#jp",
+    "runwhere_country_url": "https://runwhere.org/jp/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "KR",
+    "country_name_en": "South Korea",
+    "country_name_zh": "韩国",
+    "dual_citizenship": "restricted",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_GB_CD=BS10&BBS_SEQ=1&NTCCTT_SEQ=1062&page=1",
+      "https://www.hikorea.go.kr/info/InfoDatail.pt?CAT_SEQ=200&PARENT_ID=148",
+      "https://www.hikorea.go.kr/info/InfoDatail.pt?CAT_SEQ=2177&PARENT_ID=152"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "asia_pacific",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#kr",
+    "runwhere_country_url": "https://runwhere.org/kr/"
+  },
+  {
+    "citizenship_standard_years": 10,
+    "country": "MY",
+    "country_name_en": "Malaysia",
+    "country_name_zh": "马来西亚",
+    "dual_citizenship": "not_allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.imi.gov.my/index.php/en/main-services/permit/",
+      "https://www.malaysia.gov.my/en/categories/personal-identification/kewarganegaraan/renunciation-of-malaysian-citizenship"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": null,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "asia_pacific",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#my",
+    "runwhere_country_url": "https://runwhere.org/my/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "NL",
+    "country_name_en": "Netherlands",
+    "country_name_zh": "荷兰",
+    "dual_citizenship": "restricted",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://ind.nl/en/replace-extend-renew-and-change/permanent-residency/permanent-residence-permit",
+      "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+      "https://ind.nl/en/dutch-citizenship/dual-nationality"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#nl",
+    "runwhere_country_url": "https://runwhere.org/nl/"
+  },
+  {
+    "citizenship_standard_years": 8,
+    "country": "NO",
+    "country_name_en": "Norway",
+    "country_name_zh": "挪威",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.nyinorge.no/en/arrival/residence-permit-in-norway/",
+      "https://www.une.no/en/case-types-and-countries/norwegian-citizenship/"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 3,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#no",
+    "runwhere_country_url": "https://runwhere.org/no/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "NZ",
+    "country_name_en": "New Zealand",
+    "country_name_zh": "新西兰",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.immigration.govt.nz/visas/permanent-resident-visa/",
+      "https://www.govt.nz/browse/passports-citizenship-and-identity/nz-citizenship/how-to-apply-for-nz-citizenship/apply-for-nz-citizenship/",
+      "https://www.immigration.govt.nz/about-us/news-centre/two-ways-of-showing-your-commitment-for-permanent-resident-visa-to-be-suspended-from-30-may-2027/"
+    ],
+    "pr_fastest_years": 0,
+    "pr_standard_years": 2,
+    "reform_effective_date": "2027-05-30",
+    "reform_stage": "upcoming",
+    "region": "asia_pacific",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#nz",
+    "runwhere_country_url": "https://runwhere.org/nz/"
+  },
+  {
+    "citizenship_standard_years": 10,
+    "country": "PT",
+    "country_name_en": "Portugal",
+    "country_name_zh": "葡萄牙",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-permanente-art-80-o",
+      "https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf",
+      "https://justica.gov.pt/Servicos/Submeter-pedido-de-nacionalidade"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 5,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#pt",
+    "runwhere_country_url": "https://runwhere.org/pt/"
+  },
+  {
+    "citizenship_standard_years": null,
+    "country": "QA",
+    "country_name_en": "Qatar",
+    "country_name_zh": "卡塔尔",
+    "dual_citizenship": "restricted",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/permanentresidency/"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 20,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "middle_east",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#qa",
+    "runwhere_country_url": "https://runwhere.org/qa/"
+  },
+  {
+    "citizenship_standard_years": null,
+    "country": "SA",
+    "country_name_en": "Saudi Arabia",
+    "country_name_zh": "沙特阿拉伯",
+    "dual_citizenship": "restricted",
+    "has_pr_pathway": false,
+    "official_urls": [
+      "https://misa.gov.sa/app/uploads/2024/11/%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-1445%D9%87%D9%80-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-.pdf",
+      "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/d9f183b6-3afc-4405-834f-a9a700f18571/1"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": null,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "middle_east",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#sa",
+    "runwhere_country_url": "https://runwhere.org/sa/"
+  },
+  {
+    "citizenship_standard_years": 8,
+    "country": "SE",
+    "country_name_en": "Sweden",
+    "country_name_zh": "瑞典",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.migrationsverket.se/en/you-want-to-extend/work/employee-or-self-employed/employees.html",
+      "https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/citizenship-for-adults/citizenship-for-adults.html"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 4,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "europe",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#se",
+    "runwhere_country_url": "https://runwhere.org/se/"
+  },
+  {
+    "citizenship_standard_years": 2,
+    "country": "SG",
+    "country_name_en": "Singapore",
+    "country_name_zh": "新加坡",
+    "dual_citizenship": "not_allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.ica.gov.sg/reside/PR/apply",
+      "https://www.ica.gov.sg/reside/citizenship/apply",
+      "https://www.ica.gov.sg/PR/see-more/entry-permit-and-re-entry-permit-conditions-for-singapore-permanent-residents"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": null,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "asia_pacific",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#sg",
+    "runwhere_country_url": "https://runwhere.org/sg/"
+  },
+  {
+    "citizenship_standard_years": null,
+    "country": "TH",
+    "country_name_en": "Thailand",
+    "country_name_zh": "泰国",
+    "dual_citizenship": "restricted",
+    "has_pr_pathway": false,
+    "official_urls": [
+      "https://ltr.boi.go.th/",
+      "https://ltr.boi.go.th/documents/BOI-brochure%202025-LTR.pdf",
+      "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/307063"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": null,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "asia_pacific",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#th",
+    "runwhere_country_url": "https://runwhere.org/th/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "TR",
+    "country_name_en": "Turkey",
+    "country_name_zh": "土耳其",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://en.goc.gov.tr/residence-permit-types",
+      "https://www.csgb.gov.tr/uigm/en/calisma-izni/calisma-izni-turleri/",
+      "https://www.nvi.gov.tr/turk-vatandasliginin-kazanilmasi"
+    ],
+    "pr_fastest_years": null,
+    "pr_standard_years": 8,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "middle_east",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#tr",
+    "runwhere_country_url": "https://runwhere.org/tr/"
+  },
+  {
+    "citizenship_standard_years": 5,
+    "country": "US",
+    "country_name_en": "United States",
+    "country_name_zh": "美国",
+    "dual_citizenship": "allowed",
+    "has_pr_pathway": true,
+    "official_urls": [
+      "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2",
+      "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1",
+      "https://www.uscis.gov/citizenship/learn-about-citizenship/citizenship-and-naturalization/i-am-a-lawful-permanent-resident-of-5-years"
+    ],
+    "pr_fastest_years": 0,
+    "pr_standard_years": 0,
+    "reform_effective_date": null,
+    "reform_stage": "none",
+    "region": "north_america",
+    "runwhere_compare_url": "https://runwhere.org/compare/pr-citizenship/#us",
+    "runwhere_country_url": "https://runwhere.org/us/"
+  }
+]

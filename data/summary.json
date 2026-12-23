@@ -1,5 +1,9 @@
 {
+  "calendar_ics": "https://runwhere.org/calendar/policy-dates.ics",
+  "calendar_url": "https://runwhere.org/calendar/",
   "code_license": "MIT",
+  "compare_pr_citizenship_url": "https://runwhere.org/compare/pr-citizenship/",
+  "compare_salary_thresholds_url": "https://runwhere.org/compare/work-visa-salary/",
   "countries": [
     {
       "country": "AE",
@@ -451,6 +455,7 @@
     }
   ],
   "counts": {
+    "calendar_milestones": 75,
     "countries": 32,
     "occupation_countries": 31,
     "occupation_country_pairs": 1340,
@@ -459,12 +464,15 @@
     "official_agency_domains": 290,
     "policy_changes": 28,
     "policy_news_events": 77,
+    "pr_citizenship_countries": 32,
     "published_policies": 1166,
     "roadmap_edges": 564,
     "roadmap_main_nodes": 365,
     "roadmap_supplementary_paths": 654,
     "roadmap_total_paths": 1019,
     "roadmaps": 32,
+    "salary_threshold_countries": 22,
+    "salary_threshold_entries": 111,
     "total_change_records": 105
   },
   "data_license": "CC-BY-4.0",
@@ -502,6 +510,25 @@
       "json": "data/official-agencies.json",
       "record_count": 297
     },
+    "policy_calendar": {
+      "csv": "data/policy-calendar.csv",
+      "fields": [
+        "id",
+        "date",
+        "precision",
+        "country",
+        "country_name_zh",
+        "country_name_en",
+        "event_kind",
+        "status",
+        "title_zh",
+        "official_url",
+        "runwhere_url"
+      ],
+      "ics": "feeds/immigration-policy-calendar.ics",
+      "json": "data/policy-calendar.json",
+      "record_count": 75
+    },
     "policy_changes": {
       "csv": "data/policy-changes.csv",
       "csv_list_delimiter": ";",
@@ -519,6 +546,28 @@
       "json": "data/policy-changes.json",
       "record_count": 105
     },
+    "pr_citizenship_index": {
+      "csv": "data/pr-citizenship-index.csv",
+      "csv_list_delimiter": ";",
+      "fields": [
+        "country",
+        "country_name_zh",
+        "country_name_en",
+        "region",
+        "has_pr_pathway",
+        "pr_standard_years",
+        "pr_fastest_years",
+        "citizenship_standard_years",
+        "dual_citizenship",
+        "reform_stage",
+        "reform_effective_date",
+        "official_urls",
+        "runwhere_country_url",
+        "runwhere_compare_url"
+      ],
+      "json": "data/pr-citizenship-index.json",
+      "record_count": 32
+    },
     "roadmaps_index": {
       "csv": "data/roadmaps-index.csv",
       "fields": [
@@ -534,10 +583,36 @@
       ],
       "json": "data/roadmaps-index.json",
       "record_count": 32
+    },
+    "salary_thresholds": {
+      "csv": "data/salary-thresholds.csv",
+      "fields": [
+        "id",
+        "country",
+        "country_name_zh",
+        "country_name_en",
+        "visa_code",
+        "visa_name_zh",
+        "visa_name_en",
+        "track_zh",
+        "track_en",
+        "category",
+        "year",
+        "effective_date",
+        "status",
+        "amount",
+        "currency",
+        "period",
+        "annualized_amount",
+        "official_url",
+        "runwhere_policy_url"
+      ],
+      "json": "data/salary-thresholds.json",
+      "record_count": 111
     }
   },
   "homepage": "https://runwhere.org/",
-  "latest_update_date": "2026-12-13",
+  "latest_update_date": "2026-12-23",
   "llms_txt": "https://runwhere.org/llms.txt",
   "project": "RunWhere Global Immigration Index",
   "rss_feed": "https://runwhere.org/news/rss.xml",

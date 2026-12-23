@@ -1,0 +1,1183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//RunWhere//Global Immigration Policy Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RunWhere Global Immigration Policy Calendar
+X-WR-CALDESC:Official effective dates and application opening windows for g
+ lobal visa and immigration policy changes (runwhere.org/calendar/).
+BEGIN:VEVENT
+UID:ev-ca-2026-06-09-effective-ca-pnp-bridging-open-work-permit-aor-2026@ru
+ nwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+SUMMARY:[CA · 加拿大] 加拿大省提名过桥开放工签的替代交
+ 件安排将于12月31日到期
+DESCRIPTION:加拿大省提名过桥开放工签的替代交件安排将于
+ 12月31日到期\nOfficial: https://www.canada.ca/en/immigration-refugees-
+ citizenship/corporate/publications-manuals/operational-bulletins-manuals/b
+ ulletins-2026/699.html\nDetails: https://runwhere.org/news/ca-pnp-bridging
+ -open-work-permit-aor-2026/
+URL:https://runwhere.org/news/ca-pnp-bridging-open-work-permit-aor-2026/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-10-05-effective-ontario-owp-income-score-2026@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:[CA · 加拿大] 加拿大：OWP收入历史评分新增8万加元
+ 及以上10分档
+DESCRIPTION:加拿大：OWP收入历史评分新增8万加元及以上10分
+ 档\nOfficial: https://www.ontario.ca/page/2026-ontario-immigrant-nominee-
+ program-updates\nDetails: https://runwhere.org/news/ontario-owp-income-sco
+ re-2026/
+URL:https://runwhere.org/news/ontario-owp-income-score-2026/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-gb-2026-10-08-gb-skilled-worker-11@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:[GB · 英国] 获现代奴役肯定最终认定者可解除担保
+ 工作限制
+DESCRIPTION:获现代奴役肯定最终认定者可解除担保工作限制
+ \nOfficial: https://www.gov.uk/government/publications/workers-and-tempora
+ ry-workers-guidance-for-sponsors-part-2-sponsor-a-worker/workers-and-tempo
+ rary-workers-guidance-for-sponsors-part-2-sponsor-a-worker-accessible--2\n
+ Details: https://runwhere.org/gb/policies/gb-skilled-worker/
+URL:https://runwhere.org/gb/policies/gb-skilled-worker/
+STATUS:CONFIRMED
+CATEGORIES:United Kingdom,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-10-13-effective-ca-express-entry-pnp-draw-448-2026@runwhere.
+ org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:[CA · 加拿大] 加拿大：第448轮省提名抽选发出752份
+ 邀请
+DESCRIPTION:加拿大：第448轮省提名抽选发出752份邀请\nOfficia
+ l: https://www.canada.ca/en/immigration-refugees-citizenship/services/immi
+ grate-canada/express-entry/apply-permanent-residence.html\nDetails: https:
+ //runwhere.org/news/ca-express-entry-pnp-draw-448-2026/
+URL:https://runwhere.org/news/ca-express-entry-pnp-draw-448-2026/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-10-14-effective-ca-ircc-application-status-tracker-relaunc@r
+ unwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:[CA · 加拿大] 加拿大：申请状态追踪器恢复使用
+DESCRIPTION:加拿大：申请状态追踪器恢复使用\nOfficial: https:
+ //www.canada.ca/en/immigration-refugees-citizenship/services/application/a
+ pplication-status-tracker.html\nDetails: https://runwhere.org/news/ca-ircc
+ -application-status-tracker-relaunch-2026/
+URL:https://runwhere.org/news/ca-ircc-application-status-tracker-relaunch-2
+ 026/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-10-16-effective-ca-express-entry-french-draw-450-2026@runwhe
+ re.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:[CA · 加拿大] 加拿大：本轮法语抽选最低CRS由上轮3
+ 82升至435
+DESCRIPTION:加拿大：本轮法语抽选最低CRS由上轮382升至435\nO
+ fficial: https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_1
+ 23_en.json\nDetails: https://runwhere.org/news/ca-express-entry-french-dra
+ w-450-2026/
+URL:https://runwhere.org/news/ca-express-entry-french-draw-450-2026/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-10-26-effective-ca-express-entry-pnp-draw-451-2026-10-26@run
+ where.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:[CA · 加拿大] 加拿大：第451轮省提名类别邀请数量
+ 与排名
+DESCRIPTION:加拿大：第451轮省提名类别邀请数量与排名\nOffi
+ cial: https://www.canada.ca/en/immigration-refugees-citizenship/services/i
+ mmigrate-canada/provincial-nominees/express-entry/get-confirm-nomination.h
+ tml\nDetails: https://runwhere.org/news/ca-express-entry-pnp-draw-451-2026
+ -10-26/
+URL:https://runwhere.org/news/ca-express-entry-pnp-draw-451-2026-10-26/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-10-27-effective-canada-express-entry-french-draw-452-2026@ru
+ nwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:[CA · 加拿大] 加拿大：第452轮法语类别发出5\,000份
+ 永居申请邀请
+DESCRIPTION:加拿大：第452轮法语类别发出5\,000份永居申请邀
+ 请\nOfficial: https://www.canada.ca/en/immigration-refugees-citizenship/c
+ orporate/mandate/policies-operational-instructions-agreements/ministerial-
+ instructions/express-entry-application-management-system/current.html\nDet
+ ails: https://runwhere.org/news/canada-express-entry-french-draw-452-2026/
+URL:https://runwhere.org/news/canada-express-entry-french-draw-452-2026/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-nz-2026-10-27-effective-nz-changes-to-student-visas-2026@runwhere.or
+ g
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:[NZ · 新西兰] 新西兰调整学生签证工作条件、期限
+ 及审理规则
+DESCRIPTION:新西兰调整学生签证工作条件、期限及审理规则
+ \nOfficial: https://www.immigration.govt.nz/about-us/news-centre/changes-t
+ o-student-visas/\nDetails: https://runwhere.org/news/nz-changes-to-student
+ -visas-2026/
+URL:https://runwhere.org/news/nz-changes-to-student-visas-2026/
+STATUS:CONFIRMED
+CATEGORIES:New Zealand,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-10-28-effective-ca-paid-immigration-representative-penalti@r
+ unwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:[CA · 加拿大] 加拿大：新增对违规付费移民及公民
+ 身份代表的处罚
+DESCRIPTION:加拿大：新增对违规付费移民及公民身份代表的
+ 处罚\nOfficial: https://www.canada.ca/en/immigration-refugees-citizenshi
+ p/corporate/partners-service-providers/break-rules-advice-representation.h
+ tml\nDetails: https://runwhere.org/news/ca-paid-immigration-representative
+ -penalties-2026/
+URL:https://runwhere.org/news/ca-paid-immigration-representative-penalties-
+ 2026/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-10-29-effective-ca-bcpnp-high-economic-impact-draw-october-2
+ @runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:[CA · 加拿大] 加拿大：BC省向达到131分的候选人发
+ 出248份邀请
+DESCRIPTION:加拿大：BC省向达到131分的候选人发出248份邀请\
+ nOfficial: https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provinci
+ al-nominee-program/invitations-to-apply\nDetails: https://runwhere.org/new
+ s/ca-bcpnp-high-economic-impact-draw-october-2026/
+URL:https://runwhere.org/news/ca-bcpnp-high-economic-impact-draw-october-20
+ 26/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-10-29-effective-ca-bcpnp-high-economic-impact-draw-october-1
+ @runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:[CA · 加拿大] 加拿大：薪资条件降至时薪49加元、
+ 年薪99\,000加元
+DESCRIPTION:加拿大：薪资条件降至时薪49加元、年薪99\,000加
+ 元\nOfficial: https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-prov
+ incial-nominee-program/invitations-to-apply\nDetails: https://runwhere.org
+ /news/ca-bcpnp-high-economic-impact-draw-october-2026/
+URL:https://runwhere.org/news/ca-bcpnp-high-economic-impact-draw-october-20
+ 26/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fr-2026-11-02-applications-open-france-cesp-health-students-2026-202
+ 7@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:[FR · 法国] 法国：2026-2027学年CESP申请提交窗口
+DESCRIPTION:法国：2026-2027学年CESP申请提交窗口\nOfficial: https
+ ://www.service-public.gouv.fr/particuliers/actualites/A19107\nDetails: htt
+ ps://runwhere.org/news/france-cesp-health-students-2026-2027/
+URL:https://runwhere.org/news/france-cesp-health-students-2026-2027/
+STATUS:CONFIRMED
+CATEGORIES:France,Applications Open
+END:VEVENT
+BEGIN:VEVENT
+UID:change-ca-2026-11-03-ca-express-entry-2@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:[CA · 加拿大] 高薪职业的加拿大工作经验与工作邀
+ 约按档计分
+DESCRIPTION:高薪职业的加拿大工作经验与工作邀约按档计分
+ \nOfficial: https://www.canada.ca/en/immigration-refugees-citizenship/news
+ /2026/10/changes-to-express-entry-for-high-wage-occupations.html\nDetails:
+  https://runwhere.org/ca/policies/ca-express-entry/
+URL:https://runwhere.org/ca/policies/ca-express-entry/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-au-2026-11-12-au-training-1@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:[AU · 澳大利亚] 澳大利亚407培训签证：2026年11月12
+ 日起，递交和获批时均须在境外
+DESCRIPTION:澳大利亚407培训签证：2026年11月12日起，递交和
+ 获批时均须在境外\nOfficial: https://immi.homeaffairs.gov.au/visas/
+ getting-a-visa/visa-listing/changes-to-training-visa-407-application-rules
+ \nDetails: https://runwhere.org/au/policies/au-training/
+URL:https://runwhere.org/au/policies/au-training/
+STATUS:CONFIRMED
+CATEGORIES:Australia,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-us-2026-11-16-effective-us-f-j-i-fixed-admission-rule-vacated-2026@r
+ unwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:[US · 美国] 美国：撤销F、J、I类固定期限入境规则
+DESCRIPTION:美国：撤销F、J、I类固定期限入境规则\nOfficial: 
+ https://storage.courtlistener.com/recap/gov.uscourts.mad.305059/gov.uscour
+ ts.mad.305059.73.0.pdf\nDetails: https://runwhere.org/news/us-f-j-i-fixed-
+ admission-rule-vacated-2026/
+URL:https://runwhere.org/news/us-f-j-i-fixed-admission-rule-vacated-2026/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-11-18-effective-ca-tfwp-job-bank-wage-update-2026@runwhere.o
+ rg
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:[CA · 加拿大] 加拿大：Job Bank 更新工资数据，适用
+ 岗位须复核工资
+DESCRIPTION:加拿大：Job Bank 更新工资数据，适用岗位须复核
+ 工资\nOfficial: https://www.canada.ca/en/employment-social-development/s
+ ervices/foreign-workers/median-wage.html\nDetails: https://runwhere.org/ne
+ ws/ca-tfwp-job-bank-wage-update-2026/
+URL:https://runwhere.org/news/ca-tfwp-job-bank-wage-update-2026/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-nz-2026-11-23-effective-nz-impact-of-microsoft-outage-2026@runwhere.
+ org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:[NZ · 新西兰] 微软故障致新西兰暂停签证审理，多
+ 项系统变更延期
+DESCRIPTION:微软故障致新西兰暂停签证审理，多项系统变更
+ 延期\nOfficial: https://www.immigration.govt.nz/about-us/news-centre/imp
+ act-of-microsoft-outage/\nDetails: https://runwhere.org/news/nz-impact-of-
+ microsoft-outage-2026/
+URL:https://runwhere.org/news/nz-impact-of-microsoft-outage-2026/
+STATUS:CONFIRMED
+CATEGORIES:New Zealand,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-nz-2026-11-23-nz-post-study-work-17@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:[NZ · 新西兰] 新西兰毕业后工作签证：11月23日起改
+ 用新版在线申请系统
+DESCRIPTION:新西兰毕业后工作签证：11月23日起改用新版在
+ 线申请系统\nOfficial: https://www.immigration.govt.nz/about-us/news-c
+ entre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigr
+ ation-online/\nDetails: https://runwhere.org/nz/policies/nz-post-study-wor
+ k/
+URL:https://runwhere.org/nz/policies/nz-post-study-work/
+STATUS:CONFIRMED
+CATEGORIES:New Zealand,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-au-2026-11-28-effective-australia-onshore-visa-application-charge@ru
+ nwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:[AU · 澳大利亚] 澳大利亚九类签证新增境内申请费
+ ，每人1\,500澳元
+DESCRIPTION:澳大利亚九类签证新增境内申请费，每人1\,500澳
+ 元\nOfficial: https://www.legislation.gov.au/F2026L01607/asmade/2026-11-2
+ 7/es/original/pdf\nDetails: https://runwhere.org/news/australia-onshore-vi
+ sa-application-charge-2026/
+URL:https://runwhere.org/news/australia-onshore-visa-application-charge-202
+ 6/
+STATUS:CONFIRMED
+CATEGORIES:Australia,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-nz-2026-11-30-nz-skilled-migrant-residence-18@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:[NZ · 新西兰] 新西兰技术移民居民签证调整优先审
+ 理规则
+DESCRIPTION:新西兰技术移民居民签证调整优先审理规则\nOffi
+ cial: https://www.immigration.govt.nz/about-us/news-centre/changes-to-prio
+ ritisation-for-skilled-migrant-category-resident-visa-applications/\nDetai
+ ls: https://runwhere.org/nz/policies/nz-skilled-migrant-residence/
+URL:https://runwhere.org/nz/policies/nz-skilled-migrant-residence/
+STATUS:CONFIRMED
+CATEGORIES:New Zealand,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca-2026-12-01-effective-ca-iec-restoration-fee-increase-december-2@r
+ unwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:[CA · 加拿大] 加拿大上调身份恢复、IEC及返加授权
+ 等申请费
+DESCRIPTION:加拿大上调身份恢复、IEC及返加授权等申请费\nO
+ fficial: https://ircc.canada.ca/english/information/fees/fee-changes.asp\n
+ Details: https://runwhere.org/news/ca-iec-restoration-fee-increase-decembe
+ r-2026/
+URL:https://runwhere.org/news/ca-iec-restoration-fee-increase-december-2026
+ /
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-my-2026-12-01-applications-open-malaysia-de-rantau-four-year-renewal
+ -2026@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:[MY · 马来西亚] 马来西亚：过渡期暂停新申请，部
+ 分持有人仍可首次续签
+DESCRIPTION:马来西亚：过渡期暂停新申请，部分持有人仍可
+ 首次续签\nOfficial: https://www.mdec.my/api/media/file/Enhanced-DERant
+ au-Pass%20Framework-FAQ-v1_%20NM.pdf\nDetails: https://runwhere.org/news/m
+ alaysia-de-rantau-four-year-renewal-2026/
+URL:https://runwhere.org/news/malaysia-de-rantau-four-year-renewal-2026/
+STATUS:CONFIRMED
+CATEGORIES:Malaysia,Applications Open
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-my-2026-12-01-effective-malaysia-de-rantau-four-year-renewal-2026-1@
+ runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:[MY · 马来西亚] 马来西亚：合资格持有人最长可申
+ 请停留期增至四年
+DESCRIPTION:马来西亚：合资格持有人最长可申请停留期增至
+ 四年\nOfficial: https://www.mdec.my/api/media/file/Enhanced-DERantau-Pas
+ s%20Framework-FAQ-v1_%20NM.pdf\nDetails: https://runwhere.org/news/malaysi
+ a-de-rantau-four-year-renewal-2026/
+URL:https://runwhere.org/news/malaysia-de-rantau-four-year-renewal-2026/
+STATUS:CONFIRMED
+CATEGORIES:Malaysia,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-my-2026-12-01-effective-malaysia-de-rantau-four-year-renewal-2026-2@
+ runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:[MY · 马来西亚] 马来西亚：科技人才最低年收入门
+ 槛提高至36\,000美元
+DESCRIPTION:马来西亚：科技人才最低年收入门槛提高至36\,00
+ 0美元\nOfficial: https://www.mdec.my/api/media/file/Enhanced-DERantau-Pa
+ ss%20Framework-FAQ-v1_%20NM.pdf\nDetails: https://runwhere.org/news/malays
+ ia-de-rantau-four-year-renewal-2026/
+URL:https://runwhere.org/news/malaysia-de-rantau-four-year-renewal-2026/
+STATUS:CONFIRMED
+CATEGORIES:Malaysia,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-se-2026-12-02-effective-se-work-permit-renewal-salary-2026@runwhere.
+ org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:[SE · 瑞典] 瑞典：旧工签续期的常规工资门槛升至
+ 中位数的90%
+DESCRIPTION:瑞典：旧工签续期的常规工资门槛升至中位数的
+ 90%\nOfficial: https://www.migrationsverket.se/en/word-explanations/a-good
+ -living---maintenance-requirement-for-work-permits.html\nDetails: https://
+ runwhere.org/news/se-work-permit-renewal-salary-2026/
+URL:https://runwhere.org/news/se-work-permit-renewal-salary-2026/
+STATUS:CONFIRMED
+CATEGORIES:Sweden,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-nz-2026-12-07-nz-active-investor-plus-16@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[NZ · 新西兰] 新西兰积极投资者 Plus 签证：2026年12
+ 月7日起，Growth 类别接受获批的长租住房管理基金
+DESCRIPTION:新西兰积极投资者 Plus 签证：2026年12月7日起，Gr
+ owth 类别接受获批的长租住房管理基金\nOfficial: https://www.
+ immigration.govt.nz/about-us/news-centre/investor-visa-changes-take-effect
+ -on-7-december/\nDetails: https://runwhere.org/nz/policies/nz-active-inves
+ tor-plus/
+URL:https://runwhere.org/nz/policies/nz-active-investor-plus/
+STATUS:CONFIRMED
+CATEGORIES:New Zealand,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-dk-2026-12-08-dk-permanent-residence-8@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:[DK · 丹麦] 丹麦移民局奥登塞服务点停止接受新预
+ 约，2027年1月1日关闭
+DESCRIPTION:丹麦移民局奥登塞服务点停止接受新预约，2027
+ 年1月1日关闭\nOfficial: https://www.nyidanmark.dk/en-GB/News-Front-Pa
+ ge/2026/12/The-Danish-Immigration-Service%E2%80%99s-Citizen-Service-in-Ode
+ nse-is-closing\nDetails: https://runwhere.org/dk/policies/dk-permanent-res
+ idence/
+URL:https://runwhere.org/dk/policies/dk-permanent-residence/
+STATUS:CONFIRMED
+CATEGORIES:Denmark,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-dk-2026-12-08-dk-residence-card-reentry-10@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:[DK · 丹麦] 丹麦移民局奥登塞服务点停止新预约，2
+ 027年1月1日关闭
+DESCRIPTION:丹麦移民局奥登塞服务点停止新预约，2027年1月1
+ 日关闭\nOfficial: https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/
+ 12/The-Danish-Immigration-Service%E2%80%99s-Citizen-Service-in-Odense-is-c
+ losing\nDetails: https://runwhere.org/dk/policies/dk-residence-card-reentr
+ y/
+URL:https://runwhere.org/dk/policies/dk-residence-card-reentry/
+STATUS:CONFIRMED
+CATEGORIES:Denmark,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-dk-2026-12-08-dk-permit-extension-9@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:[DK · 丹麦] 配偶或伴侣家庭团聚居留续期：奥登塞
+ 停止接受照片和指纹采集新预约
+DESCRIPTION:配偶或伴侣家庭团聚居留续期：奥登塞停止接受
+ 照片和指纹采集新预约\nOfficial: https://www.nyidanmark.dk/en-GB/
+ News-Front-Page/2026/12/The-Danish-Immigration-Service%E2%80%99s-Citizen-S
+ ervice-in-Odense-is-closing\nDetails: https://runwhere.org/dk/policies/dk-
+ permit-extension/
+URL:https://runwhere.org/dk/policies/dk-permit-extension/
+STATUS:CONFIRMED
+CATEGORIES:Denmark,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-kr-2026-12-09-kr-specific-activities-13@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[KR · 韩国] 韩国 E-7-2 外籍医疗协调员增聘门槛降至
+ 近一年招徕700名外国患者
+DESCRIPTION:韩国 E-7-2 外籍医疗协调员增聘门槛降至近一年
+ 招徕700名外国患者\nOfficial: https://www.immigration.go.kr/bbs/immi
+ gration/214/503014/download.do\nDetails: https://runwhere.org/kr/policies/
+ kr-specific-activities/
+URL:https://runwhere.org/kr/policies/kr-specific-activities/
+STATUS:CONFIRMED
+CATEGORIES:South Korea,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-us-2026-12-09-us-green-card-replacement-23@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[US · 美国] 绿卡未送达或资料有误：I-90 补领流程
+ 与费用
+DESCRIPTION:绿卡未送达或资料有误：I-90 补领流程与费用\nOf
+ ficial: https://www.uscis.gov/policy-manual/volume-11-part-a-chapter-3\nDe
+ tails: https://runwhere.org/us/policies/us-green-card-replacement/
+URL:https://runwhere.org/us/policies/us-green-card-replacement/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-us-2026-12-09-us-employment-authorization-21@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[US · 美国] 美国工卡未送达的补发费用与组合卡补
+ 领规则
+DESCRIPTION:美国工卡未送达的补发费用与组合卡补领规则\nO
+ fficial: https://www.uscis.gov/green-card/green-card-processes-and-procedu
+ res/employment-authorization-document\nDetails: https://runwhere.org/us/po
+ licies/us-employment-authorization/
+URL:https://runwhere.org/us/policies/us-employment-authorization/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-us-2026-12-09-us-travel-documents-25@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[US · 美国] 美国旅行文件未送达通常须重新递表补
+ 发，因 USCIS 出错更正信息不收新申请费
+DESCRIPTION:美国旅行文件未送达通常须重新递表补发，因 US
+ CIS 出错更正信息不收新申请费\nOfficial: https://www.uscis.gov/
+ policy-manual/volume-11-part-a-chapter-3\nDetails: https://runwhere.org/us
+ /policies/us-travel-documents/
+URL:https://runwhere.org/us/policies/us-travel-documents/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-us-2026-12-10-effective-us-h2b-supplemental-visas-fy-2027@runwhere.o
+ rg
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:[US · 美国] 美国2027财年追加最多64\,716个 H-2B 名额
+ ，首批开放递件
+DESCRIPTION:美国2027财年追加最多64\,716个 H-2B 名额，首批开
+ 放递件\nOfficial: https://www.govinfo.gov/content/pkg/FR-2026-12-11/htm
+ l/2026-25257.htm\nDetails: https://runwhere.org/news/us-h2b-supplemental-v
+ isas-fy-2027/
+URL:https://runwhere.org/news/us-h2b-supplemental-visas-fy-2027/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-us-2026-12-11-applications-open-us-h2b-supplemental-visas-fy-2027@ru
+ nwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[US · 美国] 美国：首批22\,000个返聘名额开始收件
+DESCRIPTION:美国：首批22\,000个返聘名额开始收件\nOfficial: ht
+ tps://www.govinfo.gov/content/pkg/FR-2026-12-11/html/2026-25257.htm\nDetai
+ ls: https://runwhere.org/news/us-h2b-supplemental-visas-fy-2027/
+URL:https://runwhere.org/news/us-h2b-supplemental-visas-fy-2027/
+STATUS:CONFIRMED
+CATEGORIES:United States,Applications Open
+END:VEVENT
+BEGIN:VEVENT
+UID:change-ca-2027-01-01-ca-study-permit-4@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[CA · 加拿大] 加拿大2027年学签预计最多签发403\,000
+ 份，须附PAL/TAL的申请最多受理309\,670份
+DESCRIPTION:加拿大2027年学签预计最多签发403\,000份，须附PAL
+ /TAL的申请最多受理309\,670份\nOfficial: https://www.canada.ca/en/i
+ mmigration-refugees-citizenship/news/notices/2027-provincial-territorial-a
+ llocations-international-student-cap.html\nDetails: https://runwhere.org/c
+ a/policies/ca-study-permit/
+URL:https://runwhere.org/ca/policies/ca-study-permit/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-ca-2027-01-01-ca-pr-applicant-work-permit-3@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[CA · 加拿大] 境内省提名过桥开放工签：永居收件
+ 确认信替代安排持续至2026年12月31日
+DESCRIPTION:境内省提名过桥开放工签：永居收件确认信替代
+ 安排持续至2026年12月31日\nOfficial: https://www.canada.ca/en/immig
+ ration-refugees-citizenship/corporate/publications-manuals/operational-bul
+ letins-manuals/bulletins-2026/699.html\nDetails: https://runwhere.org/ca/p
+ olicies/ca-pr-applicant-work-permit/
+URL:https://runwhere.org/ca/policies/ca-pr-applicant-work-permit/
+STATUS:CONFIRMED
+CATEGORIES:Canada,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ch-2027-01-01-effective-ch-third-country-work-permit-quotas-2027@run
+ where.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[CH · 瑞士] 瑞士：第三国工作许可配额维持在8\,500
+ 个
+DESCRIPTION:瑞士：第三国工作许可配额维持在8\,500个\nOfficia
+ l: https://www.admin.ch/en/newnsb/dvHGtzzJ-yR0\nDetails: https://runwhere.
+ org/news/ch-third-country-work-permit-quotas-2027/
+URL:https://runwhere.org/news/ch-third-country-work-permit-quotas-2027/
+STATUS:CONFIRMED
+CATEGORIES:Switzerland,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-cz-2027-01-01-cz-employee-card-5@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[CZ · 捷克] 捷克在乌克兰新增雇员卡申请渠道，主
+ 要面向曾持捷克临时保护的乌克兰公民
+DESCRIPTION:捷克在乌克兰新增雇员卡申请渠道，主要面向曾
+ 持捷克临时保护的乌克兰公民\nOfficial: https://ipc.gov.cz/prip
+ ravovane-zmeny-v-podavani-zadosti-o-kratkodoba-viza-a-zamestnanecke-karty-
+ pro-obcany-ukrajiny-a-beloruska/\nDetails: https://runwhere.org/cz/policie
+ s/cz-employee-card/
+URL:https://runwhere.org/cz/policies/cz-employee-card/
+STATUS:CONFIRMED
+CATEGORIES:Czechia,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dk-2027-01-01-effective-dk-collective-agreement-work-permit-2027@run
+ where.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[DK · 丹麦] 丹麦集体协议工签雇主认证改至 2027 年 
+ 1 月开放，年薪门槛 32.2 万克朗
+DESCRIPTION:丹麦集体协议工签雇主认证改至 2027 年 1 月开放
+ ，年薪门槛 32.2 万克朗\nOfficial: https://www.nyidanmark.dk/en-GB/
+ News-Front-Page/2026/10/New-work-scheme-at-SIRI-per-1-January-2027\nDetail
+ s: https://runwhere.org/news/dk-collective-agreement-work-permit-2027/
+URL:https://runwhere.org/news/dk-collective-agreement-work-permit-2027/
+STATUS:CONFIRMED
+CATEGORIES:Denmark,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dk-2027-01-01-effective-dk-odense-immigration-service-closure-2027@r
+ unwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[DK · 丹麦] 丹麦：奥登塞接待既有预约至12月18日，
+ 2027年1月1日关闭
+DESCRIPTION:丹麦：奥登塞接待既有预约至12月18日，2027年1月
+ 1日关闭\nOfficial: https://www.nyidanmark.dk/en-GB/News-Front-Page/2026
+ /12/The-Danish-Immigration-Service%E2%80%99s-Citizen-Service-in-Odense-is-
+ closing\nDetails: https://runwhere.org/news/dk-odense-immigration-service-
+ closure-2027/
+URL:https://runwhere.org/news/dk-odense-immigration-service-closure-2027/
+STATUS:CONFIRMED
+CATEGORIES:Denmark,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-gb-2027-01-01-effective-gb-skilled-worker-shortage-list-changes-20@r
+ unwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[GB · 英国] 英国技术工签临时短缺清单减至28个职
+ 业，移民薪资清单撤销
+DESCRIPTION:英国技术工签临时短缺清单减至28个职业，移民
+ 薪资清单撤销\nOfficial: https://www.gov.uk/government/news/overseas-
+ recruitment-tightened-as-government-restores-fairness-to-migration-system\
+ nDetails: https://runwhere.org/news/gb-skilled-worker-shortage-list-change
+ s-2027/
+URL:https://runwhere.org/news/gb-skilled-worker-shortage-list-changes-2027/
+STATUS:CONFIRMED
+CATEGORIES:United Kingdom,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-gb-2027-01-01-effective-gb-earned-settlement-reform-2026-1@runwhere.
+ org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[GB · 英国] 英国：28 项新版临时短缺清单（TSL）取
+ 代原临时版本
+DESCRIPTION:英国：28 项新版临时短缺清单（TSL）取代原临时
+ 版本\nOfficial: https://www.gov.uk/government/news/home-secretary-unveil
+ s-new-rules-for-migrants-settling-in-the-uk\nDetails: https://runwhere.org
+ /news/gb-earned-settlement-reform-2026/
+URL:https://runwhere.org/news/gb-earned-settlement-reform-2026/
+STATUS:CONFIRMED
+CATEGORIES:United Kingdom,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-gb-2027-01-01-effective-gb-earned-settlement-reform-2026-2@runwhere.
+ org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[GB · 英国] 英国：撤销移民薪资清单（ISL），符合
+ 条件者保留续签或换岗过渡安排
+DESCRIPTION:英国：撤销移民薪资清单（ISL），符合条件者保
+ 留续签或换岗过渡安排\nOfficial: https://www.gov.uk/government/ne
+ ws/home-secretary-unveils-new-rules-for-migrants-settling-in-the-uk\nDetai
+ ls: https://runwhere.org/news/gb-earned-settlement-reform-2026/
+URL:https://runwhere.org/news/gb-earned-settlement-reform-2026/
+STATUS:CONFIRMED
+CATEGORIES:United Kingdom,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-my-2027-01-01-my-pass-procedures-15@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[MY · 马来西亚] 马来西亚2027年1月1日起停止受理四
+ 类 ESD Online 准证申请被拒后的退款请求
+DESCRIPTION:马来西亚2027年1月1日起停止受理四类 ESD Online 准
+ 证申请被拒后的退款请求\nOfficial: https://esd.imi.gov.my/portal
+ /latest-news/announcement/rejected-application-refund-2027/\nDetails: http
+ s://runwhere.org/my/policies/my-pass-procedures/
+URL:https://runwhere.org/my/policies/my-pass-procedures/
+STATUS:CONFIRMED
+CATEGORIES:Malaysia,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-my-2027-01-01-my-employment-pass-14@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[MY · 马来西亚] 马来西亚外籍岗位接班计划要求自2
+ 027年1月1日起实施
+DESCRIPTION:马来西亚外籍岗位接班计划要求自2027年1月1日起
+ 实施\nOfficial: https://esd.imi.gov.my/portal/latest-news/announcement/\
+ nDetails: https://runwhere.org/my/policies/my-employment-pass/
+URL:https://runwhere.org/my/policies/my-employment-pass/
+STATUS:CONFIRMED
+CATEGORIES:Malaysia,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-sg-2027-01-01-effective-sg-employment-pass-shortage-occupation-lis-2
+ @runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[SG · 新加坡] 新加坡：人工智能短缺职业拆为两类
+DESCRIPTION:新加坡：人工智能短缺职业拆为两类\nOfficial: htt
+ ps://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility\nDetail
+ s: https://runwhere.org/news/sg-employment-pass-shortage-occupation-list-2
+ 027/
+URL:https://runwhere.org/news/sg-employment-pass-shortage-occupation-list-2
+ 027/
+STATUS:CONFIRMED
+CATEGORIES:Singapore,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-sg-2027-01-01-effective-sg-employment-pass-compass-c2-2027-2@runwher
+ e.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[SG · 新加坡] 新加坡：更新 C2 的10分专业资格名单
+DESCRIPTION:新加坡：更新 C2 的10分专业资格名单\nOfficial: htt
+ ps://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility\nDetail
+ s: https://runwhere.org/news/sg-employment-pass-compass-c2-2027/
+URL:https://runwhere.org/news/sg-employment-pass-compass-c2-2027/
+STATUS:CONFIRMED
+CATEGORIES:Singapore,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-sg-2027-01-01-effective-sg-employment-pass-compass-c2-2027-1@runwher
+ e.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[SG · 新加坡] 新加坡：更新 C2 的20分院校名单
+DESCRIPTION:新加坡：更新 C2 的20分院校名单\nOfficial: https://w
+ ww.mom.gov.sg/passes-and-permits/employment-pass/eligibility\nDetails: htt
+ ps://runwhere.org/news/sg-employment-pass-compass-c2-2027/
+URL:https://runwhere.org/news/sg-employment-pass-compass-c2-2027/
+STATUS:CONFIRMED
+CATEGORIES:Singapore,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-sg-2027-01-01-effective-sg-employment-pass-shortage-occupation-lis-1
+ @runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[SG · 新加坡] 新加坡：更新就业准证短缺职业清单
+DESCRIPTION:新加坡：更新就业准证短缺职业清单\nOfficial: htt
+ ps://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility\nDetail
+ s: https://runwhere.org/news/sg-employment-pass-shortage-occupation-list-2
+ 027/
+URL:https://runwhere.org/news/sg-employment-pass-shortage-occupation-list-2
+ 027/
+STATUS:CONFIRMED
+CATEGORIES:Singapore,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-sg-2027-01-01-effective-sg-childcare-leave-2028@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:[SG · 新加坡] 新加坡：雇主从2027年起可报销全部合
+ 资格育儿假天数
+DESCRIPTION:新加坡：雇主从2027年起可报销全部合资格育儿
+ 假天数\nOfficial: https://www.mom.gov.sg/employment-practices/leave/chi
+ ldcare-leave/eligibility-and-entitlement\nDetails: https://runwhere.org/ne
+ ws/sg-childcare-leave-2028/
+URL:https://runwhere.org/news/sg-childcare-leave-2028/
+STATUS:CONFIRMED
+CATEGORIES:Singapore,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-gb-2027-01-04-effective-gb-earned-settlement-reform-2026@runwhere.or
+ g
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[GB · 英国] 英国：Appendix FM 家庭签证新增就业与收
+ 入真实性要求
+DESCRIPTION:英国：Appendix FM 家庭签证新增就业与收入真实性
+ 要求\nOfficial: https://www.gov.uk/government/news/home-secretary-unveil
+ s-new-rules-for-migrants-settling-in-the-uk\nDetails: https://runwhere.org
+ /news/gb-earned-settlement-reform-2026/
+URL:https://runwhere.org/news/gb-earned-settlement-reform-2026/
+STATUS:CONFIRMED
+CATEGORIES:United Kingdom,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-jp-2027-01-04-applications-open-japan-intra-company-transferee-2-202
+ 7@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[JP · 日本] 日本：认定证明书窗口先行受理
+DESCRIPTION:日本：认定证明书窗口先行受理\nOfficial: https://w
+ ww.moj.go.jp/isa/publications/newslist/list-procedures.html\nDetails: http
+ s://runwhere.org/news/japan-intra-company-transferee-2-2027/
+URL:https://runwhere.org/news/japan-intra-company-transferee-2-2027/
+STATUS:CONFIRMED
+CATEGORIES:Japan,Applications Open
+END:VEVENT
+BEGIN:VEVENT
+UID:change-us-2027-01-08-us-academic-student-19@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[US · 美国] F-1 学生搬家须按学生专用流程更新住址
+ 和邮寄地址
+DESCRIPTION:F-1 学生搬家须按学生专用流程更新住址和邮寄
+ 地址\nOfficial: https://www.uscis.gov/sites/default/files/document/polic
+ y-manual-updates/20261209-ChangeOfAddress.pdf\nDetails: https://runwhere.o
+ rg/us/policies/us-academic-student/
+URL:https://runwhere.org/us/policies/us-academic-student/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-us-2027-01-08-us-adjustment-of-status-20@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[US · 美国] I-485待审期间搬家：直接向USCIS更新地址
+DESCRIPTION:I-485待审期间搬家：直接向USCIS更新地址\nOfficial:
+  https://www.uscis.gov/sites/default/files/document/policy-manual-updates/
+ 20261209-ChangeOfAddress.pdf\nDetails: https://runwhere.org/us/policies/us
+ -adjustment-of-status/
+URL:https://runwhere.org/us/policies/us-adjustment-of-status/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-us-2027-01-08-us-exchange-visitor-22@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[US · 美国] 美国移民局建议 J-1 交流访问者另行报
+ 送地址变更
+DESCRIPTION:美国移民局建议 J-1 交流访问者另行报送地址变
+ 更\nOfficial: https://www.uscis.gov/sites/default/files/document/policy-m
+ anual-updates/20261209-ChangeOfAddress.pdf\nDetails: https://runwhere.org/
+ us/policies/us-exchange-visitor/
+URL:https://runwhere.org/us/policies/us-exchange-visitor/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-us-2027-01-08-us-vocational-student-26@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:[US · 美国] 美国移民局明确 M-1 学生须按专门流程
+ 更新住址和邮寄地址
+DESCRIPTION:美国移民局明确 M-1 学生须按专门流程更新住址
+ 和邮寄地址\nOfficial: https://www.uscis.gov/sites/default/files/docum
+ ent/policy-manual-updates/20261209-ChangeOfAddress.pdf\nDetails: https://r
+ unwhere.org/us/policies/us-vocational-student/
+URL:https://runwhere.org/us/policies/us-vocational-student/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-it-2027-01-12-applications-open-it-flussi-2027-work-quota-employer-p
+ refill@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:[IT · 意大利] 意大利：农业季节工递交日
+DESCRIPTION:意大利：农业季节工递交日\nOfficial: https://lavoro.
+ gov.it/documenti-e-norme/normativa/CC-7185-del-01102026\nDetails: https://
+ runwhere.org/news/it-flussi-2027-work-quota-employer-prefilling/
+URL:https://runwhere.org/news/it-flussi-2027-work-quota-employer-prefilling
+ /
+STATUS:CONFIRMED
+CATEGORIES:Italy,Applications Open
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-gb-2027-01-27-effective-gb-earned-settlement-reform-2026@runwhere.or
+ g
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:[GB · 英国] 英国 HC 791 移民规则落地：技术工签常
+ 规永居 2027 年 1 月 27 日延至 10 年
+DESCRIPTION:英国 HC 791 移民规则落地：技术工签常规永居 202
+ 7 年 1 月 27 日延至 10 年\nOfficial: https://www.gov.uk/government/n
+ ews/home-secretary-unveils-new-rules-for-migrants-settling-in-the-uk\nDeta
+ ils: https://runwhere.org/news/gb-earned-settlement-reform-2026/
+URL:https://runwhere.org/news/gb-earned-settlement-reform-2026/
+STATUS:CONFIRMED
+CATEGORIES:United Kingdom,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-cz-2027-02-01-cz-permanent-residence-6@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[CZ · 捷克] 捷克试行永久居留生物信息采集线上预
+ 约，采集时段自2027年2月起提供
+DESCRIPTION:捷克试行永久居留生物信息采集线上预约，采集
+ 时段自2027年2月起提供\nOfficial: https://ipc.gov.cz/testovaci-prov
+ oz-novych-funkci-v-online-objednavani/\nDetails: https://runwhere.org/cz/p
+ olicies/cz-permanent-residence/
+URL:https://runwhere.org/cz/policies/cz-permanent-residence/
+STATUS:CONFIRMED
+CATEGORIES:Czechia,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-cz-2027-02-01-cz-residence-procedures-7@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:[CZ · 捷克] 捷克试行生物信息采集线上预约，采集
+ 时段自 2027 年 2 月起提供
+DESCRIPTION:捷克试行生物信息采集线上预约，采集时段自 20
+ 27 年 2 月起提供\nOfficial: https://ipc.gov.cz/testovaci-provoz-novyc
+ h-funkci-v-online-objednavani/\nDetails: https://runwhere.org/cz/policies/
+ cz-residence-procedures/
+URL:https://runwhere.org/cz/policies/cz-residence-procedures/
+STATUS:CONFIRMED
+CATEGORIES:Czechia,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-it-2027-02-09-applications-open-it-flussi-2027-work-quota-employer-p
+ refill@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:[IT · 意大利] 意大利：旅游季节工递交日
+DESCRIPTION:意大利：旅游季节工递交日\nOfficial: https://lavoro.
+ gov.it/documenti-e-norme/normativa/CC-7185-del-01102026\nDetails: https://
+ runwhere.org/news/it-flussi-2027-work-quota-employer-prefilling/
+URL:https://runwhere.org/news/it-flussi-2027-work-quota-employer-prefilling
+ /
+STATUS:CONFIRMED
+CATEGORIES:Italy,Applications Open
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-us-2027-02-09-effective-us-h1b-perm-prevailing-wage-rule-omb-revie@r
+ unwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:[US · 美国] 美国正式发布 H-1B 与 PERM 涨薪最终规则
+ ，2027 年 2 月 9 日生效
+DESCRIPTION:美国正式发布 H-1B 与 PERM 涨薪最终规则，2027 年 
+ 2 月 9 日生效\nDetails: https://runwhere.org/news/us-h1b-perm-prevaili
+ ng-wage-rule-omb-review-2026/
+URL:https://runwhere.org/news/us-h1b-perm-prevailing-wage-rule-omb-review-2
+ 026/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-us-2027-02-12-us-temporary-protected-status-24@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:[US · 美国] 美国将于2027年2月12日终止黎巴嫩的临时
+ 保护身份（TPS）指定
+DESCRIPTION:美国将于2027年2月12日终止黎巴嫩的临时保护身
+ 份（TPS）指定\nOfficial: https://www.uscis.gov/humanitarian/temporary
+ -protected-status/temporary-protected-status-designated-country-lebanon\nD
+ etails: https://runwhere.org/us/policies/us-temporary-protected-status/
+URL:https://runwhere.org/us/policies/us-temporary-protected-status/
+STATUS:CONFIRMED
+CATEGORIES:United States,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-it-2027-02-16-applications-open-it-flussi-2027-work-quota-employer-p
+ refill@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:[IT · 意大利] 意大利：非季节性受雇申请递交日
+DESCRIPTION:意大利：非季节性受雇申请递交日\nOfficial: https:
+ //lavoro.gov.it/documenti-e-norme/normativa/CC-7185-del-01102026\nDetails:
+  https://runwhere.org/news/it-flussi-2027-work-quota-employer-prefilling/
+URL:https://runwhere.org/news/it-flussi-2027-work-quota-employer-prefilling
+ /
+STATUS:CONFIRMED
+CATEGORIES:Italy,Applications Open
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-it-2027-02-18-applications-open-it-flussi-2027-work-quota-employer-p
+ refill@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:[IT · 意大利] 意大利：家庭照护非季节性申请递交
+ 日
+DESCRIPTION:意大利：家庭照护非季节性申请递交日\nOfficial: 
+ https://lavoro.gov.it/documenti-e-norme/normativa/CC-7185-del-01102026\nDe
+ tails: https://runwhere.org/news/it-flussi-2027-work-quota-employer-prefil
+ ling/
+URL:https://runwhere.org/news/it-flussi-2027-work-quota-employer-prefilling
+ /
+STATUS:CONFIRMED
+CATEGORIES:Italy,Applications Open
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-nz-2027-03-08-effective-nz-green-list-residence-changes-march-2027@r
+ unwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:[NZ · 新西兰] 新西兰2027年3月调整绿名单：17个职业
+ 移出，四类特教教师转入直接居留
+DESCRIPTION:新西兰2027年3月调整绿名单：17个职业移出，四
+ 类特教教师转入直接居留\nOfficial: https://www.immigration.govt.
+ nz/about-us/news-centre/changes-to-the-green-list-from-march-2027/\nDetail
+ s: https://runwhere.org/news/nz-green-list-residence-changes-march-2027/
+URL:https://runwhere.org/news/nz-green-list-residence-changes-march-2027/
+STATUS:CONFIRMED
+CATEGORIES:New Zealand,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:change-jp-2027-04-01-residence-intra-company-transferee-12@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:[JP · 日本] 日本企业内转勤2号于2027年4月1日施行，
+ 在留最长一年
+DESCRIPTION:日本企业内转勤2号于2027年4月1日施行，在留最
+ 长一年\nOfficial: https://www.moj.go.jp/isa/applications/status/intraco
+ mpanytransfee_2.html\nDetails: https://runwhere.org/jp/policies/residence-
+ intra-company-transferee/
+URL:https://runwhere.org/jp/policies/residence-intra-company-transferee/
+STATUS:CONFIRMED
+CATEGORIES:Japan,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-nz-2027-05-30-effective-nz-permanent-resident-investment-business-1@
+ runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:[NZ · 新西兰] 新西兰：暂停以合格投资证明定居承
+ 诺
+DESCRIPTION:新西兰：暂停以合格投资证明定居承诺\nOfficial: 
+ https://www.immigration.govt.nz/about-us/news-centre/two-ways-of-showing-y
+ our-commitment-for-permanent-resident-visa-to-be-suspended-from-30-may-202
+ 7/\nDetails: https://runwhere.org/news/nz-permanent-resident-investment-bu
+ siness-pause-2027/
+URL:https://runwhere.org/news/nz-permanent-resident-investment-business-pau
+ se-2027/
+STATUS:CONFIRMED
+CATEGORIES:New Zealand,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-nz-2027-05-30-effective-nz-permanent-resident-investment-business-2@
+ runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:[NZ · 新西兰] 新西兰：暂停以经营合格企业证明定
+ 居承诺
+DESCRIPTION:新西兰：暂停以经营合格企业证明定居承诺\nOffi
+ cial: https://www.immigration.govt.nz/about-us/news-centre/two-ways-of-sho
+ wing-your-commitment-for-permanent-resident-visa-to-be-suspended-from-30-m
+ ay-2027/\nDetails: https://runwhere.org/news/nz-permanent-resident-investm
+ ent-business-pause-2027/
+URL:https://runwhere.org/news/nz-permanent-resident-investment-business-pau
+ se-2027/
+STATUS:CONFIRMED
+CATEGORIES:New Zealand,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-sg-2028-01-01-effective-sg-childcare-leave-2028-1@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:[SG · 新加坡] 新加坡：每名合资格家长每年可休8至
+ 12天
+DESCRIPTION:新加坡：每名合资格家长每年可休8至12天\nOfficia
+ l: https://www.mom.gov.sg/employment-practices/leave/childcare-leave/eligi
+ bility-and-entitlement\nDetails: https://runwhere.org/news/sg-childcare-le
+ ave-2028/
+URL:https://runwhere.org/news/sg-childcare-leave-2028/
+STATUS:CONFIRMED
+CATEGORIES:Singapore,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-sg-2028-01-01-effective-sg-childcare-leave-2028-2@runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:[SG · 新加坡] 新加坡：育儿假统一按自然年计算
+DESCRIPTION:新加坡：育儿假统一按自然年计算\nOfficial: https:
+ //www.mom.gov.sg/employment-practices/leave/childcare-leave/eligibility-an
+ d-entitlement\nDetails: https://runwhere.org/news/sg-childcare-leave-2028/
+URL:https://runwhere.org/news/sg-childcare-leave-2028/
+STATUS:CONFIRMED
+CATEGORIES:Singapore,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-sg-2029-01-01-effective-singapore-retirement-reemployment-age-2029-2
+ @runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:[SG · 新加坡] 新加坡：再就业年龄拟由69岁提高至70
+ 岁
+DESCRIPTION:新加坡：再就业年龄拟由69岁提高至70岁\nOfficial:
+  https://www.mom.gov.sg/newsroom/press-releases/2026/1026-twg-se-recommend
+ ations\nDetails: https://runwhere.org/news/singapore-retirement-reemployme
+ nt-age-2029/
+URL:https://runwhere.org/news/singapore-retirement-reemployment-age-2029/
+STATUS:CONFIRMED
+CATEGORIES:Singapore,Policy Effective
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-sg-2029-01-01-effective-singapore-retirement-reemployment-age-2029-1
+ @runwhere.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+SUMMARY:[SG · 新加坡] 新加坡：退休年龄拟由64岁提高至65岁
+DESCRIPTION:新加坡：退休年龄拟由64岁提高至65岁\nOfficial: ht
+ tps://www.mom.gov.sg/newsroom/press-releases/2026/1026-twg-se-recommendati
+ ons\nDetails: https://runwhere.org/news/singapore-retirement-reemployment-
+ age-2029/
+URL:https://runwhere.org/news/singapore-retirement-reemployment-age-2029/
+STATUS:CONFIRMED
+CATEGORIES:Singapore,Policy Effective
+END:VEVENT
+END:VCALENDAR
