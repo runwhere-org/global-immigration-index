@@ -79,7 +79,7 @@ print(df[df["country_count"] >= 6][["occupation_id", "title_en", "country_count"
 
 ## 5. Browsable Directories
 
-- **[`agencies/README.md`](agencies/README.md)** — Country-by-country official portal directories (`agencies/<cc>.md`) across 32 destinations; for the dedicated 6-role portal schema, anti-phishing domain allowlist (`official-domains.json`), official RSS OPML, and weekly health checks, see [`runwhere-org/official-immigration-sources`](https://github.com/runwhere-org/official-immigration-sources)
+- **[`agencies/README.md`](agencies/README.md)** — Country-by-country official portal directories (`agencies/<cc>.md`) across 32 destinations; for the dedicated 6-role portal schema, anti-phishing domain allowlist (`official-domains.json`), official RSS OPML, and daily health checks, see [`runwhere-org/official-immigration-sources`](https://github.com/runwhere-org/official-immigration-sources)
 - **[`changes/README.md`](changes/README.md)** & **[`CHANGELOG.md`](CHANGELOG.md)** — 105 official policy changes and news updates
 - **[`roadmaps/README.md`](roadmaps/README.md)** — 32-country roadmap overview (1,019 total status paths)
 - **[`occupations/README.md`](occupations/README.md)** — Top multi-country shortage occupations, 12 sector categories & 31-country links
